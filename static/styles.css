@@ -1,0 +1,119 @@
+
+:root {
+  --gov-font-size: 16px;
+}
+
+html {
+  font-size: var(--gov-font-size);
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+body {
+  font-family: 'Noto Sans', 'Noto Sans Devanagari', 'Noto Sans Gurmukhi', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #F4F7FA;
+  color: #102A43;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media print {
+  .no-print { display: none !important; }
+}
+
+/* High contrast accessibility mode */
+body.high-contrast {
+  background-color: #000000 !important;
+  color: #FFFF00 !important;
+}
+body.high-contrast header,
+body.high-contrast nav,
+body.high-contrast footer,
+body.high-contrast .gov-card {
+  background-color: #121212 !important;
+  color: #FFFF00 !important;
+  border-color: #FFFF00 !important;
+}
+body.high-contrast button {
+  border: 2px solid #FFFF00 !important;
+  color: #FFFF00 !important;
+  background: #000 !important;
+}
+
+/* Charcoal Theme with Indian Tri-Color & Green Ambient Touch */
+body.dark-mode {
+  background: radial-gradient(circle at 10% 10%, rgba(255, 103, 31, 0.06) 0%, transparent 45%),
+              radial-gradient(circle at 90% 85%, rgba(19, 136, 8, 0.09) 0%, transparent 50%),
+              #121316 !important;
+  color: #EDEDED !important;
+}
+body.dark-mode .bg-white {
+  background-color: #1A1C22 !important;
+  color: #EDEDED !important;
+  border-color: #2A2D36 !important;
+  box-shadow: 0 4px 20px -2px rgba(19, 136, 8, 0.08), 0 2px 6px rgba(0, 0, 0, 0.4) !important;
+}
+body.dark-mode .bg-white:hover {
+  border-color: rgba(19, 136, 8, 0.45) !important;
+  box-shadow: 0 8px 25px -4px rgba(19, 136, 8, 0.18) !important;
+}
+body.dark-mode .bg-\[\#F4F7FA\] {
+  background-color: #15171C !important;
+  color: #EDEDED !important;
+  border-color: #2A2D36 !important;
+}
+body.dark-mode .text-\[\#0B3B60\] {
+  color: #FFFFFF !important;
+}
+body.dark-mode .text-\[\#102A43\] {
+  color: #EDEDED !important;
+}
+body.dark-mode .text-\[\#486581\] {
+  color: #A0A5B2 !important;
+}
+body.dark-mode .border-\[\#D9E2EC\] {
+  border-color: #2A2D36 !important;
+}
+body.dark-mode .bg-slate-100 {
+  background-color: #21242C !important;
+  color: #D1D5DB !important;
+}
+body.dark-mode tr:hover {
+  background-color: #22252E !important;
+}
+
+/* Animations & Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out forwards;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 15px rgba(255, 103, 31, 0.4); }
+  50% { box-shadow: 0 0 25px rgba(255, 103, 31, 0.8); }
+}
+.pulse-glow {
+  animation: pulseGlow 2s infinite;
+}
+
+/* Custom Scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #94A3B8;
+  border-radius: 4px;
+}

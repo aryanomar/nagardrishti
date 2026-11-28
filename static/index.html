@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>NagarDrishti (नगर दृष्टि) — Smart Public Infrastructure Monitoring Portal | MoHUA</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+
+  <!-- Non-blocking Google Fonts (progressive enhancement; works cleanly offline too) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="vendor/tailwindcss.js?v=052e01cc"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            govNavy: '#0B3B60',
+            govNavyDark: '#082842',
+            govSaffron: '#FF671F',
+            govSaffronDark: '#E05514',
+            govGreen: '#138808',
+            govGreenDark: '#0E6606',
+            govBg: '#F4F7FA',
+            govBorder: '#D9E2EC',
+            govMuted: '#486581',
+            govCard: '#FFFFFF',
+            govCritical: '#D32F2F',
+            govHigh: '#E65100',
+            govMedium: '#F57C00',
+            govLow: '#138808',
+          }
+        }
+      }
+    };
+  </script>
+  <script src="vendor/react.production.min.js?v=052e01cc"></script>
+  <script src="vendor/react-dom.production.min.js?v=052e01cc"></script>
+  <link rel="stylesheet" href="vendor/leaflet.css?v=052e01cc" />
+  <script src="vendor/leaflet.js?v=052e01cc"></script>
+  <script src="vendor/qrcode.min.js?v=052e01cc"></script>
+  <script src="vendor/html5-qrcode.min.js?v=052e01cc" defer></script>
+  <link rel="stylesheet" href="styles.css?v=052e01cc" />
+</head>
+<body class="bg-[#F4F7FA] text-[#102A43] min-h-screen">
+  <div id="root">
+    <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:system-ui,-apple-system,sans-serif;color:#0B3B60;text-align:center;">
+      <div>
+        <div style="font-size:20px;font-weight:800;margin-bottom:6px;">NagarDrishti (नगर दृष्टि)</div>
+        <div style="font-size:13px;color:#486581;">Loading Ministry of Housing &amp; Urban Affairs Civic Portal...</div>
+      </div>
+    </div>
+  </div>
+  <div id="nd-fatal-fallback" style="display:none;max-width:520px;margin:32px auto;padding:20px;border:2px solid #D32F2F;border-radius:16px;background:#FFF5F5;font-family:system-ui,sans-serif;color:#102A43;">
+    <h2 style="margin:0 0 8px 0;color:#B71C1C;font-size:16px;">Portal Initialization Interrupted</h2>
+    <p id="nd-fatal-msg" style="margin:0 0 12px 0;font-size:13px;color:#486581;"></p>
+    <button onclick="try{localStorage.removeItem('nagardrishti_tour_completed');}catch(e){}window.location.reload();" style="background:#0B3B60;color:#fff;border:0;border-radius:10px;padding:8px 16px;font-weight:700;cursor:pointer;">Reload Portal</button>
+  </div>
+  <script>
+    window.addEventListener('error', function(ev) {
+      var rootEl = document.getElementById('root');
+      if (rootEl && rootEl.innerText.indexOf('Loading Ministry') !== -1) {
+        var fb = document.getElementById('nd-fatal-fallback');
+        var msg = document.getElementById('nd-fatal-msg');
+        if (msg) msg.textContent = (ev && ev.message) ? ev.message : 'Script failed to initialize.';
+        if (fb) fb.style.display = 'block';
+      }
+    });
+  </script>
+
+  <script src="app.js?v=052e01cc"></script>
+</body>
+</html>
