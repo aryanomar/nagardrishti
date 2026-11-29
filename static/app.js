@@ -8791,14 +8791,44 @@ function App() {
     };
   }, []);
 
-  // Load persisted issues from backend & handle ?tag= / ?track= query params
+  // Load persisted issues from backend + Live Real-Time SSE Sync (/api/stream)
   useEffect(() => {
-    fetch('/api/issues').then(r => r.ok ? r.json() : null).then(d => {
-      if (d && Array.isArray(d.issues) && d.issues.length > 0) {
-        setIssues(d.issues);
-        setSelectedIssue(d.issues[0]);
+    const refreshFromServer = (showNotice = false) => {
+      fetch('/api/issues').then(r => r.ok ? r.json() : null).then(d => {
+        if (d && Array.isArray(d.issues) && d.issues.length > 0) {
+          setIssues(d.issues);
+          setSelectedIssue(prev => {
+            if (!prev) return d.issues[0];
+            return d.issues.find(x => x.id === prev.id) || d.issues[0];
+          });
+          if (showNotice) showToast('Live sync: updated across devices');
+        }
+      }).catch(() => {});
+    };
+    refreshFromServer(false);
+
+    let es = null;
+    let sseOk = false;
+    try {
+      es = new EventSource('/api/stream');
+      es.onopen = () => { sseOk = true; };
+      es.onmessage = (ev) => {
+        try {
+          const msg = JSON.parse(ev.data);
+          if (msg && msg.type === 'refresh') {
+            refreshFromServer(true);
+          }
+        } catch (e) {}
+      };
+      es.onerror = () => { sseOk = false; };
+    } catch (e) {}
+
+    // Lightweight 8-second fallback sync if SSE is blocked by a strict network
+    const fallbackTimer = setInterval(() => {
+      if (!sseOk && document.visibilityState === 'visible') {
+        refreshFromServer(false);
       }
-    }).catch(() => {});
+    }, 8000);
     try {
       const params = new URLSearchParams(window.location.search);
       const tagId = params.get('tag') || params.get('tag_id');
@@ -8840,6 +8870,10 @@ function App() {
     if (!tourSeen) {
       setShowTourModal(true);
     }
+    return () => {
+      if (es) es.close();
+      clearInterval(fallbackTimer);
+    };
   }, []);
   const handleLogin = user => {
     setCurrentUser(user);
