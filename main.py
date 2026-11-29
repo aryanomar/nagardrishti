@@ -11,7 +11,7 @@ from fastapi import BackgroundTasks, Depends, FastAPI, File, Form, Header, HTTPE
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
-from sk_routes import init_sk_router, sk_router
+from sk_routes import broadcast_realtime_update, init_sk_router, sk_router
 from pydantic import BaseModel
 from supabase import Client, create_client
 
@@ -328,6 +328,7 @@ def run_report_pipeline(
             "prompt_version": PROMPT_VERSION,
             "updated_at": datetime.now(timezone.utc).isoformat(),
         }).eq("id", report_id).execute()
+        broadcast_realtime_update("ai_done", report_id)
 
         # Step 5: Feature A — Cluster Root-Cause Analysis if >= 5 open issues within 300m
         all_open = supabase.table("reports").select("*").neq("status", "Verified").execute().data or []
@@ -404,6 +405,7 @@ async def create_report(
         "prompt_version": PROMPT_VERSION,
     }
     inserted = supabase.table("reports").insert(record).execute().data[0]
+    broadcast_realtime_update("new_report", inserted["id"])
     background_tasks.add_task(
         run_report_pipeline,
         inserted["id"],
@@ -512,6 +514,7 @@ def update_status(report_id: str, payload: StatusUpdate):
     )
     if not res.data:
         raise HTTPException(status_code=404, detail="Report not found")
+    broadcast_realtime_update("status_updated", report_id)
     return {"report": res.data[0]}
 
 
@@ -567,6 +570,7 @@ def verify_repair(
             .execute()
             .data[0]
         )
+        broadcast_realtime_update("verified", report_id)
         return {
             "verified": True,
             "confidence": conf_pct,

@@ -1,17 +1,19 @@
 """
 Compatibility router bridging SK's NagarDrishti-Frontend (/api/...) directly
-to NagarDrishti's live FastAPI v2.1 + Supabase + Gemini 3.8 Flash backend.
-Zero edits required to SK's app.js!
+to NagarDrishti's live FastAPI v2.1 + Supabase + Gemini 3.8 Flash backend,
+now with instant cross-device Real-Time Sync via Server-Sent Events (/api/stream).
 """
 
+import asyncio
 import base64
+import json
 import random
 from datetime import datetime, timezone
 from typing import Any, Optional
 
 import httpx
-from fastapi import APIRouter, BackgroundTasks, HTTPException, Query
-from pydantic import BaseModel
+from fastapi import APIRouter, BackgroundTasks, HTTPException, Query, Request
+from fastapi.responses import StreamingResponse
 
 from ai_service import (
     _call_json,
@@ -19,11 +21,14 @@ from ai_service import (
     translate_officer_query,
 )
 
-sk_router = APIRouter(prefix="/api", tags=["SK Frontend Bridge"])
+sk_router = APIRouter(prefix="/api", tags=["SK Frontend Bridge & Real-Time"])
 
-# Populated by main.py on startup to avoid circular imports
 _deps: dict[str, Any] = {}
 _otp_store: dict[str, str] = {}
+
+# Thread-safe Server-Sent Events (SSE) broadcaster
+_sse_clients: set[asyncio.Queue] = set()
+_sse_loop: Optional[asyncio.AbstractEventLoop] = None
 
 ASSET_REGISTRY = {
     "LPU-GATE1-POLE04": {
@@ -61,6 +66,64 @@ def init_sk_router(supabase, haversine_fn, upload_fn, pipeline_fn):
     _deps["haversine"] = haversine_fn
     _deps["upload"] = upload_fn
     _deps["pipeline"] = pipeline_fn
+
+
+def broadcast_realtime_update(reason: str = "updated", issue_id: Optional[str] = None):
+    """Thread-safe broadcast to all connected browsers/phones via SSE (< 100ms)."""
+    if not _sse_clients or _sse_loop is None or _sse_loop.is_closed():
+        return
+    payload = json.dumps({
+        "type": "refresh",
+        "reason": reason,
+        "id": issue_id,
+        "ts": datetime.now(timezone.utc).isoformat(),
+    })
+
+    def _enqueue_all():
+        for q in list(_sse_clients):
+            try:
+                q.put_nowait(payload)
+            except asyncio.QueueFull:
+                pass
+
+    try:
+        _sse_loop.call_soon_threadsafe(_enqueue_all)
+    except Exception:
+        pass
+
+
+@sk_router.get("/stream")
+async def realtime_stream(request: Request):
+    """Server-Sent Events stream pushing instant cross-device updates with 20s keepalive."""
+    global _sse_loop
+    _sse_loop = asyncio.get_running_loop()
+    queue: asyncio.Queue = asyncio.Queue(maxsize=20)
+    _sse_clients.add(queue)
+
+    async def event_generator():
+        try:
+            yield f"data: {json.dumps({'type': 'connected', 'clients': len(_sse_clients)})}\n\n"
+            while True:
+                if await request.is_disconnected():
+                    break
+                try:
+                    msg = await asyncio.wait_for(queue.get(), timeout=20.0)
+                    yield f"data: {msg}\n\n"
+                except asyncio.TimeoutError:
+                    # Keepalive comment prevents Render proxy from closing idle SSE stream
+                    yield ": keepalive\n\n"
+        finally:
+            _sse_clients.discard(queue)
+
+    return StreamingResponse(
+        event_generator(),
+        media_type="text/event-stream",
+        headers={
+            "Cache-Control": "no-cache",
+            "Connection": "keep-alive",
+            "X-Accel-Buffering": "no",
+        },
+    )
 
 
 def _db():
@@ -145,7 +208,6 @@ def sk_create_issue(payload: dict, background_tasks: BackgroundTasks):
     mime_type = "image/jpeg"
     photo_url = img_raw
 
-    # If SK's frontend sends a base64 data URI, upload it to Supabase Storage!
     if isinstance(img_raw, str) and img_raw.startswith("data:image/"):
         try:
             header, b64_data = img_raw.split(",", 1)
@@ -171,6 +233,7 @@ def sk_create_issue(payload: dict, background_tasks: BackgroundTasks):
         "ai_reasoning": "AI analysis queued..." if image_bytes else (desc or "Submitted via NagarDrishti portal."),
     }
     inserted = _db().table("reports").insert(record).execute().data[0]
+    broadcast_realtime_update("new_report", inserted["id"])
     if image_bytes and _deps.get("pipeline"):
         background_tasks.add_task(_deps["pipeline"], inserted["id"], image_bytes, mime_type, lat, lng, desc)
     return {"issue": _row_to_sk_issue(inserted)}
@@ -189,6 +252,7 @@ def sk_update_issue(issue_id: str, payload: dict):
     res = _db().table("reports").update(updates).eq("id", issue_id).execute()
     if not res.data:
         raise HTTPException(status_code=404, detail="Issue not found")
+    broadcast_realtime_update("status_updated", issue_id)
     return {"issue": _row_to_sk_issue(res.data[0])}
 
 
@@ -205,6 +269,7 @@ def sk_upvote_issue(issue_id: str, delta: int = Query(1)):
         "severity_score": new_score,
         "updated_at": datetime.now(timezone.utc).isoformat(),
     }).eq("id", issue_id).execute().data[0]
+    broadcast_realtime_update("upvote", issue_id)
     return {"issue": _row_to_sk_issue(updated)}
 
 
@@ -218,6 +283,7 @@ def sk_rate_issue(issue_id: str, payload: dict):
         "verification_note": note,
         "updated_at": datetime.now(timezone.utc).isoformat(),
     }).eq("id", issue_id).execute()
+    broadcast_realtime_update("rated", issue_id)
     return {"ok": True, "note": note}
 
 
@@ -274,7 +340,6 @@ def sk_drishti_ask(payload: dict):
             ],
         }
 
-    # Citizen polish helper using Gemini 3.8 Flash
     ai = _call_json([
         f"""Polish this rough civic complaint into a crisp formal report: "{prompt}"
 Return ONLY JSON:
