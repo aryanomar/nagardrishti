@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>NagarDrishti (नगर दृष्टि) — Smart Public Infrastructure Monitoring Portal | MoHUA</title>
+  <title>NagarDrishti (नगर दृष्टि) — Public Infrastructure Portal</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
 
-  <!-- Non-blocking Google Fonts (progressive enhancement; works cleanly offline too) -->
+  <!-- Google Fonts: Inter (Latin), Noto Sans Devanagari (Hindi), Noto Sans Gurmukhi (Punjabi), 2 weights (400 & 600) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap" rel="stylesheet">
 
-  <script src="vendor/tailwindcss.js?v=052e01cc"></script>
+  <script src="vendor/tailwindcss.js?v=9cafcb1b"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -37,32 +37,35 @@
       }
     };
   </script>
-  <script src="vendor/react.production.min.js?v=052e01cc"></script>
-  <script src="vendor/react-dom.production.min.js?v=052e01cc"></script>
-  <link rel="stylesheet" href="vendor/leaflet.css?v=052e01cc" />
-  <script src="vendor/leaflet.js?v=052e01cc"></script>
-  <script src="vendor/qrcode.min.js?v=052e01cc"></script>
-  <script src="vendor/html5-qrcode.min.js?v=052e01cc" defer></script>
-  <link rel="stylesheet" href="styles.css?v=052e01cc" />
+  <script src="vendor/react.production.min.js?v=9cafcb1b"></script>
+  <script src="vendor/react-dom.production.min.js?v=9cafcb1b"></script>
+  <script src="vendor/lucide.min.js?v=9cafcb1b"></script>
+  <link rel="stylesheet" href="vendor/leaflet.css?v=9cafcb1b" />
+  <script src="vendor/leaflet.js?v=9cafcb1b"></script>
+  <script src="vendor/qrcode.min.js?v=9cafcb1b"></script>
+  <script src="vendor/html5-qrcode.min.js?v=9cafcb1b" defer></script>
+  <link rel="stylesheet" href="styles.css?v=9cafcb1b" />
 </head>
-<body class="bg-[#F4F7FA] text-[#102A43] min-h-screen">
+<body class="bg-[#F7F8FA] text-slate-900 min-h-screen">
   <div id="root">
-    <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:system-ui,-apple-system,sans-serif;color:#0B3B60;text-align:center;">
-      <div>
-        <div style="font-size:20px;font-weight:800;margin-bottom:6px;">NagarDrishti (नगर दृष्टि)</div>
-        <div style="font-size:13px;color:#486581;">Loading Ministry of Housing &amp; Urban Affairs Civic Portal...</div>
+    <div style="max-width:960px;margin:72px auto;padding:0 16px;font-family:Inter,system-ui,sans-serif;">
+      <div style="height:28px;width:240px;background:#E2E8F0;border-radius:8px;margin-bottom:12px;"></div>
+      <div style="height:16px;width:360px;max-width:100%;background:#E2E8F0;border-radius:6px;margin-bottom:24px;"></div>
+      <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;">
+        <div style="height:140px;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;"></div>
+        <div style="height:140px;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;"></div>
       </div>
     </div>
   </div>
-  <div id="nd-fatal-fallback" style="display:none;max-width:520px;margin:32px auto;padding:20px;border:2px solid #D32F2F;border-radius:16px;background:#FFF5F5;font-family:system-ui,sans-serif;color:#102A43;">
-    <h2 style="margin:0 0 8px 0;color:#B71C1C;font-size:16px;">Portal Initialization Interrupted</h2>
-    <p id="nd-fatal-msg" style="margin:0 0 12px 0;font-size:13px;color:#486581;"></p>
-    <button onclick="try{localStorage.removeItem('nagardrishti_tour_completed');}catch(e){}window.location.reload();" style="background:#0B3B60;color:#fff;border:0;border-radius:10px;padding:8px 16px;font-weight:700;cursor:pointer;">Reload Portal</button>
+  <div id="nd-fatal-fallback" style="display:none;max-width:480px;margin:48px auto;padding:20px;border:1px solid #CBD5E1;border-radius:12px;background:#FFFFFF;font-family:Inter,system-ui,sans-serif;color:#0F172A;">
+    <h2 style="margin:0 0 8px 0;font-size:16px;font-weight:600;">Portal reload needed</h2>
+    <p id="nd-fatal-msg" style="margin:0 0 12px 0;font-size:13px;color:#475569;"></p>
+    <button onclick="try{localStorage.removeItem('nagardrishti_tour_completed');}catch(e){}window.location.reload();" style="background:#2563EB;color:#fff;border:0;border-radius:8px;padding:8px 16px;font-weight:600;cursor:pointer;">Reload page</button>
   </div>
   <script>
     window.addEventListener('error', function(ev) {
       var rootEl = document.getElementById('root');
-      if (rootEl && rootEl.innerText.indexOf('Loading Ministry') !== -1) {
+      if (rootEl && rootEl.innerText.trim() === '') {
         var fb = document.getElementById('nd-fatal-fallback');
         var msg = document.getElementById('nd-fatal-msg');
         if (msg) msg.textContent = (ev && ev.message) ? ev.message : 'Script failed to initialize.';
@@ -71,6 +74,6 @@
     });
   </script>
 
-  <script src="app.js?v=052e01cc"></script>
+  <script src="app.js?v=9cafcb1b"></script>
 </body>
 </html>

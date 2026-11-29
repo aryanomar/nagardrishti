@@ -62,10 +62,10 @@ const I18N = {
       "title": "Recent Citizen & Field Infrastructure Grievances",
       "vouched": "Vouched",
       "colTicket": "TICKET ID",
-      "colSupport": "COMMUNITY IMPACT",
-      "inspectBtn": "Inspect Record →",
-      "searchPlaceholder": "Search Ticket ID, locality, or keyword...",
-      "noResults": "No grievances found matching your filters."
+      "colSupport": "COMMUNITY SUPPORT",
+      "inspectBtn": "Open",
+      "searchPlaceholder": "Search ticket ID, area, or keyword...",
+      "noResults": "No reports match this filter."
     },
     "civicImpact": {
       "avgTurnaround": "Avg. Fix Time",
@@ -152,7 +152,7 @@ const I18N = {
         "school": "Ranked high: school within 150 m and 4 citizen reports"
       },
       "subtitle": "Dynamic 4-factor risk calculation engine",
-      "title": "Context-Aware Priority Breakdown"
+      "title": "Priority score"
     },
     "crews": {
       "Grid Line Maintenance Unit 1": "Grid Line Maintenance Unit 1",
@@ -211,9 +211,9 @@ const I18N = {
       "tabQueue": "Ranked Priority Queue",
       "triageActiveBadge": "AI Automated Triage Engine Active",
       "whyPriority": "Why this priority? ℹ️",
-      "kpiOpen": "Open Grievances",
-      "kpiSlaAlert": "SLA Escalations",
-      "btnWhyPriority": "Why this priority?"
+      "kpiOpen": "Open issues",
+      "kpiSlaAlert": "SLA alerts",
+      "btnWhyPriority": "Why this score?"
     },
     "explainability": {
       "cvConfidence": "CV Vision Confidence",
@@ -320,7 +320,7 @@ const I18N = {
       "subtitle": "Report road hazards, broken lights, sewage overflow, and sanitation defects in seconds. Our autonomous computer vision model classifies severity, maps GIS hotspots, and alerts municipal engineer squads instantly.",
       "title": "AI-Powered Civic Infrastructure Detection & Triage",
       "trackBtn": "Track by Ticket ID",
-      "officialBadge": "Active National Civic Mission • Swachh Bharat & Smart Cities 2.0"
+      "officialBadge": "MoHUA Public Infrastructure Portal"
     },
     "insights": {
       "alert1Sub": "High density of road and lighting defects detected along Jalandhar-Phagwara National Highway within a 1.8km radius.",
@@ -336,7 +336,7 @@ const I18N = {
       "scorecardTitle": "Zonal Directorate SLA Performance & Citizen Satisfaction Scorecard",
       "subtitle": "Automated corridor hazard clustering, predictive weather failure warnings, and route co-dispatch optimization",
       "title": "Executive AI Insights & Predictive Urban Telemetry",
-      "barTitle": "Executive AI Insights & Predictive Corridor Telemetry"
+      "barTitle": "Drishti insights & ward summary"
     },
     "introModal": {
       "continueGuest": "Continue as Guest Citizen (Explore Portal)",
@@ -413,8 +413,8 @@ const I18N = {
       "resultsFound": "Grievances matching AI semantic filter",
       "subtitle": "Natural language semantic search across grievances, hot-spots, and SLA timelines",
       "title": "MoHUA Municipal AI Copilot & Query Grid",
-      "btnSearch": "Ask Copilot",
-      "resultBadge": "AI Synthesis & Filter Applied"
+      "btnSearch": "Search with AI",
+      "resultBadge": "AI filter applied"
     },
     "patrolMode": {
       "completedBadge": "Stop Verified & Fixed",
@@ -531,7 +531,7 @@ const I18N = {
       "pendingBadge": "Pending Orders",
       "subtitle": "Select a civic category to file a georeferenced inspection report",
       "title": "Public Infrastructure Service Sectors",
-      "tapTip": "Tap any category card to filter live grievances below"
+      "tapTip": "Select a category"
     },
     "sensitiveZones": {
       "title": "Sensitive Civil Zones (200m Buffer)",
@@ -625,7 +625,7 @@ const I18N = {
       "tabDetail": "3. Action Desk",
       "tabMap": "2. GIS Heatmap",
       "tabQueue": "1. Priority Queue",
-      "filterQueuePlaceholder": "Filter by ID, Ward, Title..."
+      "filterQueuePlaceholder": "Filter by ID, ward, or title..."
     },
     "ticketModal": {
       "afterPhotoLabel": "2. Contractor Resolution Proof (After)",
@@ -739,9 +739,9 @@ const I18N = {
       "subtitle": "Check real-time statutory resolution progress, crew deployment, and proof of rectification",
       "timelineSub": "(6-Stage MoHUA Lifecycle)",
       "title": "Track Grievance by Ticket ID",
-      "searchBtn": "Track Grievance",
-      "fullDetailsBtn": "Inspect Full Details →",
-      "timelineHeading": "Statutory Redressal Lifecycle Timeline"
+      "searchBtn": "Check status",
+      "fullDetailsBtn": "Inspect Full Details",
+      "timelineHeading": "Progress timeline"
     },
     "voiceInput": {
       "btnStart": "Voice Dictation",
@@ -781,6 +781,50 @@ const I18N = {
       "capacity": "Capacity Utilization",
       "overloaded": "High Load",
       "title": "📊 Crew Workload & Operational Balance"
+    },
+    "nav": {
+      "groupHome": "PORTAL HOME",
+      "deskCitizen": "Citizen & Field Report Desk",
+      "deskCommand": "Municipal Command & Triage",
+      "deskPatrol": "Field Patrol",
+      "deskMap": "National Map & Zones",
+      "deskSupport": "AI, QR & Support",
+      "portalOverview": "National Overview",
+      "groupReport": "CITIZEN & FIELD REPORT DESK",
+      "groupExplore": "NATIONAL MAP & ZONES",
+      "groupHelp": "AI, QR & SUPPORT",
+      "groupWork": "MUNICIPAL COMMAND & TRIAGE",
+      "groupInsights": "ANALYTICS & DRISHTI AI",
+      "reportProblem": "Report a Grievance",
+      "checkStatus": "Track Grievance ID",
+      "myReports": "My Grievances",
+      "mapOfIssues": "Live National Map",
+      "pickSpot": "Pick Location Pin",
+      "askDrishti": "Ask Drishti AI",
+      "scanQr": "Asset QR Scanner",
+      "takeTour": "Guide & Voice Settings",
+      "shareFeedback": "Feedback & Nodal Desk",
+      "officerDashboard": "Command & Triage Queue",
+      "fieldWork": "Field Patrol Batches",
+      "printQr": "Print QR Tags",
+      "analytics": "Ward Analytics",
+      "drishtiInsights": "Drishti AI Insights",
+      "assetQrBtn": "Asset QR",
+      "feedbackBtn": "Feedback",
+      "citizenLogin": "Citizen Login",
+      "searchPlaceholder": "Search desks, features, tickets (CIV-84920), or cities...",
+      "login": "Citizen Login",
+      "logout": "Log out"
+    },
+    "homeTiles": {
+      "heading": "Report and track local issues",
+      "subheading": "Choose a task below to report a problem, check progress, or view the ward map.",
+      "tileReportDesc": "Photo, location and a short note. Takes about a minute.",
+      "tileStatusDesc": "Enter your ticket ID to see progress.",
+      "tileDrishtiDesc": "Get help writing a report or understanding a status.",
+      "tileMapDesc": "See what is being reported and fixed near you.",
+      "recentTitle": "Recently checked",
+      "recentEmpty": "No tickets checked yet. Search a ticket ID in Check status to see recent updates here."
     }
   },
   "hi": {
@@ -837,10 +881,10 @@ const I18N = {
       "title": "नागरिकों एवं फील्ड कर्मियों द्वारा दर्ज हालिया शिकायतें",
       "vouched": "समर्थन दिया",
       "colTicket": "टिकट आईडी",
-      "colSupport": "जन-समर्थन प्रभाव",
-      "inspectBtn": "रिकॉर्ड देखें →",
+      "colSupport": "नागरिक समर्थन",
+      "inspectBtn": "खोलें",
       "searchPlaceholder": "टिकट आईडी, क्षेत्र या शब्द खोजें...",
-      "noResults": "चयनित फ़िल्टर के लिए कोई शिकायत नहीं मिली।"
+      "noResults": "चयनित फ़िल्टर के लिए कोई रिपोर्ट नहीं मिली।"
     },
     "civicImpact": {
       "avgTurnaround": "औसत समाधान समय",
@@ -927,7 +971,7 @@ const I18N = {
         "school": "उच्च प्राथमिकता: 150 मीटर के भीतर स्कूल एवं 4 नागरिक शिकायतें"
       },
       "subtitle": "गतिशील 4-कारक जोखिम गणना इंजन",
-      "title": "संदर्भ-आधारित प्राथमिकता विश्लेषण"
+      "title": "प्राथमिकता स्कोर"
     },
     "crews": {
       "Grid Line Maintenance Unit 1": "ग्रिड लाइन मरम्मत इकाई 1",
@@ -986,9 +1030,9 @@ const I18N = {
       "tabQueue": "प्राथमिकता क्रमबद्ध कतार",
       "triageActiveBadge": "एआई स्वचालित निवारण इंजन सक्रिय",
       "whyPriority": "यह प्राथमिकता क्यों? ℹ️",
-      "kpiOpen": "खुली शिकायतें",
+      "kpiOpen": "खुली समस्याएं",
       "kpiSlaAlert": "एसएलए अलर्ट",
-      "btnWhyPriority": "यह प्राथमिकता क्यों?"
+      "btnWhyPriority": "यह स्कोर क्यों?"
     },
     "explainability": {
       "cvConfidence": "कंप्यूटर विज़न सटीकता",
@@ -1095,7 +1139,7 @@ const I18N = {
       "subtitle": "सड़क के गड्ढों, खराब स्ट्रीटलाइट्स, सीवर ओवरफ्लो और सफाई की समस्याओं की तुरंत रिपोर्ट करें। हमारा कंप्यूटर विज़न मॉडल गंभीरता का आकलन करता है, जीआईएस हॉटस्पॉट मैप करता है और संबंधित टीमों को तुरंत भेजता है।",
       "title": "एआई-सक्षम नागरिक अवसंरचना पहचान एवं त्वरित निवारण",
       "trackBtn": "शिकायत आईडी से खोजें",
-      "officialBadge": "सक्रिय राष्ट्रीय नागरिक मिशन • स्वच्छ भारत एवं स्मार्ट सिटी 2.0"
+      "officialBadge": "MoHUA सार्वजनिक बुनियादी ढांचा पोर्टल"
     },
     "insights": {
       "alert1Sub": "जालंधर-फगवाड़ा राष्ट्रीय राजमार्ग पर 1.8 किमी के दायरे में सड़क और लाइट के दोषों का उच्च घनत्व पाया गया।",
@@ -1111,7 +1155,7 @@ const I18N = {
       "scorecardTitle": "क्षेत्रीय निदेशालय एसएलए प्रदर्शन एवं नागरिक संतुष्टि स्कोरकार्ड",
       "subtitle": "स्वचालित कॉरिडोर क्लस्टरिंग, मौसम जोखिम पूर्वानुमान और मार्ग अनुकूलन",
       "title": "कार्यकारी एआई विश्लेषण एवं पूर्वानुमानात्मक शहरी टेलीमेट्री",
-      "barTitle": "कार्यकारी एआई अंतर्दृष्टि और कॉरिडोर पूर्वानुमान"
+      "barTitle": "दृष्टि अंतर्दृष्टि एवं वार्ड सारांश"
     },
     "introModal": {
       "continueGuest": "अतिथि नागरिक के रूप में जारी रखें (पोर्टल देखें)",
@@ -1188,8 +1232,8 @@ const I18N = {
       "resultsFound": "एआई फ़िल्टर से मेल खाती शिकायतें",
       "subtitle": "शिकायतों, हॉटस्पॉट और समय-सीमा में सहज भाषा खोज",
       "title": "MoHUA नगरपालिका एआई सह-पायलट एवं प्रश्न ग्रिड",
-      "btnSearch": "एआई से पूछें",
-      "resultBadge": "एआई विश्लेषण एवं फ़िल्टर लागू"
+      "btnSearch": "AI से खोजें",
+      "resultBadge": "AI फ़िल्टर लागू"
     },
     "patrolMode": {
       "completedBadge": "पड़ाव सत्यापित एवं पूर्ण",
@@ -1306,7 +1350,7 @@ const I18N = {
       "pendingBadge": "लंबित कार्य आदेश",
       "subtitle": "भू-संदर्भित निरीक्षण रिपोर्ट दर्ज करने हेतु श्रेणी का चयन करें",
       "title": "नागरिक अवसंरचना सेवा क्षेत्र",
-      "tapTip": "नीचे शिकायतें फ़िल्टर करने के लिए किसी भी श्रेणी पर टैप करें"
+      "tapTip": "श्रेणी चुनें"
     },
     "sensitiveZones": {
       "title": "संवेदनशील नागरिक क्षेत्र (200 मीटर बफर)",
@@ -1514,9 +1558,9 @@ const I18N = {
       "subtitle": "वास्तविक समय में समाधान प्रगति, फील्ड क्रू की स्थिति एवं कार्य प्रमाण देखें",
       "timelineSub": "(6-चरणीय MoHUA जीवनचक्र)",
       "title": "टिकट आईडी से शिकायत ट्रैक करें",
-      "searchBtn": "शिकायत ट्रैक करें",
-      "fullDetailsBtn": "पूरा विवरण देखें →",
-      "timelineHeading": "वैधानिक निवारण जीवनचक्र समयरेखा"
+      "searchBtn": "स्थिति जांचें",
+      "fullDetailsBtn": "पूरा विवरण देखें",
+      "timelineHeading": "प्रगति समयरेखा"
     },
     "voiceInput": {
       "btnStart": "आवाज़ द्वारा बोलें",
@@ -1556,6 +1600,50 @@ const I18N = {
       "capacity": "क्षमता उपयोग",
       "overloaded": "अधिक भार",
       "title": "📊 फील्ड टीमों का कार्यभार संतुलन"
+    },
+    "nav": {
+      "groupHome": "पोर्टल होम",
+      "deskCitizen": "नागरिक एवं फील्ड रिपोर्ट डेस्क",
+      "deskCommand": "नगर कमांड एवं ट्राइएज",
+      "deskPatrol": "फील्ड गश्त (पेट्रोल)",
+      "deskMap": "राष्ट्रीय मानचित्र एवं जोन",
+      "deskSupport": "एआई, क्यूआर एवं सहायता",
+      "portalOverview": "राष्ट्रीय अवलोकन",
+      "groupReport": "नागरिक एवं फील्ड रिपोर्ट डेस्क",
+      "groupExplore": "राष्ट्रीय मानचित्र",
+      "groupHelp": "एआई, क्यूआर एवं सहायता",
+      "groupWork": "नगर कमांड एवं कार्य",
+      "groupInsights": "विश्लेषण एवं दृष्टि AI",
+      "reportProblem": "शिकायत दर्ज करें",
+      "checkStatus": "स्थिति जांचें",
+      "myReports": "मेरी शिकायतें",
+      "mapOfIssues": "लाइव मानचित्र",
+      "pickSpot": "स्थान चुनें",
+      "askDrishti": "दृष्टि AI सहायक",
+      "scanQr": "एसेट QR स्कैनर",
+      "takeTour": "गाइड एवं वॉयस सेटिंग्स",
+      "shareFeedback": "प्रतिक्रिया एवं सहायता",
+      "officerDashboard": "नगर कमांड एवं ट्राइएज",
+      "fieldWork": "फील्ड गश्त बैच",
+      "printQr": "QR टैग प्रिंट करें",
+      "analytics": "वार्ड आंकड़े",
+      "drishtiInsights": "दृष्टि अंतर्दृष्टि",
+      "assetQrBtn": "एसेट QR",
+      "feedbackBtn": "प्रतिक्रिया",
+      "citizenLogin": "नागरिक लॉगिन",
+      "searchPlaceholder": "विभाग, सुविधा, टिकट आईडी या शहर खोजें...",
+      "login": "लॉगिन",
+      "logout": "लॉग आउट"
+    },
+    "homeTiles": {
+      "heading": "स्थानीय समस्याओं की रिपोर्ट और स्थिति जांचें",
+      "subheading": "नई रिपोर्ट दर्ज करने, स्थिति देखने या मानचित्र खोलने के लिए नीचे से कार्य चुनें।",
+      "tileReportDesc": "फोटो, स्थान और संक्षिप्त विवरण। लगभग एक मिनट लगता है।",
+      "tileStatusDesc": "प्रगति देखने के लिए अपनी टिकट आईडी दर्ज करें।",
+      "tileDrishtiDesc": "रिपोर्ट लिखने या स्थिति समझने में सहायता प्राप्त करें।",
+      "tileMapDesc": "अपने आस-पास दर्ज और ठीक की जा रही समस्याएं देखें।",
+      "recentTitle": "हाल ही में देखी गई",
+      "recentEmpty": "अभी कोई टिकट नहीं देखा गया। प्रगति देखने के लिए स्थिति जांचें खोलें।"
     }
   },
   "pa": {
@@ -1612,10 +1700,10 @@ const I18N = {
       "title": "ਨਾਗਰਿਕਾਂ ਅਤੇ ਫੀਲਡ ਸਟਾਫ ਦੁਆਰਾ ਦਰਜ ਤਾਜ਼ਾ ਸ਼ਿਕਾਇਤਾਂ",
       "vouched": "ਸਮਰਥਨ ਦਿੱਤਾ",
       "colTicket": "ਟਿਕਟ ਆਈਡੀ",
-      "colSupport": "ਜਨ-ਸਮਰਥਨ ਪ੍ਰਭਾਵ",
-      "inspectBtn": "ਰਿਕਾਰਡ ਦੇਖੋ →",
+      "colSupport": "ਨਾਗਰਿਕ ਸਮਰਥਨ",
+      "inspectBtn": "ਖੋਲ੍ਹੋ",
       "searchPlaceholder": "ਟਿਕਟ ਆਈਡੀ, ਖੇਤਰ ਜਾਂ ਸ਼ਬਦ ਖੋਜੋ...",
-      "noResults": "ਚੁਣੇ ਫਿਲਟਰ ਲਈ ਕੋਈ ਸ਼ਿਕਾਇਤ ਨਹੀਂ ਮਿਲੀ।"
+      "noResults": "ਚੁਣੇ ਫਿਲਟਰ ਲਈ ਕੋਈ ਰਿਪੋਰਟ ਨਹੀਂ ਮਿਲੀ।"
     },
     "civicImpact": {
       "avgTurnaround": "ਔਸਤ ਹੱਲ ਸਮਾਂ",
@@ -1702,7 +1790,7 @@ const I18N = {
         "school": "ਉੱਚ ਤਰਜੀਹ: 150 ਮੀਟਰ ਦੇ ਅੰਦਰ ਸਕੂਲ ਅਤੇ 4 ਨਾਗਰਿਕ ਸ਼ਿਕਾਇਤਾਂ"
       },
       "subtitle": "ਗਤੀਸ਼ੀਲ 4-ਕਾਰਕ ਜੋਖਮ ਗਣਨਾ ਇੰਜਣ",
-      "title": "ਸੰਦਰਭ-ਅਧਾਰਤ ਤਰਜੀਹ ਵਿਸ਼ਲੇਸ਼ਣ"
+      "title": "ਤਰਜੀਹ ਸਕੋਰ"
     },
     "crews": {
       "Grid Line Maintenance Unit 1": "ਗ੍ਰਿਡ ਲਾਈਨ ਮੁਰੰਮਤ ਯੂਨਿਟ 1",
@@ -1761,9 +1849,9 @@ const I18N = {
       "tabQueue": "ਦਰਜਾਬੰਦੀ ਅਨੁਸਾਰ ਤਰਜੀਹ ਸੂਚੀ",
       "triageActiveBadge": "ਏਆਈ ਆਟੋਮੈਟਿਕ ਨਿਵਾਰਨ ਇੰਜਣ ਸਰਗਰਮ",
       "whyPriority": "ਇਹ ਤਰਜੀਹ ਕਿਉਂ? ℹ️",
-      "kpiOpen": "ਖੁੱਲ੍ਹੀਆਂ ਸ਼ਿਕਾਇਤਾਂ",
+      "kpiOpen": "ਖੁੱਲ੍ਹੇ ਮਾਮਲੇ",
       "kpiSlaAlert": "ਐਸ.ਐਲ.ਏ. ਅਲਰਟ",
-      "btnWhyPriority": "ਇਹ ਤਰਜੀਹ ਕਿਉਂ?"
+      "btnWhyPriority": "ਇਹ ਸਕੋਰ ਕਿਉਂ?"
     },
     "explainability": {
       "cvConfidence": "ਕੰਪਿਊਟਰ ਵਿਜ਼ਨ ਸ਼ੁੱਧਤਾ",
@@ -1870,7 +1958,7 @@ const I18N = {
       "subtitle": "ਸੜਕਾਂ ਦੇ ਟੋਏ, ਖ਼ਰਾਬ ਲਾਈਟਾਂ, ਸੀਵਰੇਜ ਓਵਰਫਲੋਅ ਅਤੇ ਸਫ਼ਾਈ ਸਮੱਸਿਆਵਾਂ ਦੀ ਤੁਰੰਤ ਰਿਪੋਰਟ ਕਰੋ। ਸਾਡਾ ਕੰਪਿਊਟਰ ਵਿਜ਼ਨ ਮਾਡਲ ਗੰਭੀਰਤਾ ਨਿਰਧਾਰਤ ਕਰਦਾ ਹੈ, ਜੀਆਈਐੱਸ ਹੌਟਸਪੌਟ ਮੈਪ ਕਰਦਾ ਹੈ ਅਤੇ ਸੰਬੰਧਿਤ ਟੀਮਾਂ ਨੂੰ ਤੁਰੰਤ ਸੂਚਿਤ ਕਰਦਾ ਹੈ।",
       "title": "ਏਆਈ-ਅਧਾਰਿਤ ਨਾਗਰਿਕ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਪਛਾਣ ਅਤੇ ਤੁਰੰਤ ਹੱਲ",
       "trackBtn": "ਟਿਕਟ ਆਈਡੀ ਨਾਲ ਟ੍ਰੈਕ ਕਰੋ",
-      "officialBadge": "ਸਰਗਰਮ ਰਾਸ਼ਟਰੀ ਨਾਗਰਿਕ ਮਿਸ਼ਨ • ਸਵੱਛ ਭਾਰਤ ਅਤੇ ਸਮਾਰਟ ਸਿਟੀ 2.0"
+      "officialBadge": "MoHUA ਜਨਤਕ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਪੋਰਟਲ"
     },
     "insights": {
       "alert1Sub": "ਜਲੰਧਰ-ਫਗਵਾੜਾ ਨੈਸ਼ਨਲ ਹਾਈਵੇਅ 'ਤੇ 1.8 ਕਿਲੋਮੀਟਰ ਦੇ ਘੇਰੇ ਵਿੱਚ ਸੜਕ ਅਤੇ ਲਾਈਟਾਂ ਦੇ ਨੁਕਸਾਨ ਦੀ ਉੱਚ ਘਣਤਾ ਦਰਜ ਕੀਤੀ ਗਈ।",
@@ -1886,7 +1974,7 @@ const I18N = {
       "scorecardTitle": "ਜ਼ੋਨਲ ਡਾਇਰੈਕਟੋਰੇਟ ਐਸਐਲਏ ਕਾਰਗੁਜ਼ਾਰੀ ਅਤੇ ਸੰਤੁਸ਼ਟੀ ਸਕੋਰਕਾਰਡ",
       "subtitle": "ਸਵੈਚਾਲਿਤ ਕਾਰੀਡੋਰ ਕਲੱਸਟਰਿੰਗ, ਮੌਸਮ ਜੋਖਮ ਭਵਿੱਖਬਾਣੀ ਅਤੇ ਰੂਟ ਸੁਧਾਰ",
       "title": "ਕਾਰਜਕਾਰੀ ਏਆਈ ਵਿਸ਼ਲੇਸ਼ਣ ਅਤੇ ਭਵਿੱਖਬਾਣੀ ਟੈਲੀਮੈਟਰੀ",
-      "barTitle": "ਕਾਰਜਕਾਰੀ ਏਆਈ ਇਨਸਾਈਟਸ ਅਤੇ ਭਵਿੱਖਬਾਣੀ"
+      "barTitle": "ਦ੍ਰਿਸ਼ਟੀ ਇਨਸਾਈਟਸ ਅਤੇ ਵਾਰਡ ਸੰਖੇਪ"
     },
     "introModal": {
       "continueGuest": "ਮਹਿਮਾਨ ਨਾਗਰਿਕ ਵਜੋਂ ਜਾਰੀ ਰੱਖੋ (ਪੋਰਟਲ ਦੇਖੋ)",
@@ -1963,8 +2051,8 @@ const I18N = {
       "resultsFound": "ਏਆਈ ਫਿਲਟਰ ਨਾਲ ਮੇਲ ਖਾਂਦੀਆਂ ਸ਼ਿਕਾਇਤਾਂ",
       "subtitle": "ਸ਼ਿਕਾਇਤਾਂ, ਹੌਟਸਪੌਟਸ ਅਤੇ ਸਮਾਂ-ਸੀਮਾ ਵਿੱਚ ਆਮ ਭਾਸ਼ਾ ਖੋਜ",
       "title": "MoHUA ਮਿਊਂਸਪਲ ਏਆਈ ਕੋ-ਪਾਇਲਟ ਅਤੇ ਪ੍ਰਸ਼ਨ ਗਰਿੱਡ",
-      "btnSearch": "ਏਆਈ ਤੋਂ ਪੁੱਛੋ",
-      "resultBadge": "ਏਆਈ ਵਿਸ਼ਲੇਸ਼ਣ ਅਤੇ ਫਿਲਟਰ ਲਾਗੂ"
+      "btnSearch": "AI ਨਾਲ ਖੋਜੋ",
+      "resultBadge": "AI ਫਿਲਟਰ ਲਾਗੂ"
     },
     "patrolMode": {
       "completedBadge": "ਪੜਾਅ ਪ੍ਰਮਾਣਿਤ ਅਤੇ ਪੂਰਾ",
@@ -2081,7 +2169,7 @@ const I18N = {
       "pendingBadge": "ਬਾਕੀ ਕਾਰਜ ਆਦੇਸ਼",
       "subtitle": "ਜੀਓ-ਰੈਫਰੈਂਸਡ ਨਿਰੀਖਣ ਰਿਪੋਰਟ ਦਰਜ ਕਰਨ ਲਈ ਸ਼੍ਰੇਣੀ ਚੁਣੋ",
       "title": "ਜਨਤਕ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਸੇਵਾਵਾਂ",
-      "tapTip": "ਹੇਠਾਂ ਸ਼ਿਕਾਇਤਾਂ ਫਿਲਟਰ ਕਰਨ ਲਈ ਕਿਸੇ ਵੀ ਸ਼੍ਰੇਣੀ 'ਤੇ ਟੈਪ ਕਰੋ"
+      "tapTip": "ਸ਼੍ਰੇਣੀ ਚੁਣੋ"
     },
     "sensitiveZones": {
       "title": "ਸੰਵੇਦਨਸ਼ੀਲ ਨਾਗਰਿਕ ਖੇਤਰ (200 ਮੀਟਰ ਬਫਰ)",
@@ -2289,9 +2377,9 @@ const I18N = {
       "subtitle": "ਅਸਲ ਸਮੇਂ ਵਿੱਚ ਹੱਲ ਦੀ ਪ੍ਰਗਤੀ, ਟੀਮ ਦੀ ਤੈਨਾਤੀ ਅਤੇ ਮੁਰੰਮਤ ਦੇ ਸਬੂਤ ਦੇਖੋ",
       "timelineSub": "(6-ਪੜਾਵੀ MoHUA ਜੀਵਨ-ਚੱਕਰ)",
       "title": "ਟਿਕਟ ਆਈਡੀ ਨਾਲ ਸ਼ਿਕਾਇਤ ਟ੍ਰੈਕ ਕਰੋ",
-      "searchBtn": "ਸ਼ਿਕਾਇਤ ਟ੍ਰੈਕ ਕਰੋ",
-      "fullDetailsBtn": "ਪੂਰਾ ਵੇਰਵਾ ਦੇਖੋ →",
-      "timelineHeading": "ਕਾਨੂੰਨੀ ਨਿਪਟਾਰਾ ਜੀਵਨ-ਚੱਕਰ"
+      "searchBtn": "ਸਥਿਤੀ ਜਾਂਚੋ",
+      "fullDetailsBtn": "ਪੂਰਾ ਵੇਰਵਾ ਦੇਖੋ",
+      "timelineHeading": "ਪ੍ਰਗਤੀ ਲੜੀ"
     },
     "voiceInput": {
       "btnStart": "ਆਵਾਜ਼ ਰਾਹੀਂ ਬੋਲੋ",
@@ -2331,6 +2419,50 @@ const I18N = {
       "capacity": "ਸਮਰੱਥਾ ਵਰਤੋਂ",
       "overloaded": "ਵੱਧ ਭਾਰ",
       "title": "📊 ਫੀਲਡ ਟੀਮਾਂ ਦਾ ਕਾਰਜਭਾਰ ਸੰਤੁਲਨ"
+    },
+    "nav": {
+      "groupHome": "ਪੋਰਟਲ ਹੋਮ",
+      "deskCitizen": "ਨਾਗਰਿਕ ਅਤੇ ਫੀਲਡ ਰਿਪੋਰਟ ਡੈਸਕ",
+      "deskCommand": "ਮਿਉਂਸਿਪਲ ਕਮਾਂਡ ਅਤੇ ਟ੍ਰਾਈਏਜ",
+      "deskPatrol": "ਫੀਲਡ ਗਸ਼ਤ (ਪੈਟਰੋਲ)",
+      "deskMap": "ਰਾਸ਼ਟਰੀ ਨਕਸ਼ਾ ਅਤੇ ਜ਼ੋਨ",
+      "deskSupport": "AI, QR ਅਤੇ ਸਹਾਇਤਾ",
+      "portalOverview": "ਰਾਸ਼ਟਰੀ ਸੰਖੇਪ",
+      "groupReport": "ਨਾਗਰਿਕ ਅਤੇ ਫੀਲਡ ਰਿਪੋਰਟ ਡੈਸਕ",
+      "groupExplore": "ਰਾਸ਼ਟਰੀ ਨਕਸ਼ਾ",
+      "groupHelp": "AI, QR ਅਤੇ ਸਹਾਇਤਾ",
+      "groupWork": "ਮਿਉਂਸਿਪਲ ਕਮਾਂਡ",
+      "groupInsights": "ਅੰਕੜੇ ਅਤੇ ਦ੍ਰਿਸ਼ਟੀ AI",
+      "reportProblem": "ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰੋ",
+      "checkStatus": "ਸਥਿਤੀ ਜਾਂਚੋ",
+      "myReports": "ਮੇਰੀਆਂ ਸ਼ਿਕਾਇਤਾਂ",
+      "mapOfIssues": "ਲਾਈਵ ਨਕਸ਼ਾ",
+      "pickSpot": "ਥਾਂ ਚੁਣੋ",
+      "askDrishti": "ਦ੍ਰਿਸ਼ਟੀ AI ਸਹਾਇਕ",
+      "scanQr": "ਐਸੇਟ QR ਸਕੈਨਰ",
+      "takeTour": "ਗਾਈਡ ਅਤੇ ਆਵਾਜ਼ ਸੈਟਿੰਗ",
+      "shareFeedback": "ਸੁਝਾਅ ਅਤੇ ਮਦਦ",
+      "officerDashboard": "ਮਿਉਂਸਿਪਲ ਕਮਾਂਡ ਅਤੇ ਟ੍ਰਾਈਏਜ",
+      "fieldWork": "ਫੀਲਡ ਗਸ਼ਤ ਬੈਚ",
+      "printQr": "QR ਟੈਗ ਪ੍ਰਿੰਟ ਕਰੋ",
+      "analytics": "ਵਾਰਡ ਅੰਕੜੇ",
+      "drishtiInsights": "ਦ੍ਰਿਸ਼ਟੀ ਇਨਸਾਈਟਸ",
+      "assetQrBtn": "ਐਸੇਟ QR",
+      "feedbackBtn": "ਸੁਝਾਅ",
+      "citizenLogin": "ਨਾਗਰਿਕ ਲੌਗਇਨ",
+      "searchPlaceholder": "ਵਿਭਾਗ, ਸਹੂਲਤ, ਟਿਕਟ ID ਜਾਂ ਸ਼ਹਿਰ ਖੋਜੋ...",
+      "login": "ਲੌਗਇਨ",
+      "logout": "ਲੌਗ ਆਉਟ"
+    },
+    "homeTiles": {
+      "heading": "ਸਥਾਨਕ ਸਮੱਸਿਆਵਾਂ ਦੀ ਰਿਪੋਰਟ ਅਤੇ ਸਥਿਤੀ ਦੇਖੋ",
+      "subheading": "ਰਿਪੋਰਟ ਦਰਜ ਕਰਨ, ਪ੍ਰਗਤੀ ਦੇਖਣ ਜਾਂ ਨਕਸ਼ਾ ਖੋਲ੍ਹਣ ਲਈ ਹੇਠਾਂ ਦਿੱਤੇ ਵਿਕਲਪ ਚੁਣੋ।",
+      "tileReportDesc": "ਫੋਟੋ, ਸਥਾਨ ਅਤੇ ਛੋਟਾ ਨੋਟ। ਲਗਭਗ ਇੱਕ ਮਿੰਟ ਲੱਗਦਾ ਹੈ।",
+      "tileStatusDesc": "ਪ੍ਰਗਤੀ ਦੇਖਣ ਲਈ ਆਪਣੀ ਟਿਕਟ ਆਈਡੀ ਦਰਜ ਕਰੋ।",
+      "tileDrishtiDesc": "ਰਿਪੋਰਟ ਲਿਖਣ ਜਾਂ ਸਥਿਤੀ ਸਮਝਣ ਲਈ ਮਦਦ ਲਓ।",
+      "tileMapDesc": "ਆਪਣੇ ਨੇੜੇ ਦਰਜ ਅਤੇ ਠੀਕ ਕੀਤੀਆਂ ਜਾ ਰਹੀਆਂ ਸਮੱਸਿਆਵਾਂ ਦੇਖੋ।",
+      "recentTitle": "ਹਾਲ ਹੀ ਵਿੱਚ ਵੇਖੀਆਂ",
+      "recentEmpty": "ਹਾਲੇ ਕੋਈ ਟਿਕਟ ਨਹੀਂ ਵੇਖਿਆ ਗਿਆ। ਸਥਿਤੀ ਜਾਂਚੋ ਵਿੱਚ ਟਿਕਟ ਆਈਡੀ ਖੋਜੋ।"
     }
   }
 };
@@ -3374,8 +3506,113 @@ const ASSET_TAGS_DATA = [{
   "ward": "Ward 1"
 }];
 
-// Inline crisp SVG fallback photo if remote Unsplash images are unreachable offline
-const FALLBACK_ISSUE_IMAGE = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">' + '<rect width="640" height="360" fill="#0B3B60"/>' + '<rect y="0" width="640" height="8" fill="#FF671F"/>' + '<rect y="352" width="640" height="8" fill="#138808"/>' + '<text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="22" font-weight="bold">NagarDrishti Field Evidence</text>' + '<text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#CBD5E1" font-family="sans-serif" font-size="14">MoHUA Georeferenced Inspection Snapshot</text>' + "</svg>");
+// Inline crisp SVG fallback photo if remote photos are unreachable offline
+const FALLBACK_ISSUE_IMAGE = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">' + '<rect width="640" height="360" fill="#14213D"/>' + '<text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="22" font-weight="600">NagarDrishti Field Photo</text>' + '<text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="14">Georeferenced Site Record</text>' + "</svg>");
+
+// Consistent Lucide SVG Icon Renderer (no layout emojis)
+const CATEGORY_LUCIDE_MAP = {
+  'Roads': 'Route',
+  'Streetlights': 'Lightbulb',
+  'Drainage': 'Droplets',
+  'Public Toilets': 'Building2',
+  'Water Facilities': 'Waves',
+  'Waste Management': 'Trash2',
+  'Public Hazards': 'AlertTriangle'
+};
+function LucideIcon({
+  name,
+  size = 16,
+  className = "",
+  strokeWidth = 2
+}) {
+  const lib = typeof window !== 'undefined' ? window.lucide : null;
+  const iconData = lib && (lib[name] || lib.icons && lib.icons[name]);
+  if (Array.isArray(iconData)) {
+    return /*#__PURE__*/React.createElement("svg", {
+      width: size,
+      height: size,
+      viewBox: "0 0 24 24",
+      fill: "none",
+      stroke: "currentColor",
+      strokeWidth: strokeWidth,
+      strokeLinecap: "round",
+      strokeLinejoin: "round",
+      className: `shrink-0 inline-block ${className}`,
+      "aria-hidden": "true"
+    }, iconData.map(([tag, attrs], idx) => React.createElement(tag, {
+      ...attrs,
+      key: idx
+    })));
+  }
+  return /*#__PURE__*/React.createElement("svg", {
+    width: size,
+    height: size,
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: strokeWidth,
+    className: `shrink-0 inline-block ${className}`,
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("circle", {
+    cx: "12",
+    cy: "12",
+    r: "9"
+  }));
+}
+
+// Reusable Empty State & Skeleton Loading Placeholders
+function EmptyStateCard({
+  icon = 'Inbox',
+  title,
+  description,
+  actionLabel,
+  onAction
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-6 text-center space-y-3 shadow-sm"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "w-11 h-11 mx-auto rounded-xl bg-[#EFF6FF] text-[#2563EB] flex items-center justify-center"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: icon,
+    size: 22
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1 max-w-sm mx-auto"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "text-base font-semibold text-slate-900"
+  }, title), description && /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, description)), actionLabel && onAction && /*#__PURE__*/React.createElement("div", {
+    className: "pt-1"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: onAction,
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-4 py-2 rounded-lg text-sm transition cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:ring-offset-2"
+  }, actionLabel)));
+}
+function SkeletonCardList({
+  count = 3
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    className: "space-y-3",
+    "aria-busy": "true",
+    "aria-label": "Loading records"
+  }, Array.from({
+    length: count
+  }).map((_, idx) => /*#__PURE__*/React.createElement("div", {
+    key: idx,
+    className: "bg-white border border-slate-200 rounded-xl p-4 space-y-2.5 animate-pulse shadow-sm"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex justify-between items-center gap-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "h-4 w-28 bg-slate-200 rounded"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "h-5 w-20 bg-slate-200 rounded"
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "h-4 w-3/4 bg-slate-200 rounded"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "h-3 w-1/2 bg-slate-100 rounded"
+  }))));
+}
 
 // Global React Error Boundary to prevent full blank-screen crash on unexpected edge exceptions
 class PortalErrorBoundary extends React.Component {
@@ -3398,20 +3635,21 @@ class PortalErrorBoundary extends React.Component {
   render() {
     if (this.state.hasError) {
       return /*#__PURE__*/React.createElement("div", {
-        className: "min-h-screen bg-[#F4F7FA] flex items-center justify-center p-4"
+        className: "min-h-screen bg-[#F7F8FA] flex items-center justify-center p-4"
       }, /*#__PURE__*/React.createElement("div", {
-        className: "max-w-md w-full bg-white rounded-3xl border-4 border-[#0B3B60] shadow-2xl p-6 text-center space-y-4"
+        className: "max-w-md w-full bg-white rounded-xl border border-slate-200 shadow-sm p-6 text-center space-y-4"
       }, /*#__PURE__*/React.createElement("div", {
-        className: "w-14 h-14 mx-auto rounded-full bg-red-100 text-red-700 flex items-center justify-center text-3xl font-black"
-      }, "\u26A0\uFE0F"), /*#__PURE__*/React.createElement("h2", {
-        className: "text-lg font-black text-[#0B3B60]"
-      }, "Portal Session Recovery"), /*#__PURE__*/React.createElement("p", {
-        className: "text-xs text-slate-600 leading-relaxed"
-      }, "A temporary display interruption occurred. Click below to clear local cache and reload cleanly."), /*#__PURE__*/React.createElement("div", {
-        className: "bg-slate-100 rounded-xl p-2 text-[11px] font-mono text-red-700 break-words"
-      }, this.state.errorMsg), /*#__PURE__*/React.createElement("div", {
-        className: "flex gap-2"
-      }, /*#__PURE__*/React.createElement("button", {
+        className: "w-12 h-12 mx-auto rounded-xl bg-slate-100 text-[#2563EB] flex items-center justify-center"
+      }, /*#__PURE__*/React.createElement(LucideIcon, {
+        name: "AlertTriangle",
+        size: 24
+      })), /*#__PURE__*/React.createElement("h2", {
+        className: "text-lg font-semibold text-slate-900"
+      }, "Portal display recovery"), /*#__PURE__*/React.createElement("p", {
+        className: "text-sm text-slate-600 leading-relaxed"
+      }, "A temporary display error occurred. Reset local view state to continue cleanly."), /*#__PURE__*/React.createElement("div", {
+        className: "bg-slate-50 border border-slate-200 rounded-lg p-2.5 text-xs font-mono text-slate-700 break-words"
+      }, this.state.errorMsg), /*#__PURE__*/React.createElement("button", {
         type: "button",
         onClick: () => {
           try {
@@ -3420,8 +3658,8 @@ class PortalErrorBoundary extends React.Component {
           } catch (e) {}
           window.location.reload();
         },
-        className: "flex-1 bg-[#FF671F] hover:bg-[#E05514] text-white font-bold py-2.5 px-4 rounded-xl text-xs cursor-pointer"
-      }, "Reset Cache & Reload"))));
+        className: "w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold py-2.5 px-4 rounded-lg text-sm cursor-pointer"
+      }, "Reload portal")));
     }
     return this.props.children;
   }
@@ -3946,7 +4184,7 @@ function BeforeAfterSlider({
 }
 
 // ========================================================
-// SEVERITY TIER BADGE & STATUS BADGE
+// SEVERITY TIER BADGE & STATUS BADGE (STRICT TIER COLOURS ONLY)
 // ========================================================
 function SeverityTierBadge({
   tier,
@@ -3958,32 +4196,32 @@ function SeverityTierBadge({
   const actualTier = tier || severity || "Medium";
   const tiersConfig = {
     Critical: {
-      icon: '!',
-      colorBg: 'bg-red-600',
-      colorLight: 'bg-red-50 text-red-900 border-red-300',
+      lucide: 'AlertOctagon',
+      colorBg: '#DC2626',
+      pillCls: 'bg-red-50 text-red-800 border-red-200',
       defaultLabel: 'Critical',
-      slaLabel: 'Dispatch immediately. SLA 24 h.'
+      slaLabel: 'Immediate dispatch. 24h SLA.'
     },
     High: {
-      icon: '▲',
-      colorBg: 'bg-orange-500',
-      colorLight: 'bg-orange-50 text-orange-950 border-orange-300',
+      lucide: 'AlertTriangle',
+      colorBg: '#EA580C',
+      pillCls: 'bg-orange-50 text-orange-800 border-orange-200',
       defaultLabel: 'High',
-      slaLabel: 'Same-day. SLA 24 h. Auto-bumps up after 6 h.'
+      slaLabel: 'Same-day. 24h SLA.'
     },
     Medium: {
-      icon: '●',
-      colorBg: 'bg-amber-500',
-      colorLight: 'bg-amber-50 text-amber-950 border-amber-300',
+      lucide: 'CircleDot',
+      colorBg: '#D97706',
+      pillCls: 'bg-amber-50 text-amber-800 border-amber-200',
       defaultLabel: 'Medium',
-      slaLabel: 'Zone batch crew. SLA 7 days.'
+      slaLabel: 'Zone crew batch. 7-day SLA.'
     },
     Low: {
-      icon: '▼',
-      colorBg: 'bg-teal-600',
-      colorLight: 'bg-teal-50 text-teal-950 border-teal-300',
+      lucide: 'ChevronDownCircle',
+      colorBg: '#0D9488',
+      pillCls: 'bg-teal-50 text-teal-800 border-teal-200',
       defaultLabel: 'Low',
-      slaLabel: 'Routine cycle. SLA 14 days.'
+      slaLabel: 'Routine cycle. 14-day SLA.'
     }
   };
   const cfg = tiersConfig[actualTier] || tiersConfig.Medium;
@@ -3991,14 +4229,20 @@ function SeverityTierBadge({
   const localizedTier = t?.severityTiers?.[key]?.name || cfg.defaultLabel;
   const localizedSla = t?.severityTiers?.[key]?.sla || cfg.slaLabel;
   return /*#__PURE__*/React.createElement("div", {
-    className: `inline-flex items-center gap-1.5 ${className}`
+    className: `inline-flex items-center gap-2 ${className}`
   }, /*#__PURE__*/React.createElement("span", {
-    className: `inline-flex items-center px-2 py-0.5 rounded-lg text-xs font-extrabold border shadow-sm ${cfg.colorLight}`
+    className: `inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md text-xs font-semibold border ${cfg.pillCls}`
   }, /*#__PURE__*/React.createElement("span", {
-    className: `inline-block w-4 h-4 rounded text-center text-white text-[10px] leading-4 font-mono font-black mr-1 ${cfg.colorBg}`
-  }, cfg.icon), /*#__PURE__*/React.createElement("span", null, localizedTier)), showSla && /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] text-[#486581] font-semibold hidden sm:inline"
-  }, "\u23F1\uFE0F ", localizedSla));
+    className: "inline-flex items-center justify-center w-4 h-4 rounded-sm text-white shrink-0",
+    style: {
+      backgroundColor: cfg.colorBg
+    }
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: cfg.lucide,
+    size: 11
+  })), /*#__PURE__*/React.createElement("span", null, localizedTier)), showSla && /*#__PURE__*/React.createElement("span", {
+    className: "text-xs text-slate-600 hidden sm:inline"
+  }, localizedSla));
 }
 const SeverityBadge = SeverityTierBadge;
 function StatusBadge({
@@ -4006,14 +4250,14 @@ function StatusBadge({
   t
 }) {
   const label = t?.statuses?.[status] || status || 'Pending';
-  const classes = status === 'Resolved' ? 'bg-emerald-100 text-[#138808] border-emerald-300 font-extrabold' : status === 'In Progress' ? 'bg-blue-100 text-blue-800 border-blue-300' : status === 'Verified' ? 'bg-purple-100 text-purple-800 border-purple-300' : status === 'Assigned' ? 'bg-indigo-100 text-indigo-800 border-indigo-300' : 'bg-amber-100 text-amber-800 border-amber-300';
+  const classes = status === 'Resolved' ? 'bg-slate-100 text-slate-800 border-slate-300' : status === 'In Progress' ? 'bg-[#EFF6FF] text-[#1D4ED8] border-blue-200' : status === 'Verified' ? 'bg-slate-100 text-slate-700 border-slate-300' : status === 'Assigned' ? 'bg-[#EFF6FF] text-[#1D4ED8] border-blue-200' : 'bg-slate-100 text-slate-700 border-slate-300';
   return /*#__PURE__*/React.createElement("span", {
-    className: `inline-flex items-center px-2 py-0.5 rounded text-[11px] font-bold border ${classes}`
+    className: `inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-semibold border ${classes}`
   }, label);
 }
 
 // ========================================================
-// CONTEXT-AWARE 4-BAR SCORING BREAKDOWN
+// CONTEXT-AWARE 4-BAR SCORING BREAKDOWN (CALM VISUAL SYSTEM)
 // ========================================================
 function ContextScoringCard({
   issue,
@@ -4026,75 +4270,75 @@ function ContextScoringCard({
   const bar2 = issue.realWorldRiskScore || (issue.nearSensitiveZone ? 95 : 75);
   const bar3 = issue.duplicateBoostScore || Math.min(100, (issue.affectedCount || 1) * 25);
   const bar4 = issue.slaAgeScore || Math.max(20, 100 - (issue.slaHoursRemaining || 24) * 3);
-  const reason = issue[`contextReason_${lang}`] || issue.contextReason_en || (issue.severity === 'Critical' ? 'Critical priority: emergency hazard near sensitive zone with 24h SLA.' : 'Ranked high: public footfall corridor and community reports.');
+  const reason = issue[`contextReason_${lang}`] || issue.contextReason_en || (issue.severity === 'Critical' ? 'High priority due to public safety risk and SLA timeline.' : 'Prioritized based on location sensitivity and community impact.');
   return /*#__PURE__*/React.createElement("div", {
-    className: "bg-slate-50 border-2 border-slate-300 rounded-2xl p-3.5 space-y-3"
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between gap-2"
+    className: "flex flex-wrap items-center justify-between gap-x-2 gap-y-1"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5 min-w-0"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-base shrink-0"
-  }, "\u2696\uFE0F"), /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-black text-[#0B3B60] truncate"
-  }, t?.contextScoring?.title || 'Context-Aware Priority Breakdown')), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2 shrink-0"
+    className: "flex items-center gap-2 min-w-0"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Scale",
+    size: 16,
+    className: "text-[#2563EB] shrink-0"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-semibold text-slate-900"
+  }, t?.contextScoring?.title || 'Priority score')), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 shrink-0"
   }, onOpenExplainModal && /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: () => onOpenExplainModal(issue),
-    className: "text-[11px] font-bold text-[#FF671F] hover:underline cursor-pointer",
-    title: "Open full 5-factor mathematical priority matrix",
-    "aria-label": "Open priority formula explanation"
-  }, t?.dashboard?.btnWhyPriority || 'Why?', " \u2139\uFE0F"), /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-mono font-black text-[#D32F2F] bg-red-100 px-2 py-0.5 rounded border border-red-300"
+    className: "text-xs font-semibold text-[#2563EB] hover:underline cursor-pointer flex items-center gap-1",
+    title: "View full 5-factor mathematical priority score explanation",
+    "data-tooltip": "View full score math",
+    "aria-label": "Explain priority score"
+  }, /*#__PURE__*/React.createElement("span", null, t?.dashboard?.btnWhyPriority || 'Why?'), /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Info",
+    size: 13
+  })), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-mono font-semibold text-slate-900 bg-white px-2 py-0.5 rounded border border-slate-200"
   }, issue.aiPriorityScore || 90, "/100"))), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-2 text-xs"
+    className: "space-y-2.5 text-xs"
   }, [{
-    label: t?.contextScoring?.bar1 || '1. AI Damage Telemetry',
-    val: bar1,
-    barCls: 'bg-red-600',
-    txtCls: 'text-red-700'
+    label: t?.contextScoring?.bar1 || '1. Visual & structural severity',
+    val: bar1
   }, {
-    label: t?.contextScoring?.bar2 || '2. Real-World Risk (Hazards & Sensitive Zone)',
-    val: bar2,
-    barCls: 'bg-orange-500',
-    txtCls: 'text-orange-700'
+    label: t?.contextScoring?.bar2 || '2. Nearby sensitive zone & risk',
+    val: bar2
   }, {
-    label: t?.contextScoring?.bar3 || '3. Duplicate Boost (Community "Me Too")',
-    val: bar3,
-    barCls: 'bg-amber-500',
-    txtCls: 'text-amber-700'
+    label: t?.contextScoring?.bar3 || '3. Community duplicate reports',
+    val: bar3
   }, {
-    label: t?.contextScoring?.bar4 || '4. SLA Age & Escalation',
-    val: bar4,
-    barCls: 'bg-blue-600',
-    txtCls: 'text-blue-700'
+    label: t?.contextScoring?.bar4 || '4. SLA age & urgency',
+    val: bar4
   }].map((item, idx) => /*#__PURE__*/React.createElement("div", {
     key: idx
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex justify-between text-[#102A43] font-bold text-[11px] mb-0.5"
+    className: "flex justify-between text-slate-700 font-normal text-xs mb-1"
   }, /*#__PURE__*/React.createElement("span", null, item.label), /*#__PURE__*/React.createElement("span", {
-    className: `font-mono ${item.txtCls}`
+    className: "font-mono font-semibold text-slate-900"
   }, item.val, "/100")), /*#__PURE__*/React.createElement("div", {
-    className: "w-full bg-slate-200 h-2 rounded-full overflow-hidden"
+    className: "w-full bg-slate-200 h-1.5 rounded-full overflow-hidden"
   }, /*#__PURE__*/React.createElement("div", {
-    className: `${item.barCls} h-full rounded-full transition-all duration-500`,
+    className: "bg-[#2563EB] h-full rounded-full transition-all duration-500",
     style: {
       width: `${Math.min(100, item.val)}%`
     }
   }))))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-2.5 rounded-xl border border-slate-300 text-xs text-[#0B3B60] font-semibold flex items-start space-x-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-sm shrink-0"
-  }, "\uD83D\uDCA1"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-[#486581] font-bold uppercase tracking-wider block"
-  }, t?.contextScoring?.reasonPrefix || 'Priority Justification:'), /*#__PURE__*/React.createElement("p", {
+    className: "bg-white p-3 rounded-lg border border-slate-200 text-xs text-slate-700 flex items-start gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Lightbulb",
+    size: 15,
+    className: "text-[#2563EB] mt-0.5"
+  }), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
+    className: "text-[11px] text-slate-500 font-semibold block mb-0.5"
+  }, t?.contextScoring?.reasonPrefix || 'Reason:'), /*#__PURE__*/React.createElement("p", {
     className: "leading-snug"
   }, reason))));
 }
 
 // ========================================================
-// MINI REPORT PIN MAP (4-TIER COLOR PIN & CONFIRMED COORDINATES)
+// MINI REPORT PIN MAP (TIER-COLORED PIN & COORDINATES)
 // ========================================================
 function MiniReportPinMap({
   lat,
@@ -4110,9 +4354,9 @@ function MiniReportPinMap({
     Critical: '#DC2626',
     High: '#EA580C',
     Medium: '#D97706',
-    Low: '#138808'
+    Low: '#0D9488'
   };
-  const color = tierColors[tier] || '#DC2626';
+  const color = tierColors[tier] || '#2563EB';
   useEffect(() => {
     if (!containerRef.current || !lat || !lng) return;
     if (typeof L === 'undefined') {
@@ -4143,11 +4387,11 @@ function MiniReportPinMap({
       }).addTo(map);
       const pinIcon = L.divIcon({
         className: 'mini-pin',
-        html: `<div style="background:${color}; border:2.5px solid #FFFFFF; border-radius:50% 50% 50% 0; transform:rotate(-45deg); width:28px; height:28px; box-shadow:0 3px 8px rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center;">
+        html: `<div style="background:${color}; border:2.5px solid #FFFFFF; border-radius:50% 50% 50% 0; transform:rotate(-45deg); width:26px; height:26px; box-shadow:0 2px 6px rgba(0,0,0,0.35); display:flex; align-items:center; justify-content:center;">
                  <div style="background:#FFFFFF; border-radius:50%; width:8px; height:8px; transform:rotate(45deg);"></div>
                </div>`,
-        iconSize: [28, 28],
-        iconAnchor: [14, 28]
+        iconSize: [26, 26],
+        iconAnchor: [13, 26]
       });
       L.marker([Number(lat), Number(lng)], {
         icon: pinIcon
@@ -4155,7 +4399,7 @@ function MiniReportPinMap({
       L.circle([Number(lat), Number(lng)], {
         color: color,
         fillColor: color,
-        fillOpacity: 0.18,
+        fillOpacity: 0.14,
         weight: 1.5,
         radius: 80
       }).addTo(map);
@@ -4177,20 +4421,22 @@ function MiniReportPinMap({
     };
   }, [lat, lng, tier, areaName]);
   return /*#__PURE__*/React.createElement("div", {
-    className: "rounded-xl overflow-hidden border-2 border-slate-300 shadow-sm bg-slate-100 relative group"
+    className: "rounded-xl overflow-hidden border border-slate-200 bg-slate-100 relative shadow-sm"
   }, mapUnavailable ? /*#__PURE__*/React.createElement("div", {
     style: {
       width: '100%',
       height: height
     },
-    className: "flex flex-col items-center justify-center bg-slate-200 text-[#0B3B60] p-4 text-center"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl mb-1"
-  }, "\uD83D\uDCCD"), /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold"
-  }, areaName || 'Georeferenced Site Pin'), /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-mono text-slate-600"
-  }, Number(lat).toFixed(4), "\xB0 N, ", Number(lng).toFixed(4), "\xB0 E")) : /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-col items-center justify-center bg-slate-100 text-slate-800 p-4 text-center"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "MapPin",
+    size: 24,
+    className: "text-[#2563EB] mb-1"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-semibold"
+  }, areaName || 'Confirmed site coordinates'), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-mono text-slate-600"
+  }, Number(lat).toFixed(4), " N, ", Number(lng).toFixed(4), " E")) : /*#__PURE__*/React.createElement("div", {
     ref: containerRef,
     style: {
       width: '100%',
@@ -4198,30 +4444,34 @@ function MiniReportPinMap({
     },
     className: "z-0"
   }), /*#__PURE__*/React.createElement("div", {
-    className: "absolute bottom-2 left-2 right-2 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-lg text-xs font-semibold text-[#0B3B60] border border-slate-300 shadow flex items-center justify-between z-10"
+    className: "bg-white px-3 py-2 border-t border-slate-200 flex items-center justify-between gap-2 text-xs"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "truncate pr-2 font-mono text-[11px]"
-  }, "\uD83D\uDCCD ", areaName || `${Number(lat).toFixed(4)}° N, ${Number(lng).toFixed(4)}° E`), /*#__PURE__*/React.createElement("span", {
-    className: "shrink-0 text-[10px] font-black uppercase px-2 py-0.5 rounded text-white shadow-sm",
-    style: {
-      background: color
-    }
-  }, tier)));
+    className: "truncate font-mono text-slate-700 flex items-center gap-1.5"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "MapPin",
+    size: 13,
+    className: "text-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "truncate"
+  }, areaName || `${Number(lat).toFixed(4)} N, ${Number(lng).toFixed(4)} E`)), /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: tier,
+    t: {}
+  })));
 }
 
 // ========================================================
-// INTERACTIVE LOCATION PICKER MAP MODAL (HOOK-SAFE WRAPPER + INNER)
+// REUSABLE INTERACTIVE LOCATION PICKER CANVAS (INLINE OR MODAL)
 // ========================================================
-function LocationPickerMapModal(props) {
-  if (!props.isOpen) return null;
-  return /*#__PURE__*/React.createElement(LocationPickerMapModalInner, props);
-}
-function LocationPickerMapModalInner({
-  onClose,
+function LocationPickerCanvas({
   initialCoords,
   initialArea,
+  onLocationChange,
   onConfirmPin,
-  lang
+  confirmLabel,
+  showCancel = false,
+  onCancel,
+  height = '320px',
+  lang = 'en'
 }) {
   const [coords, setCoords] = useState(initialCoords || {
     lat: 31.2536,
@@ -4232,24 +4482,32 @@ function LocationPickerMapModalInner({
   const [searchResults, setSearchResults] = useState([]);
   const [isSearching, setIsSearching] = useState(false);
   const [isReverseGeocoding, setIsReverseGeocoding] = useState(false);
+  const [gpsStatus, setGpsStatus] = useState('');
   const mapContainerRef = useRef(null);
   const mapInstanceRef = useRef(null);
   const markerRef = useRef(null);
+  const emitLocation = (newLat, newLng, newArea) => {
+    if (onLocationChange) {
+      onLocationChange({
+        lat: newLat,
+        lng: newLng,
+        areaName: newArea
+      });
+    }
+  };
   const reverseGeocode = async (lat, lng) => {
     setIsReverseGeocoding(true);
+    let resolved = resolveAreaName(lat, lng, `Ward area (${Number(lat).toFixed(4)} N, ${Number(lng).toFixed(4)} E)`, lang);
     try {
       const resp = await fetch(`/api/geocode/reverse?lat=${lat}&lng=${lng}`);
       if (resp.ok) {
         const data = await resp.json();
-        if (data.area_name) setAreaName(data.area_name);
-        return;
+        if (data.area_name) resolved = data.area_name;
       }
-      setAreaName(resolveAreaName(lat, lng, `Municipal Sector (${lat.toFixed(4)}° N, ${lng.toFixed(4)}° E)`, lang));
-    } catch (e) {
-      setAreaName(resolveAreaName(lat, lng, `Municipal Sector (${lat.toFixed(4)}° N, ${lng.toFixed(4)}° E)`, lang));
-    } finally {
-      setIsReverseGeocoding(false);
-    }
+    } catch (e) {}
+    setAreaName(resolved);
+    emitLocation(lat, lng, resolved);
+    setIsReverseGeocoding(false);
   };
   const handleSearch = async e => {
     if (e) e.preventDefault();
@@ -4264,7 +4522,6 @@ function LocationPickerMapModalInner({
         return;
       }
     } catch (err) {}
-    // Fallback local landmark search if running file:// standalone
     setSearchResults([{
       display_name: `${searchQuery}, Central Corridor, Phagwara`,
       lat: '31.2536',
@@ -4276,16 +4533,55 @@ function LocationPickerMapModalInner({
   const selectSearchResult = item => {
     const newLat = parseFloat(item.lat);
     const newLng = parseFloat(item.lon);
+    const resolvedArea = item.area_name || item.display_name.split(',')[0];
     setCoords({
       lat: newLat,
       lng: newLng
     });
-    setAreaName(item.area_name || item.display_name.split(',')[0]);
+    setAreaName(resolvedArea);
     setSearchResults([]);
     setSearchQuery('');
+    emitLocation(newLat, newLng, resolvedArea);
     if (mapInstanceRef.current && markerRef.current) {
       mapInstanceRef.current.flyTo([newLat, newLng], 16);
       markerRef.current.setLatLng([newLat, newLng]);
+    }
+  };
+  const handleUseMyLocation = () => {
+    setGpsStatus('Detecting GPS...');
+    if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition(pos => {
+        const lat = Number(pos.coords.latitude.toFixed(5));
+        const lng = Number(pos.coords.longitude.toFixed(5));
+        setCoords({
+          lat,
+          lng
+        });
+        setGpsStatus('GPS updated');
+        if (mapInstanceRef.current && markerRef.current) {
+          mapInstanceRef.current.flyTo([lat, lng], 16);
+          markerRef.current.setLatLng([lat, lng]);
+        }
+        reverseGeocode(lat, lng);
+      }, () => {
+        const lat = 31.2536;
+        const lng = 75.7037;
+        setCoords({
+          lat,
+          lng
+        });
+        setGpsStatus('Using city center coordinates');
+        if (mapInstanceRef.current && markerRef.current) {
+          mapInstanceRef.current.flyTo([lat, lng], 15);
+          markerRef.current.setLatLng([lat, lng]);
+        }
+        reverseGeocode(lat, lng);
+      }, {
+        timeout: 3500
+      });
+    } else {
+      reverseGeocode(coords.lat, coords.lng);
+      setGpsStatus('GPS unavailable; centered map');
     }
   };
   useEffect(() => {
@@ -4305,15 +4601,15 @@ function LocationPickerMapModalInner({
       });
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 19,
-        attribution: '© OpenStreetMap | MoHUA'
+        attribution: 'OpenStreetMap'
       }).addTo(map);
       const pinIcon = L.divIcon({
         className: 'picker-pin',
-        html: `<div style="background:#DC2626; border:3px solid #FFFFFF; border-radius:50% 50% 50% 0; transform:rotate(-45deg); width:34px; height:34px; box-shadow:0 3px 10px rgba(0,0,0,0.45); display:flex; align-items:center; justify-content:center; cursor:grab;">
+        html: `<div style="background:#2563EB; border:3px solid #FFFFFF; border-radius:50% 50% 50% 0; transform:rotate(-45deg); width:32px; height:32px; box-shadow:0 3px 8px rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; cursor:grab;">
                  <div style="background:#FFFFFF; border-radius:50%; width:10px; height:10px; transform:rotate(45deg);"></div>
                </div>`,
-        iconSize: [34, 34],
-        iconAnchor: [17, 34]
+        iconSize: [32, 32],
+        iconAnchor: [16, 32]
       });
       const marker = L.marker([coords.lat, coords.lng], {
         draggable: true,
@@ -4322,24 +4618,28 @@ function LocationPickerMapModalInner({
       markerRef.current = marker;
       marker.on('dragend', () => {
         const pos = marker.getLatLng();
+        const lat = Number(pos.lat.toFixed(5));
+        const lng = Number(pos.lng.toFixed(5));
         setCoords({
-          lat: pos.lat,
-          lng: pos.lng
+          lat,
+          lng
         });
-        reverseGeocode(pos.lat, pos.lng);
+        reverseGeocode(lat, lng);
       });
       map.on('click', e => {
-        marker.setLatLng(e.latlng);
+        const lat = Number(e.latlng.lat.toFixed(5));
+        const lng = Number(e.latlng.lng.toFixed(5));
+        marker.setLatLng([lat, lng]);
         setCoords({
-          lat: e.latlng.lat,
-          lng: e.latlng.lng
+          lat,
+          lng
         });
-        reverseGeocode(e.latlng.lat, e.latlng.lng);
+        reverseGeocode(lat, lng);
       });
       mapInstanceRef.current = map;
       timer = setTimeout(() => {
         if (mapInstanceRef.current) mapInstanceRef.current.invalidateSize();
-      }, 280);
+      }, 260);
     } catch (err) {
       console.warn('Location picker map error:', err);
     }
@@ -4353,100 +4653,161 @@ function LocationPickerMapModalInner({
       }
     };
   }, []);
-  const handleConfirm = () => {
-    onConfirmPin({
-      lat: coords.lat,
-      lng: coords.lng,
-      areaName
-    });
-    onClose();
-  };
   return /*#__PURE__*/React.createElement("div", {
-    className: "fixed inset-0 z-[60] bg-[#082842]/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 animate-fadeIn"
+    className: "space-y-4"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-3xl shadow-2xl max-w-2xl w-full max-h-[95vh] flex flex-col border-4 border-[#0B3B60] overflow-hidden"
+    className: "flex flex-col sm:flex-row gap-2"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#0B3B60] text-white p-4 sm:p-5 border-b-4 border-[#FF671F] flex items-center justify-between shrink-0"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2.5"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl"
-  }, "\uD83D\uDDFA\uFE0F"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
-    className: "text-base sm:text-lg font-black leading-tight"
-  }, lang === 'hi' ? 'मानचित्र पर सटीक स्थान चुनें' : lang === 'pa' ? 'ਨਕਸ਼ੇ ਤੇ ਸਹੀ ਸਥਾਨ ਚੁਣੋ' : 'Pick Exact Spot on Map'), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-300"
-  }, lang === 'hi' ? 'पिन को खींचें या नक्शे पर टैप करके सटीक स्थल तय करें' : lang === 'pa' ? 'ਪਿੰਨ ਨੂੰ ਖਿੱਚੋ ਜਾਂ ਨਕਸ਼ੇ ਤੇ ਟੈਪ ਕਰਕੇ ਸਹੀ ਥਾਂ ਚੁਣੋ' : 'Drag pin or tap map to set exact coordinates. Reverse geocoded automatically.'))), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onClose,
-    className: "text-slate-300 hover:text-white bg-white/10 hover:bg-white/20 rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm transition cursor-pointer",
-    title: "Close Map Picker",
-    "aria-label": "Close Map Picker"
-  }, "\u2715")), /*#__PURE__*/React.createElement("div", {
-    className: "p-3 bg-slate-100 border-b border-slate-200 shrink-0"
-  }, /*#__PURE__*/React.createElement("form", {
-    onSubmit: handleSearch,
-    className: "flex gap-2"
+    className: "flex flex-1 gap-2"
   }, /*#__PURE__*/React.createElement("input", {
     type: "text",
     value: searchQuery,
     onChange: e => setSearchQuery(e.target.value),
-    placeholder: lang === 'hi' ? 'पता या लैंडमार्क खोजें (उदा. सिविल अस्पताल, जीटी रोड)...' : lang === 'pa' ? 'ਪਤਾ ਜਾਂ ਲੈਂਡਮਾਰਕ ਖੋਜੋ (ਜਿਵੇਂ ਸਿਵਲ ਹਸਪਤਾਲ, ਜੀ.ਟੀ. ਰੋਡ)...' : 'Search address or landmark (e.g. Civil Hospital, GT Road)...',
-    className: "flex-1 bg-white border border-slate-300 rounded-xl px-3 py-2 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
+    onKeyDown: e => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        handleSearch();
+      }
+    },
+    placeholder: lang === 'hi' ? 'पता या क्षेत्र खोजें...' : lang === 'pa' ? 'ਪਤਾ ਜਾਂ ਇਲਾਕਾ ਖੋਜੋ...' : 'Search address or landmark...',
+    className: "flex-1 bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
   }), /*#__PURE__*/React.createElement("button", {
-    type: "submit",
+    type: "button",
+    onClick: handleSearch,
     disabled: isSearching,
-    className: "bg-[#0B3B60] hover:bg-[#082842] text-white px-4 py-2 rounded-xl text-xs font-bold transition flex items-center space-x-1 cursor-pointer shrink-0",
-    title: "Search Address or Landmark via Nominatim",
-    "aria-label": "Search location"
-  }, /*#__PURE__*/React.createElement("span", null, isSearching ? '⏳' : '🔍'), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'खोजें' : lang === 'pa' ? 'ਖੋਜੋ' : 'Search'))), searchResults.length > 0 && /*#__PURE__*/React.createElement("div", {
-    className: "mt-2 bg-white rounded-xl border border-slate-300 shadow-md p-2 space-y-1 max-h-36 overflow-y-auto"
+    className: "bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 px-3 py-2 rounded-lg text-sm font-semibold transition flex items-center gap-1.5 cursor-pointer shrink-0",
+    title: "Search landmark or street name",
+    "data-tooltip": "Search address"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Search",
+    size: 15
+  }), /*#__PURE__*/React.createElement("span", null, isSearching ? 'Searching...' : lang === 'hi' ? 'खोजें' : lang === 'pa' ? 'ਖੋਜੋ' : 'Search'))), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: handleUseMyLocation,
+    className: "bg-white hover:bg-slate-50 text-[#2563EB] border border-slate-300 px-3 py-2 rounded-lg text-sm font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer shrink-0",
+    title: "Use current device GPS coordinates",
+    "data-tooltip": "Center pin on device GPS"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Crosshair",
+    size: 15
+  }), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'मेरा स्थान' : lang === 'pa' ? 'ਮੇਰਾ ਸਥਾਨ' : 'Use GPS'))), gpsStatus && /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600"
+  }, gpsStatus), searchResults.length > 0 && /*#__PURE__*/React.createElement("div", {
+    className: "bg-white rounded-lg border border-slate-200 shadow-sm p-2 space-y-1 max-h-36 overflow-y-auto"
   }, searchResults.map((res, i) => /*#__PURE__*/React.createElement("button", {
     key: i,
     type: "button",
     onClick: () => selectSearchResult(res),
-    className: "w-full text-left px-2.5 py-1.5 hover:bg-blue-50 rounded-lg text-xs font-semibold text-[#0B3B60] flex items-center space-x-2 transition cursor-pointer"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCCD"), /*#__PURE__*/React.createElement("span", {
+    className: "w-full text-left px-3 py-2 hover:bg-[#EFF6FF] rounded-lg text-xs font-semibold text-slate-800 flex items-center gap-2 transition cursor-pointer"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "MapPin",
+    size: 14,
+    className: "text-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("span", {
     className: "truncate"
-  }, res.display_name))))), /*#__PURE__*/React.createElement("div", {
-    className: "flex-1 min-h-[280px] sm:min-h-[340px] relative bg-slate-200"
+  }, res.display_name)))), /*#__PURE__*/React.createElement("div", {
+    className: "rounded-xl border border-slate-200 overflow-hidden relative bg-slate-100",
+    style: {
+      height
+    }
   }, /*#__PURE__*/React.createElement("div", {
     ref: mapContainerRef,
-    className: "w-full h-full min-h-[280px]"
+    className: "w-full h-full"
   }), /*#__PURE__*/React.createElement("div", {
-    className: "absolute top-2 right-2 z-[400] bg-white/95 backdrop-blur-sm px-2.5 py-1 rounded-md text-[11px] font-bold text-[#0B3B60] border border-slate-300 shadow"
-  }, "\uD83D\uDCA1 ", lang === 'hi' ? 'पिन खींचें या नक्शे पर टैप करें' : lang === 'pa' ? 'ਪਿੰਨ ਖਿੱਚੋ ਜਾਂ ਨਕਸ਼ੇ ਤੇ ਟੈਪ ਕਰੋ' : 'Drag pin or tap map to place')), /*#__PURE__*/React.createElement("div", {
-    className: "p-4 bg-white border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 shrink-0"
+    className: "absolute top-2.5 right-2.5 z-[400] bg-white/95 px-2.5 py-1 rounded-md text-xs font-semibold text-slate-700 border border-slate-200 shadow-sm pointer-events-none"
+  }, lang === 'hi' ? 'पिन खींचें या टैप करें' : lang === 'pa' ? 'ਪਿੰਨ ਖਿੱਚੋ ਜਾਂ ਟੈਪ ਕਰੋ' : 'Drag pin or tap map')), /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-3 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "text-left w-full sm:w-auto"
+    className: "min-w-0"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
+    className: "flex items-center gap-2"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-black text-[#0B3B60] uppercase tracking-wider"
-  }, lang === 'hi' ? 'चयनित क्षेत्र:' : lang === 'pa' ? 'ਚੁਣਿਆ ਗਿਆ ਖੇਤਰ:' : 'Selected Area:'), isReverseGeocoding && /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-amber-600 font-bold animate-pulse"
-  }, "Detecting area...")), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs sm:text-sm font-bold text-[#102A43] truncate max-w-sm"
-  }, "\uD83D\uDCCD ", areaName), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] font-mono text-[#486581]"
-  }, "GPS: ", Number(coords.lat).toFixed(5), "\xB0 N, ", Number(coords.lng).toFixed(5), "\xB0 E")), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2 w-full sm:w-auto justify-end"
-  }, /*#__PURE__*/React.createElement("button", {
+    className: "text-xs font-semibold text-slate-500"
+  }, lang === 'hi' ? 'चयनित स्थान:' : lang === 'pa' ? 'ਚੁਣੀ ਥਾਂ:' : 'Chosen spot:'), isReverseGeocoding && /*#__PURE__*/React.createElement("span", {
+    className: "text-xs text-[#2563EB]"
+  }, "Updating area...")), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm font-semibold text-slate-900 truncate mt-0.5"
+  }, areaName), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-mono text-slate-600 mt-0.5"
+  }, Number(coords.lat).toFixed(5), " N, ", Number(coords.lng).toFixed(5), " E")), (onConfirmPin || showCancel) && /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 shrink-0"
+  }, showCancel && onCancel && /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: onClose,
-    className: "px-4 py-2.5 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-100 transition cursor-pointer",
-    title: "Cancel Pin Selection",
-    "aria-label": "Cancel"
-  }, lang === 'hi' ? 'रद्द करें' : lang === 'pa' ? 'ਰੱਦ ਕਰੋ' : 'Cancel'), /*#__PURE__*/React.createElement("button", {
+    onClick: onCancel,
+    className: "px-4 py-2 rounded-lg border border-slate-300 bg-white text-sm font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+  }, lang === 'hi' ? 'रद्द करें' : lang === 'pa' ? 'ਰੱਦ ਕਰੋ' : 'Cancel'), onConfirmPin && /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: handleConfirm,
-    className: "bg-[#138808] hover:bg-[#0E6606] text-white font-black px-6 py-2.5 rounded-xl text-xs uppercase tracking-wider transition shadow-lg flex items-center space-x-1.5 cursor-pointer",
-    title: "Confirm chosen pin coordinates for grievance report",
-    "aria-label": "Confirm Pin Location"
-  }, /*#__PURE__*/React.createElement("span", null, "\u2713"), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'पिन पुष्टि करें' : lang === 'pa' ? 'ਪਿੰਨ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ' : 'Confirm Pin'))))));
+    onClick: () => onConfirmPin({
+      lat: coords.lat,
+      lng: coords.lng,
+      areaName
+    }),
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-4 py-2 rounded-lg text-sm transition flex items-center gap-1.5 cursor-pointer",
+    title: "Confirm selected spot coordinates",
+    "aria-label": "Confirm Spot Location"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Check",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", null, confirmLabel || (lang === 'hi' ? 'स्थान पुष्टि करें' : lang === 'pa' ? 'ਥਾਂ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ' : 'Confirm spot'))))));
 }
 
 // ========================================================
-// DRISHTI AI ASSISTANT PANEL (HOOK-SAFE WRAPPER + INNER)
+// INTERACTIVE LOCATION PICKER MAP MODAL (HOOK-SAFE WRAPPER)
+// ========================================================
+function LocationPickerMapModal(props) {
+  if (!props.isOpen) return null;
+  return /*#__PURE__*/React.createElement(LocationPickerMapModalInner, props);
+}
+function LocationPickerMapModalInner({
+  onClose,
+  initialCoords,
+  initialArea,
+  onConfirmPin,
+  lang
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    className: "fixed inset-0 z-[60] bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-white rounded-xl shadow-lg max-w-2xl w-full max-h-[92vh] flex flex-col border border-slate-200 overflow-hidden"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-[#14213D] text-white p-4 flex items-center justify-between shrink-0"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2.5"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "MapPin",
+    size: 18,
+    className: "text-blue-400"
+  }), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
+    className: "text-base font-semibold leading-tight"
+  }, lang === 'hi' ? 'मानचित्र पर स्थान चुनें' : lang === 'pa' ? 'ਨਕਸ਼ੇ ਤੇ ਥਾਂ ਚੁਣੋ' : 'Pick a spot on the map'), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-300"
+  }, lang === 'hi' ? 'पिन खींचें या नक्शे पर टैप करें' : lang === 'pa' ? 'ਪਿੰਨ ਖਿੱਚੋ ਜਾਂ ਟੈਪ ਕਰੋ' : 'Move the pin to set exact coordinates'))), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: onClose,
+    className: "text-slate-300 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition cursor-pointer",
+    title: "Close map picker",
+    "aria-label": "Close"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "X",
+    size: 18
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "p-4 sm:p-5 overflow-y-auto custom-scrollbar"
+  }, /*#__PURE__*/React.createElement(LocationPickerCanvas, {
+    initialCoords: initialCoords,
+    initialArea: initialArea,
+    showCancel: true,
+    onCancel: onClose,
+    onConfirmPin: picked => {
+      onConfirmPin(picked);
+      onClose();
+    },
+    height: "320px",
+    lang: lang
+  }))));
+}
+
+// ========================================================
+// ASK DRISHTI ASSISTANT PANEL (CALM, UNCLUTTERED SLIDE-OVER)
 // ========================================================
 function DrishtiAiPanel(props) {
   if (!props.isOpen) return null;
@@ -4460,7 +4821,8 @@ function DrishtiAiPanelInner({
   lang,
   t
 }) {
-  const [aiTab, setAiTab] = useState(activeRole === 'officer' ? 'officer' : 'citizen');
+  const isOfficer = activeRole === 'officer';
+  const [aiTab, setAiTab] = useState('citizen');
   const [roughText, setRoughText] = useState('');
   const [isProcessing, setIsProcessing] = useState(false);
   const [polishedResult, setPolishedResult] = useState(null);
@@ -4493,14 +4855,13 @@ function DrishtiAiPanelInner({
         return;
       }
     } catch (err) {}
-    // Local fallback synthesis if offline / standalone HTML
     const inferred = inferIssueFromInput(roughText, 'Roads', lang);
     setPolishedResult({
       suggested_category: inferred.category,
       suggested_severity: inferred.severity,
       sla_hours: inferred.severity === 'Critical' ? 24 : 48,
       title: `${inferred.category}: ${roughText.slice(0, 60)}`,
-      polished_description: `Formal MoHUA Telemetry Report: ${roughText}. Classified as ${inferred.severity} priority (${inferred.confidence}% confidence). ${inferred.hazardText}.`
+      polished_description: `Formal report summary: ${roughText}. Suggested tier: ${inferred.severity}. ${inferred.hazardText}.`
     });
     setIsProcessing(false);
   };
@@ -4560,98 +4921,109 @@ function DrishtiAiPanelInner({
     } else {
       setTicketExplanation({
         found: false,
-        message: lang === 'hi' ? 'इस आईडी के लिए कोई शिकायत नहीं मिली।' : lang === 'pa' ? 'ਇਸ ਆਈਡੀ ਲਈ ਕੋਈ ਸ਼ਿਕਾਇਤ ਨਹੀਂ ਮਿਲੀ।' : 'No grievance found for this ID.'
+        message: lang === 'hi' ? 'इस आईडी के लिए कोई रिपोर्ट नहीं मिली।' : lang === 'pa' ? 'ਇਸ ਆਈਡੀ ਲਈ ਕੋਈ ਰਿਪੋਰਟ ਨਹੀਂ ਮਿਲੀ।' : 'No report found for this ID.'
       });
     }
   };
   return /*#__PURE__*/React.createElement("div", {
-    className: "fixed inset-0 z-50 bg-[#082842]/75 backdrop-blur-sm flex justify-end animate-fadeIn"
+    className: "fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex justify-end animate-fadeIn"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white w-full max-w-md h-full shadow-2xl flex flex-col border-l-4 border-[#FF671F] overflow-hidden"
+    className: "bg-white w-full sm:max-w-md h-full shadow-xl flex flex-col border-l border-slate-200 overflow-hidden"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#0B3B60] text-white p-4 sm:p-5 border-b-2 border-[#FF671F] flex items-center justify-between shrink-0"
+    className: "bg-[#14213D] text-white p-4 sm:p-5 flex items-center justify-between shrink-0"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2.5"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl animate-pulse"
-  }, "\u2728"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("h3", {
-    className: "text-base sm:text-lg font-black leading-tight"
-  }, lang === 'hi' ? 'दृष्टि एआई सहायक' : lang === 'pa' ? 'ਦ੍ਰਿਸ਼ਟੀ ਏਆਈ ਸਹਾਇਕ' : 'Drishti AI Assistant'), /*#__PURE__*/React.createElement("span", {
-    className: "bg-[#FF671F] text-white text-[9px] font-black uppercase px-2 py-0.5 rounded-full"
-  }, "MoHUA AI")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-300"
-  }, lang === 'hi' ? 'नागरिक शिकायत ड्राफ्टर एवं अधिकारी एनएलपी' : lang === 'pa' ? 'ਨਾਗਰਿਕ ਸ਼ਿਕਾਇਤ ਡ੍ਰਾਫਟਰ ਅਤੇ ਅਧਿਕਾਰੀ ਐਨਐਲਪੀ' : 'Citizen Grievance Polisher & Authority NLP'))), /*#__PURE__*/React.createElement("button", {
+    className: "flex items-center gap-3"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "w-9 h-9 rounded-lg bg-[#2563EB] flex items-center justify-center"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Sparkles",
+    size: 18,
+    className: "text-white"
+  })), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
+    className: "text-base font-semibold leading-tight"
+  }, lang === 'hi' ? 'दृष्टि सहायक' : lang === 'pa' ? 'ਦ੍ਰਿਸ਼ਟੀ ਸਹਾਇਕ' : 'Ask Drishti'), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-300"
+  }, lang === 'hi' ? 'एआई रिपोर्ट एवं स्थिति सहायक' : lang === 'pa' ? 'AI ਰਿਪੋਰਟ ਅਤੇ ਸਥਿਤੀ ਸਹਾਇਕ' : 'AI assistant for reports and status updates'))), /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: onClose,
-    className: "text-slate-300 hover:text-white bg-white/10 hover:bg-white/20 rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm transition cursor-pointer",
-    title: "Close Drishti AI Assistant",
-    "aria-label": "Close Drishti AI Assistant"
-  }, "\u2715")), /*#__PURE__*/React.createElement("div", {
-    className: "flex bg-slate-100 p-1.5 border-b border-slate-200 shrink-0",
+    className: "text-slate-300 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition cursor-pointer",
+    title: "Close Ask Drishti panel",
+    "aria-label": "Close Ask Drishti"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "X",
+    size: 18
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "flex bg-slate-100 p-1.5 border-b border-slate-200 shrink-0 gap-1",
     role: "tablist"
-  }, /*#__PURE__*/React.createElement("button", {
+  }, [{
+    id: 'citizen',
+    icon: 'FileEdit',
+    label: lang === 'hi' ? 'ड्राफ्ट मदद' : lang === 'pa' ? 'ਲਿਖਣ ਮਦਦ' : 'Write report'
+  }, {
+    id: 'status',
+    icon: 'Search',
+    label: lang === 'hi' ? 'टिकट स्थिति' : lang === 'pa' ? 'ਸਥਿਤੀ' : 'Status'
+  }, ...(isOfficer ? [{
+    id: 'officer',
+    icon: 'BarChart3',
+    label: lang === 'hi' ? 'अधिकारी क्वेरी' : lang === 'pa' ? 'ਅਧਿਕਾਰੀ' : 'Officer'
+  }] : []), {
+    id: 'guide',
+    icon: 'HelpCircle',
+    label: lang === 'hi' ? 'सहायता' : lang === 'pa' ? 'ਮਦਦ' : 'Guide'
+  }].map(tab => /*#__PURE__*/React.createElement("button", {
+    key: tab.id,
     type: "button",
-    onClick: () => setAiTab('citizen'),
-    className: `flex-1 py-1.5 px-2 rounded-lg text-xs font-bold transition flex items-center justify-center space-x-1.5 cursor-pointer ${aiTab === 'citizen' ? 'bg-[#0B3B60] text-white shadow' : 'text-slate-600 hover:text-[#0B3B60]'}`
-  }, /*#__PURE__*/React.createElement("span", null, "\u270D\uFE0F"), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'नागरिक ड्राफ्टर' : lang === 'pa' ? 'ਨਾਗਰਿਕ ਡ੍ਰਾਫਟਰ' : 'Citizen Drafter')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setAiTab('officer'),
-    className: `flex-1 py-1.5 px-2 rounded-lg text-xs font-bold transition flex items-center justify-center space-x-1.5 cursor-pointer ${aiTab === 'officer' ? 'bg-[#FF671F] text-white shadow' : 'text-slate-600 hover:text-[#0B3B60]'}`
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCCA"), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'अधिकारी क्वेरी' : lang === 'pa' ? 'ਅਧਿਕਾਰੀ ਕੁਏਰੀ' : 'Officer Query')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setAiTab('guide'),
-    className: `flex-1 py-1.5 px-2 rounded-lg text-xs font-bold transition flex items-center justify-center space-x-1.5 cursor-pointer ${aiTab === 'guide' ? 'bg-emerald-700 text-white shadow' : 'text-slate-600 hover:text-[#0B3B60]'}`
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCD6"), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'पोर्टल गाइड' : lang === 'pa' ? 'ਗਾਈਡ' : 'Guide'))), /*#__PURE__*/React.createElement("div", {
-    className: "flex-1 overflow-y-auto p-4 space-y-4 custom-scrollbar"
+    onClick: () => setAiTab(tab.id),
+    className: `flex-1 py-1.5 px-2 rounded-lg text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${aiTab === tab.id ? 'bg-white text-[#2563EB] shadow-sm border border-slate-200' : 'text-slate-600 hover:text-slate-900'}`
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: tab.icon,
+    size: 13
+  }), /*#__PURE__*/React.createElement("span", null, tab.label)))), /*#__PURE__*/React.createElement("div", {
+    className: "flex-1 overflow-y-auto p-4 sm:p-5 space-y-4 custom-scrollbar"
   }, aiTab === 'citizen' && /*#__PURE__*/React.createElement("div", {
     className: "space-y-4"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-orange-50 border border-orange-200 rounded-2xl p-3.5 text-xs text-[#0B3B60]"
   }, /*#__PURE__*/React.createElement("p", {
-    className: "font-bold flex items-center space-x-1"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCA1"), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'अपनी भाषा में साधारण शब्द लिखें:' : lang === 'pa' ? 'ਆਪਣੀ ਭਾਸ਼ਾ ਵਿੱਚ ਸਧਾਰਨ ਸ਼ਬਦ ਲਿਖੋ:' : 'Type rough thoughts in any language:')), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-600 mt-1"
-  }, lang === 'hi' ? 'जैसे: "अस्पताल के सामने बड़ा गड्ढा पानी भर गया दोपहिया फिसल रहे हैं"' : lang === 'pa' ? 'ਜਿਵੇਂ: "ਹਸਪਤਾਲ ਸਾਹਮਣੇ ਵੱਡਾ ਟੋਆ ਪਾਣੀ ਭਰਿਆ ਸਕੂਟਰ ਫਿਸਲ ਰਹੇ ਹਨ"' : 'e.g. "big water leak opposite hospital road breaking and bikes slipping"')), /*#__PURE__*/React.createElement("form", {
+    className: "text-sm text-slate-600"
+  }, lang === 'hi' ? 'अपने शब्दों में समस्या लिखें, दृष्टि इसे साफ रिपोर्ट में बदल देगी।' : lang === 'pa' ? 'ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਸਮੱਸਿਆ ਲਿਖੋ, ਦ੍ਰਿਸ਼ਟੀ ਇਸਨੂੰ ਸਾਫ਼ ਰਿਪੋਰਟ ਵਿੱਚ ਬਦਲੇਗੀ।' : 'Describe the issue in plain words and Drishti will prepare a clear report with category and priority.'), /*#__PURE__*/React.createElement("form", {
     onSubmit: handlePolishNotes,
-    className: "space-y-2.5"
+    className: "space-y-3"
   }, /*#__PURE__*/React.createElement("textarea", {
     rows: "3",
     value: roughText,
     onChange: e => setRoughText(e.target.value),
-    placeholder: lang === 'hi' ? 'यहाँ अपनी समस्या के बारे में लिखें...' : lang === 'pa' ? 'ਇੱਥੇ ਆਪਣੀ ਸਮੱਸਿਆ ਬਾਰੇ ਲਿਖੋ...' : 'Describe what you saw in plain words...',
-    className: "w-full bg-[#F4F7FA] border border-slate-300 rounded-xl p-3 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
+    placeholder: lang === 'hi' ? 'जैसे: अस्पताल के पास गड्ढा और पानी भर गया...' : lang === 'pa' ? 'ਜਿਵੇਂ: ਹਸਪਤਾਲ ਨੇੜੇ ਟੋਆ ਅਤੇ ਪਾਣੀ ਭਰਿਆ...' : 'e.g. "big pothole opposite hospital road breaking"',
+    className: "w-full bg-white border border-slate-300 rounded-lg p-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
   }), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap gap-1.5"
-  }, [lang === 'hi' ? 'अस्पताल के पास गहरा गड्ढा' : lang === 'pa' ? 'ਹਸਪਤਾਲ ਨੇੜੇ ਡੂੰਘਾ ਟੋਆ' : 'Deep crater near hospital', lang === 'hi' ? 'खुले तार स्ट्रीटलाइट पोल' : lang === 'pa' ? 'ਖੁੱਲ੍ਹੀਆਂ ਤਾਰਾਂ ਸਟ੍ਰੀਟਲਾਈਟ ਪੋਲ' : 'Sparking wires on streetlight', lang === 'hi' ? 'सब्जी मंडी में कचरा डंप' : lang === 'pa' ? 'ਸਬਜ਼ੀ ਮੰਡੀ ਵਿੱਚ ਕੂੜਾ ਡੰਪ' : 'Garbage dump overflowing'].map((preset, idx) => /*#__PURE__*/React.createElement("button", {
+    className: "flex flex-wrap gap-2"
+  }, [lang === 'hi' ? 'अस्पताल के पास गहरा गड्ढा' : lang === 'pa' ? 'ਹਸਪਤਾਲ ਨੇੜੇ ਡੂੰਘਾ ਟੋਆ' : 'Deep crater near hospital', lang === 'hi' ? 'खुले तार स्ट्रीटलाइट पोल' : lang === 'pa' ? 'ਖੁੱਲ੍ਹੀਆਂ ਤਾਰਾਂ ਸਟ੍ਰੀਟਲਾਈਟ' : 'Sparking streetlight wires', lang === 'hi' ? 'सब्जी मंडी में कचरा' : lang === 'pa' ? 'ਸਬਜ਼ੀ ਮੰਡੀ ਵਿੱਚ ਕੂੜਾ' : 'Overflowing garbage bin'].map((preset, idx) => /*#__PURE__*/React.createElement("button", {
     key: idx,
     type: "button",
     onClick: () => setRoughText(preset),
-    className: "text-[10px] bg-slate-100 hover:bg-orange-100 text-[#0B3B60] hover:text-[#FF671F] font-bold px-2 py-1 rounded-md border border-slate-300 transition cursor-pointer"
+    className: "text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-2.5 py-1 rounded-md border border-slate-200 transition cursor-pointer"
   }, "+ ", preset))), /*#__PURE__*/React.createElement("button", {
     type: "submit",
     disabled: isProcessing || !roughText.trim(),
-    className: "w-full bg-[#FF671F] hover:bg-[#E05514] disabled:opacity-40 text-white font-black py-2.5 rounded-xl text-xs uppercase tracking-wider transition shadow cursor-pointer flex items-center justify-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, isProcessing ? '⏳' : '✨'), /*#__PURE__*/React.createElement("span", null, isProcessing ? lang === 'hi' ? 'एआई विश्लेषण कर रहा है...' : lang === 'pa' ? 'ਏਆਈ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰ ਰਿਹਾ ਹੈ...' : 'Drishti AI Polishing...' : lang === 'hi' ? 'शिकायत को औपचारिक रूप दें' : lang === 'pa' ? 'ਸ਼ਿਕਾਇਤ ਨੂੰ ਰਸਮੀ ਰੂਪ ਦਿਓ' : 'Polish Complaint with AI'))), polishedResult && /*#__PURE__*/React.createElement("div", {
-    className: "bg-emerald-50/70 border-2 border-emerald-300 rounded-2xl p-4 space-y-3 animate-fadeIn"
+    className: "w-full bg-[#2563EB] hover:bg-[#1D4ED8] disabled:opacity-40 text-white font-semibold py-2.5 rounded-lg text-sm transition cursor-pointer flex items-center justify-center gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Sparkles",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", null, isProcessing ? 'Preparing...' : lang === 'hi' ? 'रिपोर्ट तैयार करें' : lang === 'pa' ? 'ਰਿਪੋਰਟ ਤਿਆਰ ਕਰੋ' : 'Draft report with Drishti'))), polishedResult && /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3 animate-fadeIn"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between"
+    className: "flex items-center justify-between gap-2"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-black uppercase text-emerald-800 tracking-wider"
-  }, "\u2713 ", lang === 'hi' ? 'एआई संरचित रिपोर्ट ड्राफ्ट' : lang === 'pa' ? 'ਏਆਈ ਤਿਆਰ ਕੀਤੀ ਰਿਪੋਰਟ' : 'AI Structured Grievance Draft'), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] font-bold bg-[#DC2626] text-white px-2 py-0.5 rounded shadow-sm"
-  }, polishedResult.suggested_severity, " (SLA: ", polishedResult.sla_hours, "h)")), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1"
-  }, /*#__PURE__*/React.createElement("p", {
-    className: "text-xs font-black text-[#0B3B60]"
+    className: "text-xs font-semibold text-slate-700"
+  }, "Suggested report draft"), /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: polishedResult.suggested_severity,
+    t: t
+  })), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm font-semibold text-slate-900"
   }, polishedResult.title), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-slate-700 leading-relaxed bg-white/80 p-2.5 rounded-xl border border-emerald-200"
-  }, polishedResult.polished_description)), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between text-[11px] font-bold text-slate-600"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCC1 ", t?.categories?.[polishedResult.suggested_category] || polishedResult.suggested_category), /*#__PURE__*/React.createElement("span", {
-    className: "text-emerald-700"
-  }, "\u2713 MoHUA Compliant")), /*#__PURE__*/React.createElement("button", {
+    className: "text-xs text-slate-700 leading-relaxed bg-white p-3 rounded-lg border border-slate-200"
+  }, polishedResult.polished_description), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between text-xs text-slate-600"
+  }, /*#__PURE__*/React.createElement("span", null, "Category: ", /*#__PURE__*/React.createElement("strong", null, t?.categories?.[polishedResult.suggested_category] || polishedResult.suggested_category)), /*#__PURE__*/React.createElement("span", null, "Target SLA: ", polishedResult.sla_hours, "h")), /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: () => {
       if (onApplyPolishedDraft) {
@@ -4664,49 +5036,65 @@ function DrishtiAiPanelInner({
       }
       onClose();
     },
-    className: "w-full bg-[#138808] hover:bg-[#0E6606] text-white font-black py-2 rounded-xl text-xs uppercase tracking-wider transition shadow flex items-center justify-center space-x-1 cursor-pointer"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCCB"), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'इस ड्राफ्ट को रिपोर्ट में लागू करें' : lang === 'pa' ? 'ਇਸ ਡ੍ਰਾਫਟ ਨੂੰ ਰਿਪੋਰਟ ਵਿੱਚ ਵਰਤੋ' : 'Apply to Grievance Report'))), /*#__PURE__*/React.createElement("div", {
-    className: "border-t border-slate-200 pt-3 space-y-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold text-[#0B3B60] block"
-  }, "\uD83D\uDD0D ", lang === 'hi' ? 'शिकायत स्थिति की व्याख्या (टिकट आईडी द्वारा):' : lang === 'pa' ? 'ਸ਼ਿਕਾਇਤ ਸਥਿਤੀ ਦੀ ਵਿਆਖਿਆ (ਟਿਕਟ ਆਈਡੀ ਦੁਆਰਾ):' : 'Explain Ticket Lifecycle (by ID):'), /*#__PURE__*/React.createElement("div", {
+    className: "w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold py-2.5 rounded-lg text-sm transition flex items-center justify-center gap-2 cursor-pointer"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "ArrowRight",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'रिपोर्ट फॉर्म में भरें' : lang === 'pa' ? 'ਰਿਪੋਰਟ ਫਾਰਮ ਵਿੱਚ ਭਰੋ' : 'Use this in Report a problem')))), aiTab === 'status' && /*#__PURE__*/React.createElement("div", {
+    className: "space-y-4"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Enter any ticket ID to see its current stage, priority reason, and expected resolution window."), /*#__PURE__*/React.createElement("div", {
     className: "flex gap-2"
   }, /*#__PURE__*/React.createElement("input", {
     type: "text",
     value: ticketSearch,
     onChange: e => setTicketSearch(e.target.value),
+    onKeyDown: e => {
+      if (e.key === 'Enter') handleExplainTicket(ticketSearch);
+    },
     placeholder: "e.g. ND-2026-84920",
-    className: "flex-1 bg-[#F4F7FA] border border-slate-300 rounded-xl px-3 py-1.5 text-xs font-mono font-bold uppercase focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
+    className: "flex-1 bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm font-mono uppercase focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
   }), /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: () => handleExplainTicket(ticketSearch),
-    className: "bg-[#0B3B60] hover:bg-[#082842] text-white px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer"
-  }, "Explain")), ticketExplanation && /*#__PURE__*/React.createElement("div", {
-    className: `p-3 rounded-xl border text-xs ${ticketExplanation.found ? 'bg-blue-50 border-blue-200 text-[#0B3B60]' : 'bg-red-50 border-red-200 text-red-800'}`
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white px-4 py-2 rounded-lg text-sm font-semibold transition cursor-pointer"
+  }, "Check")), ticketExplanation ? /*#__PURE__*/React.createElement("div", {
+    className: `p-4 rounded-xl border text-sm ${ticketExplanation.found ? 'bg-slate-50 border-slate-200' : 'bg-red-50 border-red-200 text-red-800'}`
   }, ticketExplanation.found ? /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1"
-  }, /*#__PURE__*/React.createElement("p", {
-    className: "font-bold"
-  }, "\uD83C\uDFAB ", ticketExplanation.issue.id, " \u2014 ", t?.statuses?.[ticketExplanation.issue.status] || ticketExplanation.issue.status), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-700"
-  }, "Assigned: ", /*#__PURE__*/React.createElement("strong", null, getLoc(ticketExplanation.issue, 'assignedDept', lang)), " (", getLoc(ticketExplanation.issue, 'assignedCrew', lang), ")"), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-700"
-  }, "SLA Remaining: ", /*#__PURE__*/React.createElement("strong", null, ticketExplanation.issue.slaHoursRemaining, "h")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-blue-900 bg-white/70 p-2 rounded border border-blue-200 mt-1"
-  }, "\u2139\uFE0F ", getLoc(ticketExplanation.issue, 'contextReason', lang))) : /*#__PURE__*/React.createElement("p", null, "\u26A0\uFE0F ", ticketExplanation.message)))), aiTab === 'officer' && /*#__PURE__*/React.createElement("div", {
-    className: "space-y-4"
+    className: "space-y-2"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-slate-100 border border-slate-300 rounded-2xl p-3 text-xs text-[#0B3B60]"
-  }, /*#__PURE__*/React.createElement("p", {
-    className: "font-bold flex items-center space-x-1"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFDB\uFE0F"), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'अधिकारी डेटा क्वेरी सहायक:' : lang === 'pa' ? 'ਅਧਿਕਾਰੀ ਡਾਟਾ ਕੁਏਰੀ ਸਹਾਇਕ:' : 'Authority Triage Intelligence:')), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-600 mt-0.5"
-  }, lang === 'hi' ? 'नगर पालिका डेटाबेस पर प्राकृतिक भाषा में प्रश्न पूछें।' : lang === 'pa' ? 'ਨਗਰ ਨਿਗਮ ਡਾਟਾਬੇਸ ਤੇ ਸਵਾਲ ਪੁੱਛੋ।' : 'Ask questions over live grievances, wards, and SLA countdowns.')), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1.5"
+    className: "flex items-center justify-between gap-2"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-bold text-slate-600 block"
-  }, lang === 'hi' ? 'त्वरित क्वेरी विकल्प:' : lang === 'pa' ? 'ਤੁਰੰਤ ਕੁਏਰੀ ਵਿਕਲਪ:' : 'Quick Query Presets:'), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-col gap-1.5"
+    className: "font-mono text-xs font-semibold text-[#2563EB]"
+  }, ticketExplanation.issue.id), /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: ticketExplanation.issue.severityTier || ticketExplanation.issue.severity,
+    t: t
+  })), /*#__PURE__*/React.createElement("p", {
+    className: "font-semibold text-slate-900"
+  }, getLoc(ticketExplanation.issue, 'title', lang)), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600"
+  }, "Status: ", /*#__PURE__*/React.createElement("strong", null, t?.statuses?.[ticketExplanation.issue.status] || ticketExplanation.issue.status), " \xB7 SLA left: ", /*#__PURE__*/React.createElement("strong", null, ticketExplanation.issue.slaHoursRemaining, "h")), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600"
+  }, "Team: ", getLoc(ticketExplanation.issue, 'assignedDept', lang), " (", getLoc(ticketExplanation.issue, 'assignedCrew', lang), ")"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-700 bg-white p-2.5 rounded-lg border border-slate-200"
+  }, getLoc(ticketExplanation.issue, 'contextReason', lang))) : /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-semibold"
+  }, ticketExplanation.message)) : /*#__PURE__*/React.createElement(EmptyStateCard, {
+    icon: "Search",
+    title: "Check ticket progress",
+    description: "Try looking up a sample ticket ID like CIV-84920.",
+    actionLabel: "Explain sample ticket",
+    onAction: () => {
+      setTicketSearch('CIV-84920');
+      handleExplainTicket('CIV-84920');
+    }
+  })), aiTab === 'officer' && isOfficer && /*#__PURE__*/React.createElement("div", {
+    className: "space-y-4"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Ask questions across open issues, ward hotspots, and SLA timers."), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2"
   }, ['Which critical issues are in the triage queue?', 'Show streetlight defect reports', 'Summarize Ward 4 complaints and sensitive zones', 'What is the average SLA turnaround time?'].map((preset, idx) => /*#__PURE__*/React.createElement("button", {
     key: idx,
     type: "button",
@@ -4714,10 +5102,11 @@ function DrishtiAiPanelInner({
       setOfficerQuery(preset);
       handleOfficerAsk(preset);
     },
-    className: "text-left text-xs bg-slate-50 hover:bg-orange-50 text-[#0B3B60] hover:text-[#FF671F] font-semibold p-2.5 rounded-xl border border-slate-200 transition cursor-pointer flex items-center justify-between group"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCAC ", preset), /*#__PURE__*/React.createElement("span", {
-    className: "opacity-0 group-hover:opacity-100 text-xs"
-  }, "\u2192"))))), /*#__PURE__*/React.createElement("form", {
+    className: "w-full text-left text-xs bg-slate-50 hover:bg-[#EFF6FF] text-slate-800 hover:text-[#2563EB] font-semibold p-2.5 rounded-lg border border-slate-200 transition cursor-pointer flex items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("span", null, preset), /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "ArrowRight",
+    size: 13
+  })))), /*#__PURE__*/React.createElement("form", {
     onSubmit: e => {
       e.preventDefault();
       handleOfficerAsk();
@@ -4727,69 +5116,769 @@ function DrishtiAiPanelInner({
     type: "text",
     value: officerQuery,
     onChange: e => setOfficerQuery(e.target.value),
-    placeholder: "Ask any question over municipal issues...",
-    className: "flex-1 bg-[#F4F7FA] border border-slate-300 rounded-xl px-3 py-2 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#FF671F]"
+    placeholder: "Ask about issues, wards, or SLAs...",
+    className: "flex-1 bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
   }), /*#__PURE__*/React.createElement("button", {
     type: "submit",
     disabled: isProcessing || !officerQuery.trim(),
-    className: "bg-[#FF671F] hover:bg-[#E05514] text-white px-4 py-2 rounded-xl text-xs font-bold transition flex items-center space-x-1 cursor-pointer shrink-0"
-  }, /*#__PURE__*/React.createElement("span", null, isProcessing ? '⏳' : '⚡'), /*#__PURE__*/React.createElement("span", null, "Ask"))), officerAnswer && /*#__PURE__*/React.createElement("div", {
-    className: "bg-orange-50/70 border-2 border-orange-200 rounded-2xl p-4 space-y-3 animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2 text-xs font-black text-[#FF671F] uppercase"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83E\uDD16"), /*#__PURE__*/React.createElement("span", null, "Drishti Municipal Synthesis")), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-[#0B3B60] font-bold leading-relaxed"
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white px-4 py-2 rounded-lg text-sm font-semibold transition cursor-pointer shrink-0"
+  }, isProcessing ? '...' : 'Ask')), officerAnswer && /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-900 font-semibold leading-relaxed"
   }, officerAnswer.answer), officerAnswer.data_points && /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1.5 pt-1"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] font-bold uppercase text-slate-500 tracking-wider"
-  }, "Matched Grievance Records:"), officerAnswer.data_points.map((dp, i) => /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1.5"
+  }, officerAnswer.data_points.map((dp, i) => /*#__PURE__*/React.createElement("div", {
     key: i,
-    className: "bg-white p-2 rounded-lg border border-orange-200 text-xs flex items-center justify-between gap-2"
+    className: "bg-white p-2.5 rounded-lg border border-slate-200 text-xs flex items-center justify-between gap-2"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "font-mono font-bold text-[#0B3B60] shrink-0"
+    className: "font-mono font-semibold text-[#2563EB] shrink-0"
   }, dp.id || dp.metric), /*#__PURE__*/React.createElement("span", {
-    className: "text-slate-600 truncate"
+    className: "text-slate-700 truncate"
   }, dp.title || dp.value), dp.severity && /*#__PURE__*/React.createElement(SeverityTierBadge, {
     tier: dp.tier || dp.severity,
     severity: dp.severity,
     t: t
   })))))), aiTab === 'guide' && /*#__PURE__*/React.createElement("div", {
-    className: "space-y-3 text-xs text-[#102A43]"
+    className: "space-y-3 text-sm text-slate-700"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-blue-50 border border-blue-200 rounded-2xl p-3.5 space-y-1.5"
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-1"
   }, /*#__PURE__*/React.createElement("h4", {
-    className: "font-black text-[#0B3B60] flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDDFA\uFE0F"), /*#__PURE__*/React.createElement("span", null, "How to Pin Exact Location on Map")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-700 leading-relaxed"
-  }, "In the Grievance Report form, tap ", /*#__PURE__*/React.createElement("strong", null, "\"\uD83D\uDDFA\uFE0F Pick on map\""), ". Drag the red pin or tap anywhere on the map, or search landmarks like \"Civil Hospital\". Tap ", /*#__PURE__*/React.createElement("strong", null, "\"\u2713 Confirm Pin\""), ".")), /*#__PURE__*/React.createElement("div", {
-    className: "bg-emerald-50 border border-emerald-200 rounded-2xl p-3.5 space-y-1.5"
+    className: "font-semibold text-slate-900 flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Camera",
+    size: 15,
+    className: "text-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("span", null, "3-Step reporting")), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600"
+  }, "1. Upload a photo or QR tag, 2. Pick a spot on the map, 3. Select category, speak or type details, and submit.")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-1"
   }, /*#__PURE__*/React.createElement("h4", {
-    className: "font-black text-emerald-950 flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFF7\uFE0F"), /*#__PURE__*/React.createElement("span", null, "Asset QR Tag Scanning")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-700 leading-relaxed"
-  }, "Scan or enter official asset tag IDs (e.g. ", /*#__PURE__*/React.createElement("code", null, "TAG-SL-402"), ") via URL ", /*#__PURE__*/React.createElement("code", null, "?tag=TAG-SL-402"), " or inside the Report form to auto-fill asset category and coordinates.")), /*#__PURE__*/React.createElement("div", {
-    className: "bg-amber-50 border border-amber-200 rounded-2xl p-3.5 space-y-1.5"
+    className: "font-semibold text-slate-900 flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "QrCode",
+    size: 15,
+    className: "text-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("span", null, "Scan a QR tag")), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600"
+  }, "Scan street tags like ", /*#__PURE__*/React.createElement("code", null, "TAG-SL-402"), " using camera or image upload to fill asset location automatically.")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-1"
   }, /*#__PURE__*/React.createElement("h4", {
-    className: "font-black text-amber-950 flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFA4"), /*#__PURE__*/React.createElement("span", null, "Multilingual Voice Dictation")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-700 leading-relaxed"
-  }, "Use the Voice Input button next to Detailed Description in English (India), Hindi, or Punjabi.")), /*#__PURE__*/React.createElement("div", {
-    className: "bg-purple-50 border border-purple-200 rounded-2xl p-3.5 space-y-1.5"
+    className: "font-semibold text-slate-900 flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Mic",
+    size: 15,
+    className: "text-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("span", null, "Voice dictation")), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600"
+  }, "Dictate your complaint in English, Hindi, or Punjabi in Step 3 using Chrome or Edge.")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-1"
   }, /*#__PURE__*/React.createElement("h4", {
-    className: "font-black text-purple-950 flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDC41\uFE0F"), /*#__PURE__*/React.createElement("span", null, "Accessibility Controls")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-700 leading-relaxed"
-  }, "Scale text from 14px to 22px in rem units using ", /*#__PURE__*/React.createElement("strong", null, "A- | A | A+"), ", toggle High Contrast (WCAG AA), or switch Light/Dark themes in the utility bar."))))));
+    className: "font-semibold text-slate-900 flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Type",
+    size: 15,
+    className: "text-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("span", null, "Text size & themes")), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600"
+  }, "Use ", /*#__PURE__*/React.createElement("strong", null, "A- | A | A+"), " in the top bar for 14px\u201322px text scaling, and switch themes in the utility strip."))))));
 }
 
 // ========================================================
-// COMPONENT: HEADER & CIVIC ACCESSIBILITY NAV
+// PAN-INDIA STATES, DISTRICTS, PINCODES & MUNICIPAL CORP AUTO-LINKER
 // ========================================================
-function Header({
+const INDIA_JURISDICTION_CATALOG = {
+  'Punjab': [{
+    district: 'Kapurthala (Phagwara)',
+    pincode: '144401',
+    lat: 31.2536,
+    lng: 75.7037,
+    ulb: 'Municipal Corporation Phagwara (MCP)',
+    dept: 'Department of Local Government, Govt. of Punjab'
+  }, {
+    district: 'Ludhiana',
+    pincode: '141001',
+    lat: 30.9010,
+    lng: 75.8573,
+    ulb: 'Municipal Corporation Ludhiana (MCL)',
+    dept: 'Department of Local Government, Govt. of Punjab'
+  }, {
+    district: 'Amritsar',
+    pincode: '143001',
+    lat: 31.6340,
+    lng: 74.8723,
+    ulb: 'Municipal Corporation Amritsar (MCA)',
+    dept: 'Department of Local Government, Govt. of Punjab'
+  }, {
+    district: 'Jalandhar',
+    pincode: '144001',
+    lat: 31.3260,
+    lng: 75.5762,
+    ulb: 'Municipal Corporation Jalandhar (MCJ)',
+    dept: 'Department of Local Government, Govt. of Punjab'
+  }, {
+    district: 'Patiala',
+    pincode: '147001',
+    lat: 30.3398,
+    lng: 76.3869,
+    ulb: 'Municipal Corporation Patiala (MCP)',
+    dept: 'Department of Local Government, Govt. of Punjab'
+  }, {
+    district: 'SAS Nagar (Mohali)',
+    pincode: '160055',
+    lat: 30.7046,
+    lng: 76.7179,
+    ulb: 'Municipal Corporation SAS Nagar (Mohali)',
+    dept: 'Department of Local Government, Govt. of Punjab'
+  }],
+  'Chandigarh': [{
+    district: 'Chandigarh',
+    pincode: '160017',
+    lat: 30.7333,
+    lng: 76.7794,
+    ulb: 'Municipal Corporation Chandigarh (MCC)',
+    dept: 'Chandigarh Administration Urban Local Bodies Dept.'
+  }],
+  'Delhi': [{
+    district: 'New Delhi',
+    pincode: '110001',
+    lat: 28.6139,
+    lng: 77.2090,
+    ulb: 'New Delhi Municipal Council (NDMC)',
+    dept: 'Dept. of Urban Development, Govt. of NCT Delhi'
+  }, {
+    district: 'Central Delhi',
+    pincode: '110002',
+    lat: 28.6415,
+    lng: 77.2219,
+    ulb: 'Municipal Corporation of Delhi (MCD)',
+    dept: 'Dept. of Urban Development, Govt. of NCT Delhi'
+  }, {
+    district: 'South Delhi',
+    pincode: '110017',
+    lat: 28.5245,
+    lng: 77.2066,
+    ulb: 'Municipal Corporation of Delhi (MCD South Zone)',
+    dept: 'Dept. of Urban Development, Govt. of NCT Delhi'
+  }],
+  'Maharashtra': [{
+    district: 'Mumbai',
+    pincode: '400001',
+    lat: 19.0760,
+    lng: 72.8777,
+    ulb: 'Brihanmumbai Municipal Corporation (BMC)',
+    dept: 'Urban Development Dept., Govt. of Maharashtra'
+  }, {
+    district: 'Pune',
+    pincode: '411001',
+    lat: 18.5204,
+    lng: 73.8567,
+    ulb: 'Pune Municipal Corporation (PMC)',
+    dept: 'Urban Development Dept., Govt. of Maharashtra'
+  }, {
+    district: 'Nagpur',
+    pincode: '440001',
+    lat: 21.1458,
+    lng: 79.0882,
+    ulb: 'Nagpur Municipal Corporation (NMC)',
+    dept: 'Urban Development Dept., Govt. of Maharashtra'
+  }, {
+    district: 'Thane',
+    pincode: '400601',
+    lat: 19.2183,
+    lng: 72.9781,
+    ulb: 'Thane Municipal Corporation (TMC)',
+    dept: 'Urban Development Dept., Govt. of Maharashtra'
+  }],
+  'Karnataka': [{
+    district: 'Bengaluru Urban',
+    pincode: '560001',
+    lat: 12.9716,
+    lng: 77.5946,
+    ulb: 'Bruhat Bengaluru Mahanagara Palike (BBMP)',
+    dept: 'Urban Development Dept., Govt. of Karnataka'
+  }, {
+    district: 'Mysuru',
+    pincode: '570001',
+    lat: 12.2958,
+    lng: 76.6394,
+    ulb: 'Mysuru City Corporation (MCC)',
+    dept: 'Urban Development Dept., Govt. of Karnataka'
+  }, {
+    district: 'Dakshina Kannada (Mangaluru)',
+    pincode: '575001',
+    lat: 12.9141,
+    lng: 74.8560,
+    ulb: 'Mangaluru City Corporation',
+    dept: 'Urban Development Dept., Govt. of Karnataka'
+  }],
+  'Tamil Nadu': [{
+    district: 'Chennai',
+    pincode: '600001',
+    lat: 13.0827,
+    lng: 80.2707,
+    ulb: 'Greater Chennai Corporation (GCC)',
+    dept: 'Municipal Admin. & Water Supply Dept., Govt. of Tamil Nadu'
+  }, {
+    district: 'Coimbatore',
+    pincode: '641001',
+    lat: 11.0168,
+    lng: 76.9558,
+    ulb: 'Coimbatore City Municipal Corporation (CCMC)',
+    dept: 'Municipal Admin. & Water Supply Dept., Govt. of Tamil Nadu'
+  }, {
+    district: 'Madurai',
+    pincode: '625001',
+    lat: 9.9252,
+    lng: 78.1198,
+    ulb: 'Madurai Municipal Corporation',
+    dept: 'Municipal Admin. & Water Supply Dept., Govt. of Tamil Nadu'
+  }],
+  'Telangana': [{
+    district: 'Hyderabad',
+    pincode: '500001',
+    lat: 17.3850,
+    lng: 78.4867,
+    ulb: 'Greater Hyderabad Municipal Corporation (GHMC)',
+    dept: 'MA&UD Department, Govt. of Telangana'
+  }, {
+    district: 'Warangal',
+    pincode: '506002',
+    lat: 17.9689,
+    lng: 79.5941,
+    ulb: 'Greater Warangal Municipal Corporation (GWMC)',
+    dept: 'MA&UD Department, Govt. of Telangana'
+  }],
+  'Uttar Pradesh': [{
+    district: 'Lucknow',
+    pincode: '226001',
+    lat: 26.8467,
+    lng: 80.9462,
+    ulb: 'Lucknow Municipal Corporation (LMC)',
+    dept: 'Department of Urban Development, Govt. of Uttar Pradesh'
+  }, {
+    district: 'Gautam Buddha Nagar (Noida)',
+    pincode: '201301',
+    lat: 28.5355,
+    lng: 77.3910,
+    ulb: 'New Okhla Industrial Development Authority (NOIDA)',
+    dept: 'Department of Urban Development, Govt. of Uttar Pradesh'
+  }, {
+    district: 'Varanasi',
+    pincode: '221001',
+    lat: 25.3176,
+    lng: 82.9739,
+    ulb: 'Varanasi Municipal Corporation (Nagar Nigam)',
+    dept: 'Department of Urban Development, Govt. of Uttar Pradesh'
+  }, {
+    district: 'Kanpur Nagar',
+    pincode: '208001',
+    lat: 26.4499,
+    lng: 80.3319,
+    ulb: 'Kanpur Municipal Corporation (KNN)',
+    dept: 'Department of Urban Development, Govt. of Uttar Pradesh'
+  }],
+  'West Bengal': [{
+    district: 'Kolkata',
+    pincode: '700001',
+    lat: 22.5726,
+    lng: 88.3639,
+    ulb: 'Kolkata Municipal Corporation (KMC)',
+    dept: 'Urban Development & Municipal Affairs, Govt. of West Bengal'
+  }, {
+    district: 'Howrah',
+    pincode: '711101',
+    lat: 22.5958,
+    lng: 88.2636,
+    ulb: 'Howrah Municipal Corporation (HMC)',
+    dept: 'Urban Development & Municipal Affairs, Govt. of West Bengal'
+  }],
+  'Gujarat': [{
+    district: 'Ahmedabad',
+    pincode: '380001',
+    lat: 23.0225,
+    lng: 72.5714,
+    ulb: 'Amdavad Municipal Corporation (AMC)',
+    dept: 'Urban Development Dept., Govt. of Gujarat'
+  }, {
+    district: 'Surat',
+    pincode: '395003',
+    lat: 21.1702,
+    lng: 72.8311,
+    ulb: 'Surat Municipal Corporation (SMC)',
+    dept: 'Urban Development Dept., Govt. of Gujarat'
+  }, {
+    district: 'Vadodara',
+    pincode: '390001',
+    lat: 22.3072,
+    lng: 73.1812,
+    ulb: 'Vadodara Municipal Corporation (VMC)',
+    dept: 'Urban Development Dept., Govt. of Gujarat'
+  }],
+  'Rajasthan': [{
+    district: 'Jaipur',
+    pincode: '302001',
+    lat: 26.9124,
+    lng: 75.7873,
+    ulb: 'Jaipur Municipal Corporation Greater (JMC)',
+    dept: 'Local Self Government Dept., Govt. of Rajasthan'
+  }, {
+    district: 'Udaipur',
+    pincode: '313001',
+    lat: 24.5854,
+    lng: 73.7125,
+    ulb: 'Udaipur Municipal Corporation',
+    dept: 'Local Self Government Dept., Govt. of Rajasthan'
+  }],
+  'Madhya Pradesh': [{
+    district: 'Indore',
+    pincode: '452001',
+    lat: 22.7196,
+    lng: 75.8577,
+    ulb: 'Indore Municipal Corporation (IMC)',
+    dept: 'Urban Development & Housing Dept., Govt. of MP'
+  }, {
+    district: 'Bhopal',
+    pincode: '462001',
+    lat: 23.2599,
+    lng: 77.4126,
+    ulb: 'Bhopal Municipal Corporation (BMC)',
+    dept: 'Urban Development & Housing Dept., Govt. of MP'
+  }],
+  'Bihar': [{
+    district: 'Patna',
+    pincode: '800001',
+    lat: 25.5941,
+    lng: 85.1376,
+    ulb: 'Patna Municipal Corporation (PMC)',
+    dept: 'Urban Development & Housing Dept., Govt. of Bihar'
+  }],
+  'Haryana': [{
+    district: 'Gurugram',
+    pincode: '122001',
+    lat: 28.4595,
+    lng: 77.0266,
+    ulb: 'Municipal Corporation of Gurugram (MCG)',
+    dept: 'Directorate of Urban Local Bodies, Govt. of Haryana'
+  }, {
+    district: 'Faridabad',
+    pincode: '121001',
+    lat: 28.4089,
+    lng: 77.3178,
+    ulb: 'Municipal Corporation Faridabad (MCF)',
+    dept: 'Directorate of Urban Local Bodies, Govt. of Haryana'
+  }],
+  'Kerala': [{
+    district: 'Ernakulam (Kochi)',
+    pincode: '682001',
+    lat: 9.9312,
+    lng: 76.2673,
+    ulb: 'Kochi Municipal Corporation',
+    dept: 'Local Self Government Dept., Govt. of Kerala'
+  }, {
+    district: 'Thiruvananthapuram',
+    pincode: '695001',
+    lat: 8.5241,
+    lng: 76.9366,
+    ulb: 'Thiruvananthapuram Municipal Corporation',
+    dept: 'Local Self Government Dept., Govt. of Kerala'
+  }],
+  'Odisha': [{
+    district: 'Khordha (Bhubaneswar)',
+    pincode: '751001',
+    lat: 20.2961,
+    lng: 85.8245,
+    ulb: 'Bhubaneswar Municipal Corporation (BMC)',
+    dept: 'Housing & Urban Development Dept., Govt. of Odisha'
+  }],
+  'Assam': [{
+    district: 'Kamrup Metro (Guwahati)',
+    pincode: '781001',
+    lat: 26.1445,
+    lng: 91.7362,
+    ulb: 'Guwahati Municipal Corporation (GMC)',
+    dept: 'Department of Housing & Urban Affairs, Govt. of Assam'
+  }],
+  'Andhra Pradesh': [{
+    district: 'Visakhapatnam',
+    pincode: '530001',
+    lat: 17.6868,
+    lng: 83.2185,
+    ulb: 'Greater Visakhapatnam Municipal Corporation (GVMC)',
+    dept: 'MA&UD Department, Govt. of Andhra Pradesh'
+  }],
+  'Arunachal Pradesh': [{
+    district: 'Papum Pare (Itanagar)',
+    pincode: '791111',
+    lat: 27.0844,
+    lng: 93.6053,
+    ulb: 'Itanagar Municipal Corporation (IMC)',
+    dept: 'Dept. of Urban Development, Govt. of Arunachal Pradesh'
+  }],
+  'Chhattisgarh': [{
+    district: 'Raipur',
+    pincode: '492001',
+    lat: 21.2514,
+    lng: 81.6296,
+    ulb: 'Raipur Municipal Corporation (RMC)',
+    dept: 'Urban Administration Dept., Govt. of Chhattisgarh'
+  }],
+  'Goa': [{
+    district: 'North Goa (Panaji)',
+    pincode: '403001',
+    lat: 15.4909,
+    lng: 73.8278,
+    ulb: 'Corporation of the City of Panaji (CCP)',
+    dept: 'Directorate of Municipal Admin., Govt. of Goa'
+  }],
+  'Himachal Pradesh': [{
+    district: 'Shimla',
+    pincode: '171001',
+    lat: 31.1048,
+    lng: 77.1734,
+    ulb: 'Municipal Corporation Shimla',
+    dept: 'Urban Development Dept., Govt. of Himachal Pradesh'
+  }],
+  'Jharkhand': [{
+    district: 'Ranchi',
+    pincode: '834001',
+    lat: 23.3441,
+    lng: 85.3096,
+    ulb: 'Ranchi Municipal Corporation (RMC)',
+    dept: 'Urban Development & Housing Dept., Govt. of Jharkhand'
+  }],
+  'Manipur': [{
+    district: 'Imphal West',
+    pincode: '795001',
+    lat: 24.8170,
+    lng: 93.9368,
+    ulb: 'Imphal Municipal Corporation',
+    dept: 'MAHUD Dept., Govt. of Manipur'
+  }],
+  'Meghalaya': [{
+    district: 'East Khasi Hills (Shillong)',
+    pincode: '793001',
+    lat: 25.5788,
+    lng: 91.8933,
+    ulb: 'Shillong Municipal Board',
+    dept: 'Urban Affairs Dept., Govt. of Meghalaya'
+  }],
+  'Mizoram': [{
+    district: 'Aizawl',
+    pincode: '796001',
+    lat: 23.7271,
+    lng: 92.7176,
+    ulb: 'Aizawl Municipal Corporation',
+    dept: 'UD&PA Dept., Govt. of Mizoram'
+  }],
+  'Nagaland': [{
+    district: 'Kohima',
+    pincode: '797001',
+    lat: 25.6751,
+    lng: 94.1086,
+    ulb: 'Kohima Municipal Council',
+    dept: 'Municipal Affairs Dept., Govt. of Nagaland'
+  }],
+  'Sikkim': [{
+    district: 'Gangtok',
+    pincode: '737101',
+    lat: 27.3314,
+    lng: 88.6138,
+    ulb: 'Gangtok Municipal Corporation',
+    dept: 'Urban Development Dept., Govt. of Sikkim'
+  }],
+  'Tripura': [{
+    district: 'West Tripura (Agartala)',
+    pincode: '799001',
+    lat: 23.8315,
+    lng: 91.2868,
+    ulb: 'Agartala Municipal Corporation',
+    dept: 'Urban Development Dept., Govt. of Tripura'
+  }],
+  'Uttarakhand': [{
+    district: 'Dehradun',
+    pincode: '248001',
+    lat: 30.3165,
+    lng: 78.0322,
+    ulb: 'Dehradun Municipal Corporation',
+    dept: 'Urban Development Directorate, Govt. of Uttarakhand'
+  }],
+  'Andaman & Nicobar Islands': [{
+    district: 'South Andaman (Sri Vijaya Puram)',
+    pincode: '744101',
+    lat: 11.6234,
+    lng: 92.7265,
+    ulb: 'Sri Vijaya Puram Municipal Council',
+    dept: 'A&N Administration Municipal Dept.'
+  }],
+  'Dadra & Nagar Haveli and Daman & Diu': [{
+    district: 'Daman',
+    pincode: '396210',
+    lat: 20.3974,
+    lng: 72.8328,
+    ulb: 'Daman Municipal Council',
+    dept: 'UT Municipal Administration Dept.'
+  }],
+  'Jammu & Kashmir': [{
+    district: 'Srinagar',
+    pincode: '190001',
+    lat: 34.0837,
+    lng: 74.7973,
+    ulb: 'Srinagar Municipal Corporation (SMC)',
+    dept: 'Housing & Urban Dev. Dept., J&K'
+  }, {
+    district: 'Jammu',
+    pincode: '180001',
+    lat: 32.7266,
+    lng: 74.8570,
+    ulb: 'Jammu Municipal Corporation (JMC)',
+    dept: 'Housing & Urban Dev. Dept., J&K'
+  }],
+  'Ladakh': [{
+    district: 'Leh',
+    pincode: '194101',
+    lat: 34.1526,
+    lng: 77.5771,
+    ulb: 'Municipal Committee Leh',
+    dept: 'Housing & Urban Dev. Dept., UT Ladakh'
+  }],
+  'Lakshadweep': [{
+    district: 'Kavaratti',
+    pincode: '682555',
+    lat: 10.5593,
+    lng: 72.6358,
+    ulb: 'Lakshadweep Island Civic Authority',
+    dept: 'UT Administration, Lakshadweep'
+  }],
+  'Puducherry': [{
+    district: 'Puducherry',
+    pincode: '605001',
+    lat: 11.9416,
+    lng: 79.8083,
+    ulb: 'Puducherry Municipality',
+    dept: 'Local Administration Dept., Govt. of Puducherry'
+  }]
+};
+function resolvePanIndiaJurisdiction({
+  state,
+  district,
+  pincode,
+  lat,
+  lng
+}) {
+  const flat = [];
+  Object.entries(INDIA_JURISDICTION_CATALOG).forEach(([st, items]) => {
+    items.forEach(item => flat.push({
+      state: st,
+      ...item
+    }));
+  });
+
+  // GPS nearest match across registered ULB hubs if lat/lng provided without explicit district
+  if (lat !== undefined && lng !== undefined && !district) {
+    let best = flat[0];
+    let bestD = Infinity;
+    for (const u of flat) {
+      const dLat = (lat - u.lat) * 111;
+      const dLng = (lng - u.lng) * 95;
+      const dKm = Math.sqrt(dLat * dLat + dLng * dLng);
+      if (dKm < bestD) {
+        bestD = dKm;
+        best = u;
+      }
+    }
+    return {
+      state: state || best.state,
+      district: best.district,
+      pincode: pincode || best.pincode,
+      lat: Number(lat),
+      lng: Number(lng),
+      municipalCorp: bestD < 85 ? best.ulb : `${best.district.split('(')[0].trim()} Municipal Corporation / ULB`,
+      department: best.dept,
+      autoLinked: true
+    };
+  }
+  const cleanPin = String(pincode || '').trim();
+  const cleanDist = String(district || '').trim();
+  const cleanState = String(state || '').trim();
+  let matched = null;
+  if (cleanPin.length >= 3) {
+    matched = flat.find(u => u.pincode === cleanPin) || flat.find(u => u.pincode.slice(0, 3) === cleanPin.slice(0, 3));
+  }
+  if (!matched && cleanDist) {
+    const low = cleanDist.toLowerCase();
+    matched = flat.find(u => u.district.toLowerCase().includes(low) || low.includes(u.district.toLowerCase().split('(')[0].trim()));
+  }
+  if (!matched && cleanState && INDIA_JURISDICTION_CATALOG[cleanState]) {
+    matched = {
+      state: cleanState,
+      ...INDIA_JURISDICTION_CATALOG[cleanState][0]
+    };
+  }
+  if (!matched) matched = flat[0];
+  const finalState = cleanState || matched.state;
+  const finalDist = cleanDist || matched.district;
+  const sameHub = finalDist.toLowerCase().includes(matched.district.toLowerCase().split('(')[0].trim()) || matched.district.toLowerCase().includes(finalDist.toLowerCase());
+  return {
+    state: finalState,
+    district: finalDist,
+    pincode: cleanPin || matched.pincode,
+    lat: lat !== undefined ? Number(lat) : matched.lat,
+    lng: lng !== undefined ? Number(lng) : matched.lng,
+    municipalCorp: sameHub ? matched.ulb : `${finalDist.split('(')[0].trim()} Municipal Corporation (Nagar Nigam)`,
+    department: sameHub ? matched.dept : `Department of Municipal Administration & Urban Development, Govt. of ${finalState}`,
+    autoLinked: true
+  };
+}
+const GLOBAL_NAV_SEARCH_INDEX = [{
+  id: 'home',
+  label: 'Portal Home & Citizen Overview',
+  section: 'PORTAL HOME',
+  keywords: 'home overview hero civic impact sectors stats',
+  view: 'home',
+  icon: 'Home'
+}, {
+  id: 'report',
+  label: 'Citizen & Field Report Desk (3-Step Form)',
+  section: 'CITIZEN & FIELD REPORT DESK',
+  keywords: 'report grievance submit complaint photo crater road street light water drainage',
+  view: 'report',
+  icon: 'FilePlus2'
+}, {
+  id: 'report_qr',
+  label: 'Step 1: Evidence Photo & Asset QR Tag Pre-Fill',
+  section: 'CITIZEN & FIELD REPORT DESK',
+  keywords: 'upload compress photo qr tag scan TAG-SL-402',
+  view: 'report',
+  icon: 'Camera'
+}, {
+  id: 'report_voice',
+  label: 'Step 3: Hindi / Punjabi / English Voice Reporting',
+  section: 'CITIZEN & FIELD REPORT DESK',
+  keywords: 'voice speech speak mic hindi punjabi dictation',
+  view: 'help',
+  icon: 'Mic'
+}, {
+  id: 'track',
+  label: 'Track Grievance ID & 6-Stage Verification',
+  section: 'CITIZEN & FIELD REPORT DESK',
+  keywords: 'track status ticket CIV-84920 ND-2026 rate fix whatsapp share timeline',
+  view: 'track',
+  icon: 'Search'
+}, {
+  id: 'pick_spot',
+  label: 'Pick Location on OpenStreetMap',
+  section: 'CITIZEN & FIELD REPORT DESK',
+  keywords: 'pick location pin coordinates map search',
+  view: 'pick_spot',
+  icon: 'MapPin'
+}, {
+  id: 'my_reports',
+  label: 'My Submitted Grievances & Offline Sync',
+  section: 'CITIZEN & FIELD REPORT DESK',
+  keywords: 'my grievances history offline synced',
+  view: 'my_reports',
+  icon: 'FolderCheck'
+}, {
+  id: 'officer',
+  label: 'Municipal Command & Triage Dashboard',
+  section: 'MUNICIPAL COMMAND & TRIAGE',
+  keywords: 'officer municipal command triage queue split view priority score critical',
+  view: 'officer',
+  icon: 'LayoutDashboard',
+  requiresOfficer: true
+}, {
+  id: 'officer_ba',
+  label: 'Before vs After Photo Proof Verification & SLA Audit',
+  section: 'MUNICIPAL COMMAND & TRIAGE',
+  keywords: 'before after slider proof anti fake fix verify sla misuse reopen audit',
+  view: 'officer',
+  icon: 'ShieldCheck',
+  requiresOfficer: true
+}, {
+  id: 'analytics',
+  label: 'Ward Analytics & Crew Workload Dashboard',
+  section: 'MUNICIPAL COMMAND & TRIAGE',
+  keywords: 'analytics charts kpi crew workload category stats export csv',
+  view: 'analytics',
+  icon: 'BarChart3',
+  requiresOfficer: true
+}, {
+  id: 'insights',
+  label: 'Drishti AI Officer Search & Insights',
+  section: 'MUNICIPAL COMMAND & TRIAGE',
+  keywords: 'insights ai search filter hotspots school hospital',
+  view: 'insights',
+  icon: 'Sparkles',
+  requiresOfficer: true
+}, {
+  id: 'patrol',
+  label: 'Field Patrol (~300m Zone Batches & Route Map)',
+  section: 'FIELD PATROL',
+  keywords: 'field patrol zone batches 300m stops crew checklist directions',
+  view: 'patrol',
+  icon: 'Route',
+  requiresOfficer: true
+}, {
+  id: 'map',
+  label: 'Live National Issue Map & 200m Sensitive Zones',
+  section: 'NATIONAL MAP & ZONES',
+  keywords: 'live map heatmap sensitive zones 200m schools hospitals pin legend',
+  view: 'map',
+  icon: 'Map'
+}, {
+  id: 'qr_scan',
+  label: 'Asset QR Scanner (Camera & Photo Decode)',
+  section: 'AI, QR & SUPPORT',
+  keywords: 'asset qr scan code sticker street pole',
+  view: 'qr_scan',
+  icon: 'QrCode'
+}, {
+  id: 'print_qr',
+  label: 'Print Asset QR Tags (Municipal A4 Stickers)',
+  section: 'AI, QR & SUPPORT',
+  keywords: 'print qr tags sheet labels municipal pole',
+  view: 'print_qr',
+  icon: 'Printer',
+  requiresOfficer: true
+}, {
+  id: 'drishti',
+  label: 'Drishti AI Assistant (Draft, Query, Status)',
+  section: 'AI, QR & SUPPORT',
+  keywords: 'drishti ai chatbot assistant draft polish',
+  action: 'drishti',
+  icon: 'MessageSquare'
+}, {
+  id: 'help',
+  label: 'Tutorial, Tour & Voice Settings',
+  section: 'AI, QR & SUPPORT',
+  keywords: 'tutorial guide tour voice input language help',
+  view: 'help',
+  icon: 'Compass'
+}, {
+  id: 'feedback',
+  label: 'Citizen Feedback & Nodal Support Email',
+  section: 'AI, QR & SUPPORT',
+  keywords: 'feedback bug review support@nagardrishti.gov.in',
+  view: 'feedback',
+  icon: 'MessageCircle'
+}, {
+  id: 'jurisdiction',
+  label: 'Set State, District, Pincode & Municipal Corp',
+  section: 'LOGIN & LOCATION LINK',
+  keywords: 'location permission gps state district pincode municipal corporation india nationwide login',
+  action: 'location',
+  icon: 'Globe2'
+}];
+
+// ========================================================
+// GOVERNMENT APP SHELL HEADER, GLOBAL SEARCH & EXPANDABLE SIDEBAR
+// ========================================================
+
+function TopBar({
   lang,
   setLang,
-  fontSize = 16,
+  fontSize,
   onIncreaseFontSize,
   onDecreaseFontSize,
   onResetFontSize,
@@ -4797,2181 +5886,1203 @@ function Header({
   setHighContrast,
   darkMode,
   setDarkMode,
-  activeView,
-  setActiveView,
   currentUser,
+  jurisdiction,
+  onOpenJurisdiction,
   onOpenLogin,
-  onLogout,
-  onOpenFeedback,
-  onStartTour,
-  onOpenQrScan,
-  isOffline,
-  offlineQueueCount = 0,
+  onNavigate,
+  onOpenDrishti,
+  onOpenMobileMenu,
+  mobileMenuOpen,
+  issues,
   t
 }) {
-  const themeLabel = darkMode ? lang === 'hi' ? 'डार्क' : lang === 'pa' ? 'ਡਾਰਕ' : 'Dark' : lang === 'hi' ? 'लाइट' : lang === 'pa' ? 'ਲਾਈਟ' : 'Light';
+  const [searchQuery, setSearchQuery] = useState('');
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
+  const searchBoxRef = useRef(null);
+  const navT = t?.nav || {};
+  const isOfficer = currentUser && currentUser.role === 'officer';
+  useEffect(() => {
+    const onDocClick = e => {
+      if (searchBoxRef.current && !searchBoxRef.current.contains(e.target)) {
+        setSearchOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', onDocClick);
+    return () => document.removeEventListener('mousedown', onDocClick);
+  }, []);
+
+  // Build unified search results across Sections/Features, Live Tickets, and Indian Cities
+  const searchResults = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    if (!q) return GLOBAL_NAV_SEARCH_INDEX.slice(0, 6).map(item => ({
+      kind: 'nav',
+      ...item
+    }));
+    const navHits = GLOBAL_NAV_SEARCH_INDEX.filter(item => item.label.toLowerCase().includes(q) || item.section.toLowerCase().includes(q) || item.keywords.toLowerCase().includes(q)).slice(0, 5).map(item => ({
+      kind: 'nav',
+      ...item
+    }));
+    const ticketHits = (issues || []).filter(iss => iss.id.toLowerCase().includes(q) || (iss.title_en || '').toLowerCase().includes(q) || (iss.location_en || '').toLowerCase().includes(q) || (iss.ward_en || '').toLowerCase().includes(q)).slice(0, 3).map(iss => ({
+      kind: 'ticket',
+      id: `tk-${iss.id}`,
+      ticketId: iss.id,
+      label: `${iss.id} — ${getLoc(iss, 'title', lang)}`,
+      section: `${iss.category} · ${getLoc(iss, 'location', lang)}`,
+      icon: 'Ticket'
+    }));
+    const cityHits = [];
+    Object.entries(INDIA_JURISDICTION_CATALOG).forEach(([st, items]) => {
+      items.forEach(item => {
+        if (st.toLowerCase().includes(q) || item.district.toLowerCase().includes(q) || item.ulb.toLowerCase().includes(q) || item.pincode.includes(q)) {
+          cityHits.push({
+            kind: 'city',
+            id: `ct-${st}-${item.pincode}`,
+            label: `${item.district}, ${st} (${item.pincode})`,
+            section: `Auto-Link ULB: ${item.ulb}`,
+            payload: {
+              state: st,
+              ...item
+            },
+            icon: 'MapPin'
+          });
+        }
+      });
+    });
+    return [...navHits, ...ticketHits, ...cityHits.slice(0, 3)].slice(0, 8);
+  }, [searchQuery, issues, lang]);
+  const handleSelectSearchResult = res => {
+    setSearchOpen(false);
+    setMobileSearchOpen(false);
+    setSearchQuery('');
+    if (res.kind === 'ticket') {
+      onNavigate('track', res.ticketId);
+    } else if (res.kind === 'city') {
+      onOpenJurisdiction(res.payload);
+    } else if (res.action === 'drishti') {
+      onOpenDrishti();
+    } else if (res.action === 'location') {
+      onOpenJurisdiction();
+    } else if (res.view) {
+      onNavigate(res.view, res.extraParam || null);
+    }
+  };
   return /*#__PURE__*/React.createElement("header", {
-    className: "sticky top-0 z-40 bg-white border-b border-[#D9E2EC] shadow-sm w-full"
+    className: "fixed top-0 left-0 right-0 z-40 shadow-sm no-print bg-white"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "h-1.5 w-full flex"
+    className: "h-1 w-full flex"
   }, /*#__PURE__*/React.createElement("div", {
     className: "h-full flex-1 bg-[#FF671F]"
   }), /*#__PURE__*/React.createElement("div", {
     className: "h-full flex-1 bg-white"
   }), /*#__PURE__*/React.createElement("div", {
     className: "h-full flex-1 bg-[#138808]"
-  })), (isOffline || offlineQueueCount > 0) && /*#__PURE__*/React.createElement("div", {
-    className: "bg-amber-500 text-amber-950 px-4 py-1.5 text-xs font-bold text-center flex flex-wrap items-center justify-center gap-2 border-b border-amber-600 animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCE1"), /*#__PURE__*/React.createElement("span", null, isOffline ? lang === 'hi' ? 'ऑफ़लाइन मोड: नेटवर्क अनुपलब्ध। आपकी रिपोर्ट स्थानीय रूप से सुरक्षित की जा रही है।' : lang === 'pa' ? 'ਔਫਲਾਈਨ ਮੋਡ: ਨੈੱਟਵਰਕ ਉਪਲਬਧ ਨਹੀਂ। ਤੁਹਾਡੀ ਰਿਪੋਰਟ ਸਥਾਨਕ ਤੌਰ ਤੇ ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ।' : 'Offline Mode: Network unavailable. Submissions will queue locally and auto-sync when online.' : `${offlineQueueCount} queued offline report(s) synchronizing with server...`)), /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#082842] text-white py-1.5 px-4 text-xs font-semibold flex flex-wrap items-center justify-between gap-2 border-b border-white/10"
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "h-8 bg-[#082842] text-white px-2.5 sm:px-5 flex items-center justify-between gap-2 text-[11px] border-b border-white/10"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2 min-w-0"
+    className: "flex items-center gap-2 min-w-0"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "w-2 h-2 rounded-full bg-[#FF671F] animate-pulse shrink-0"
+    className: "w-1.5 h-1.5 rounded-full bg-[#FF671F] shrink-0"
   }), /*#__PURE__*/React.createElement("span", {
-    className: "tracking-wider uppercase text-[11px] font-bold truncate"
-  }, t?.common?.govOfIndia || 'GOVERNMENT OF INDIA'), /*#__PURE__*/React.createElement("span", {
+    className: "font-semibold tracking-wide uppercase truncate hidden lg:inline"
+  }, t?.common?.govOfIndia || 'Government of India', " \xB7 ", t?.common?.ministry || 'Ministry of Housing & Urban Affairs'), /*#__PURE__*/React.createElement("span", {
+    className: "font-semibold tracking-wide uppercase lg:hidden shrink-0 text-[10px]"
+  }, "GOV OF INDIA"), /*#__PURE__*/React.createElement("span", {
     className: "text-slate-400 hidden sm:inline"
-  }, "|"), /*#__PURE__*/React.createElement("span", {
-    className: "text-slate-300 text-[11px] hidden sm:inline truncate"
-  }, t?.common?.ministry || 'Ministry of Housing and Urban Affairs (MoHUA)')), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center gap-2 text-xs"
+  }, "|"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onOpenJurisdiction(),
+    className: "flex items-center gap-1.5 bg-[#0B3B60] hover:bg-[#144D7A] text-white px-2.5 py-0.5 rounded border border-white/20 transition cursor-pointer min-w-0 max-w-[165px] sm:max-w-[340px] lg:max-w-[460px]",
+    title: "Set India State, District & Pincode to auto-link Municipal Corporation",
+    "data-tooltip": "Change State / District / ULB",
+    "aria-label": "Active Municipal Jurisdiction"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "MapPin",
+    size: 11,
+    className: "text-[#FF671F] shrink-0"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "truncate font-semibold text-[10px] sm:text-[11px]"
+  }, jurisdiction?.district?.split('(')[0].trim() || 'Phagwara', ", ", jurisdiction?.state || 'Punjab', " (", jurisdiction?.pincode || '144401', ")"), /*#__PURE__*/React.createElement("span", {
+    className: "hidden md:inline text-emerald-300 truncate"
+  }, "\xB7 ", jurisdiction?.municipalCorp?.split('(')[0].trim() || 'MC Phagwara'))), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-1.5 sm:gap-2 shrink-0"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-0.5 bg-[#0B3B60] px-1 py-0.5 rounded border border-white/20",
+    className: "flex items-center bg-[#0B3B60] rounded border border-white/20 px-0.5",
     role: "group",
     "aria-label": "Font size controls"
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: onDecreaseFontSize,
     disabled: fontSize <= 14,
-    className: "px-2 py-0.5 text-xs font-bold hover:text-[#FF671F] disabled:opacity-40 transition cursor-pointer rounded focus:outline-none focus:ring-1 focus:ring-[#FF671F]",
-    title: "Smaller text",
-    "aria-label": "Smaller text"
+    className: "px-1 sm:px-1.5 py-0.5 text-[10px] font-semibold text-slate-100 hover:text-[#FF671F] disabled:opacity-40 cursor-pointer",
+    "aria-label": "Smaller text",
+    title: "Smaller text"
   }, "A-"), /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: onResetFontSize,
-    className: `px-2 py-0.5 text-xs font-bold transition cursor-pointer rounded focus:outline-none focus:ring-1 focus:ring-[#FF671F] ${fontSize === 16 ? 'text-[#FF671F] bg-white/15' : 'text-slate-200 hover:text-[#FF671F]'}`,
-    title: "Reset text size",
-    "aria-label": "Reset text size"
+    className: `px-1 sm:px-1.5 py-0.5 text-[10px] font-semibold rounded cursor-pointer ${fontSize === 16 ? 'bg-white text-[#082842]' : 'text-slate-100 hover:text-[#FF671F]'}`,
+    "aria-label": "Reset text size",
+    title: "Reset text size"
   }, "A"), /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: onIncreaseFontSize,
     disabled: fontSize >= 22,
-    className: "px-2 py-0.5 text-xs font-bold hover:text-[#FF671F] disabled:opacity-40 transition cursor-pointer rounded focus:outline-none focus:ring-1 focus:ring-[#FF671F]",
-    title: "Larger text",
-    "aria-label": "Larger text"
+    className: "px-1 sm:px-1.5 py-0.5 text-[10px] font-semibold text-slate-100 hover:text-[#FF671F] disabled:opacity-40 cursor-pointer",
+    "aria-label": "Larger text",
+    title: "Larger text"
   }, "A+")), /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => setHighContrast(prev => !prev),
-    className: `px-2 py-0.5 rounded text-[11px] font-bold border transition flex items-center space-x-1 cursor-pointer focus:outline-none focus:ring-1 focus:ring-yellow-400 ${highContrast ? 'bg-yellow-400 text-black border-yellow-300' : 'bg-[#0B3B60] text-white border-white/20 hover:border-yellow-400'}`,
-    title: "High Contrast: activate WCAG yellow-on-black mode for readability",
-    "aria-label": "Toggle High Contrast Mode"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDC41\uFE0F"), /*#__PURE__*/React.createElement("span", {
-    className: "hidden md:inline"
-  }, t?.common?.highContrast || 'Contrast')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
     onClick: () => setDarkMode(prev => !prev),
-    className: `px-2.5 py-0.5 rounded text-[11px] font-bold border transition flex items-center space-x-1 cursor-pointer focus:outline-none focus:ring-1 focus:ring-[#FF671F] ${darkMode ? 'bg-[#1A1C22] text-[#FF671F] border-[#FF671F] shadow-[0_0_8px_rgba(255,103,31,0.5)]' : 'bg-[#0B3B60] text-slate-200 border-white/20 hover:border-[#138808]'}`,
-    title: "Theme toggle: switch between Dark Charcoal and Light surface",
-    "aria-label": "Toggle Dark or Light theme"
-  }, /*#__PURE__*/React.createElement("span", null, darkMode ? '🌙' : '☀️'), /*#__PURE__*/React.createElement("span", {
-    className: "font-bold"
-  }, themeLabel)), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-slate-400 text-[10px]",
-    "aria-hidden": "true"
-  }, "\uD83C\uDF10"), /*#__PURE__*/React.createElement("select", {
+    className: "hidden sm:inline-flex items-center gap-1 bg-[#0B3B60] hover:bg-[#144D7A] px-2 py-0.5 rounded border border-white/20 text-[10px] font-semibold cursor-pointer",
+    "aria-label": "Toggle dark mode",
+    title: "Switch light / dark theme"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: darkMode ? 'Sun' : 'Moon',
+    size: 11
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "hidden md:inline"
+  }, darkMode ? 'Light' : 'Dark')), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setHighContrast(prev => !prev),
+    className: `p-1 sm:px-2 sm:py-0.5 rounded border text-[10px] font-semibold flex items-center gap-1 cursor-pointer ${highContrast ? 'bg-yellow-400 text-black border-yellow-300' : 'bg-[#0B3B60] text-slate-100 border-white/20 hover:border-yellow-400'}`,
+    "aria-label": "Toggle high contrast",
+    title: "WCAG High Contrast"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Contrast",
+    size: 11
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "hidden lg:inline"
+  }, "Contrast")), /*#__PURE__*/React.createElement("select", {
     value: lang,
     onChange: e => setLang(e.target.value),
-    className: "bg-[#0B3B60] text-white text-[11px] font-bold py-0.5 px-2 rounded border border-[#FF671F] focus:outline-none focus:ring-1 focus:ring-[#FF671F] cursor-pointer",
-    title: "Language selector: switch between English, Hindi, and Punjabi",
-    "aria-label": "Select portal language"
+    className: "bg-[#0B3B60] text-white border border-[#FF671F]/80 rounded text-[10px] sm:text-[11px] font-semibold px-1.5 py-0.5 w-[64px] sm:w-auto cursor-pointer focus:outline-none",
+    "aria-label": "Select portal language",
+    title: "Switch portal language (English, Hindi, Punjabi)"
   }, /*#__PURE__*/React.createElement("option", {
     value: "en"
-  }, "English (India)"), /*#__PURE__*/React.createElement("option", {
+  }, "English"), /*#__PURE__*/React.createElement("option", {
     value: "hi"
-  }, "\u0939\u093F\u0902\u0926\u0940 (\u0939\u093F\u0928\u094D\u0926\u0940)"), /*#__PURE__*/React.createElement("option", {
+  }, "\u0939\u093F\u0928\u094D\u0926\u0940"), /*#__PURE__*/React.createElement("option", {
     value: "pa"
-  }, "\u0A2A\u0A70\u0A1C\u0A3E\u0A2C\u0A40 (\u0A17\u0A41\u0A30\u0A2E\u0A41\u0A16\u0A40)"))))), /*#__PURE__*/React.createElement("div", {
-    className: "max-w-[1500px] mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3 sm:gap-4"
-  }, /*#__PURE__*/React.createElement("a", {
+  }, "\u0A2A\u0A70\u0A1C\u0A3E\u0A2C\u0A40")))), /*#__PURE__*/React.createElement("div", {
+    className: "h-14 bg-white border-b border-[#D9E2EC] px-2 sm:px-5 flex items-center justify-between gap-1.5 sm:gap-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-1.5 sm:gap-2 min-w-0 flex-1 md:flex-initial"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: onOpenMobileMenu,
+    className: "md:hidden w-7 h-7 sm:w-8 sm:h-8 flex items-center justify-center rounded-lg text-[#0B3B60] hover:bg-slate-100 border border-slate-200 cursor-pointer shrink-0",
+    "aria-label": "Toggle navigation menu",
+    "aria-expanded": mobileMenuOpen,
+    title: "Open portal navigation menu"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: mobileMenuOpen ? 'X' : 'Menu',
+    size: 16
+  })), /*#__PURE__*/React.createElement("a", {
     href: "/",
     onClick: e => {
       e.preventDefault();
-      setActiveView('citizen');
-      try {
-        if (window.location.pathname !== '/') {
-          window.history.pushState({}, '', '/');
-        }
-      } catch (err) {}
-      window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-      });
+      onNavigate('home');
     },
-    className: "flex items-center space-x-3 cursor-pointer no-underline group min-w-0 max-w-full",
-    title: "Return to NagarDrishti homepage without resetting session",
-    "aria-label": "NagarDrishti Homepage"
+    className: "flex items-center gap-1.5 sm:gap-2 no-underline rounded-lg py-1 pr-1 hover:bg-slate-50 transition focus:outline-none focus:ring-2 focus:ring-[#0B3B60] min-w-0",
+    "aria-label": "NagarDrishti Home",
+    title: "Return to NagarDrishti Portal Home"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-1 rounded-xl border border-slate-200 shadow-sm flex items-center justify-center group-hover:border-[#FF671F] transition shrink-0"
+    className: "w-5 h-6 sm:w-8 sm:h-9 flex items-center justify-center shrink-0"
   }, /*#__PURE__*/React.createElement(NationalEmblemLogo, {
-    className: "w-9 h-11 sm:w-10 sm:h-12",
-    showMotto: true
+    className: "w-5 h-6 sm:w-6 sm:h-8",
+    showMotto: false
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "leading-tight min-w-0"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-1.5"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-xs sm:text-base font-semibold text-[#0B3B60] tracking-tight whitespace-nowrap truncate"
+  }, "Nagar Drishti"), /*#__PURE__*/React.createElement("span", {
+    className: "hidden lg:inline-block text-[11px] font-semibold text-[#FF671F] bg-orange-50 px-2 py-0.5 rounded border border-orange-200"
+  }, "\u0928\u0917\u0930 \u0926\u0943\u0937\u094D\u091F\u093F")), /*#__PURE__*/React.createElement("span", {
+    className: "hidden xl:block text-[10px] text-slate-500 font-semibold"
+  }, "Smart Public Infrastructure Portal \xB7 ", jurisdiction?.municipalCorp?.split('(')[0].trim() || 'All India ULB Grid')))), /*#__PURE__*/React.createElement("div", {
+    ref: searchBoxRef,
+    className: "hidden md:block flex-1 max-w-md relative"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "relative flex items-center"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Search",
+    size: 15,
+    className: "text-slate-400 absolute left-3 pointer-events-none"
+  }), /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    value: searchQuery,
+    onFocus: () => setSearchOpen(true),
+    onChange: e => {
+      setSearchQuery(e.target.value);
+      setSearchOpen(true);
+    },
+    placeholder: navT.searchPlaceholder || 'Search desks, features, tickets (CIV-84920), or cities...',
+    "aria-label": "Global portal search",
+    className: "w-full bg-[#F4F7FA] hover:bg-white focus:bg-white border border-[#D9E2EC] focus:border-[#0B3B60] rounded-xl pl-9 pr-8 py-2 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0B3B60]/20 transition"
+  }), searchQuery && /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setSearchQuery(''),
+    className: "absolute right-2.5 text-slate-400 hover:text-slate-700 cursor-pointer",
+    "aria-label": "Clear search"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "X",
+    size: 13
+  }))), searchOpen && /*#__PURE__*/React.createElement("div", {
+    className: "absolute top-full left-0 right-0 mt-1.5 bg-white rounded-xl border border-[#D9E2EC] shadow-xl overflow-hidden z-50"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "px-3 py-1.5 bg-slate-50 border-b border-slate-200 text-[10px] font-semibold uppercase tracking-wider text-slate-500 flex justify-between"
+  }, /*#__PURE__*/React.createElement("span", null, "Quick Navigation & Search"), /*#__PURE__*/React.createElement("span", null, searchResults.length, " results")), searchResults.length === 0 ? /*#__PURE__*/React.createElement("div", {
+    className: "p-4 text-xs text-slate-500 text-center"
+  }, "No matching features, tickets, or cities found.") : /*#__PURE__*/React.createElement("div", {
+    className: "max-h-72 overflow-y-auto divide-y divide-slate-100"
+  }, searchResults.map(item => /*#__PURE__*/React.createElement("button", {
+    key: item.id,
+    type: "button",
+    onClick: () => handleSelectSearchResult(item),
+    className: "w-full text-left px-3.5 py-2.5 hover:bg-blue-50/70 transition flex items-center justify-between gap-2 cursor-pointer"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2.5 min-w-0"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "w-7 h-7 rounded-lg bg-[#EFF6FF] text-[#0B3B60] flex items-center justify-center shrink-0"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: item.icon || 'ArrowRight',
+    size: 14
   })), /*#__PURE__*/React.createElement("div", {
     className: "min-w-0"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center flex-wrap gap-1.5 sm:gap-2"
-  }, /*#__PURE__*/React.createElement("h1", {
-    className: "text-lg sm:text-2xl font-black text-[#0B3B60] tracking-tight flex items-center flex-wrap gap-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "Nagar Drishti"), /*#__PURE__*/React.createElement("span", {
-    className: "text-xs sm:text-base font-extrabold text-[#FF671F] bg-orange-50 px-2 py-0.5 rounded-lg border border-orange-200"
-  }, "(\u0928\u0917\u0930 \u0926\u0943\u0937\u094D\u091F\u093F)")), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] sm:text-[11px] bg-[#138808] text-white px-2 py-0.5 rounded-full font-bold font-mono uppercase tracking-wider shrink-0"
-  }, "MoHUA Digital India")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] sm:text-xs text-[#486581] font-semibold flex items-center flex-wrap gap-1.5 mt-0.5"
-  }, /*#__PURE__*/React.createElement("span", null, t?.common?.portalTagline || 'Smart Public Infrastructure Monitoring & Triage Portal'), /*#__PURE__*/React.createElement("span", {
-    className: "text-[#FF671F] font-bold hidden sm:inline"
-  }, "\u25CF \u092D\u093E\u0930\u0924 \u0938\u0930\u0915\u093E\u0930"), /*#__PURE__*/React.createElement("span", {
-    className: "text-[#138808] font-bold hidden md:inline"
-  }, "\u25CF ", t?.common?.digitalIndiaPartner || 'MoHUA Digital India')))), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center flex-wrap gap-2 w-full lg:w-auto justify-start lg:justify-end"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onStartTour,
-    className: "px-2.5 py-1.5 rounded-lg text-xs font-bold text-[#0B3B60] bg-blue-50 hover:bg-[#0B3B60] hover:text-white border border-blue-200 transition flex items-center space-x-1 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#0B3B60]",
-    title: "Take the Tour: open step-by-step interactive guide for citizens and officers",
-    "aria-label": "Take the Tour"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83E\uDDED"), /*#__PURE__*/React.createElement("span", null, t?.tourGuide?.takeTourBtn || 'Tour')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onOpenQrScan,
-    className: "px-2.5 py-1.5 rounded-lg text-xs font-bold text-emerald-900 bg-emerald-50 hover:bg-emerald-700 hover:text-white border border-emerald-200 transition flex items-center space-x-1 cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-600",
-    title: "Asset QR: report defect directly from a scanned municipal asset QR tag",
-    "aria-label": "Asset QR Report"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFF7\uFE0F"), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'QR स्कैन' : lang === 'pa' ? 'QR ਸਕੈਨ' : 'Asset QR')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onOpenFeedback,
-    className: "px-2.5 py-1.5 rounded-lg text-xs font-bold text-amber-900 bg-amber-50 hover:bg-amber-600 hover:text-white border border-amber-300 transition flex items-center space-x-1 cursor-pointer focus:outline-none focus:ring-2 focus:ring-amber-500",
-    title: "Feedback: send bug report, suggestion, or complaint about a grievance to MoHUA",
-    "aria-label": "Portal Feedback"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCAC"), /*#__PURE__*/React.createElement("span", null, t?.feedback?.navTab || 'Feedback')), currentUser ? /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2 bg-slate-100 border border-[#D9E2EC] px-2.5 py-1 rounded-lg text-xs"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "w-2 h-2 rounded-full bg-emerald-500 animate-ping"
-  }), /*#__PURE__*/React.createElement("div", {
-    className: "text-left"
-  }, /*#__PURE__*/React.createElement("p", {
-    className: "font-bold text-[#0B3B60] leading-tight"
-  }, currentUser.name), /*#__PURE__*/React.createElement("p", {
-    className: "text-[10px] text-[#486581] font-medium"
-  }, currentUser.role === 'citizen' ? lang === 'hi' ? 'सत्यापित नागरिक' : lang === 'pa' ? 'ਪ੍ਰਮਾਣਿਤ ਨਾਗਰਿਕ' : 'Verified Citizen' : lang === 'hi' ? 'अधिशासी अभियंता (PWD)' : lang === 'pa' ? 'ਕਾਰਜਕਾਰੀ ਇੰਜੀਨੀਅਰ (PWD)' : 'Executive Engineer (PWD)')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onLogout,
-    className: "ml-1 text-[11px] text-red-600 hover:text-red-800 font-bold px-1.5 py-0.5 rounded hover:bg-red-50 transition cursor-pointer",
-    title: "Logout of your active session",
-    "aria-label": "Logout"
-  }, "\u2715")) : /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5"
+    className: "text-xs font-semibold text-slate-900 block truncate"
+  }, item.label), /*#__PURE__*/React.createElement("span", {
+    className: "text-[11px] text-slate-500 block truncate"
+  }, item.section))), /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "ChevronRight",
+    size: 14,
+    className: "text-slate-400 shrink-0"
+  })))))), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-1 sm:gap-2 shrink-0"
   }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setMobileSearchOpen(o => !o),
+    className: "md:hidden w-7 h-7 flex items-center justify-center rounded-lg bg-[#F4F7FA] text-[#0B3B60] border border-[#D9E2EC] cursor-pointer",
+    "aria-label": "Open mobile search",
+    title: "Search features or tickets"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Search",
+    size: 14
+  })), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('qr_scan'),
+    className: "w-7 h-7 sm:w-auto sm:h-auto sm:px-3 sm:py-1.5 flex items-center justify-center rounded-lg bg-[#F4F7FA] hover:bg-slate-200/70 text-[#0B3B60] border border-[#D9E2EC] text-xs font-semibold sm:gap-1.5 transition cursor-pointer",
+    title: "Scan Municipal Asset QR Sticker or Print QR Sheets",
+    "data-tooltip": "Asset QR Hub",
+    "aria-label": "Asset QR"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "QrCode",
+    size: 14,
+    className: "text-[#FF671F]"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "hidden sm:inline"
+  }, navT.assetQrBtn || 'Asset QR')), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('feedback'),
+    className: "w-7 h-7 sm:w-auto sm:h-auto sm:px-3 sm:py-1.5 flex items-center justify-center rounded-lg bg-[#F4F7FA] hover:bg-slate-200/70 text-[#0B3B60] border border-[#D9E2EC] text-xs font-semibold sm:gap-1.5 transition cursor-pointer",
+    title: "Send feedback to nodal officer",
+    "data-tooltip": "Citizen Feedback",
+    "aria-label": "Feedback"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "MessageCircle",
+    size: 14,
+    className: "text-[#138808]"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "hidden sm:inline"
+  }, navT.feedbackBtn || 'Feedback')), currentUser ? /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate(isOfficer ? 'officer' : 'my_reports'),
+    className: "px-2 sm:px-3.5 py-1 sm:py-1.5 rounded-lg bg-[#EFF6FF] text-[#0B3B60] border border-blue-200 text-[11px] sm:text-xs font-semibold flex items-center gap-1.5 cursor-pointer hover:bg-blue-100 transition max-w-[72px] sm:max-w-[180px]",
+    title: `Signed in as ${currentUser.name} · ${jurisdiction?.municipalCorp || 'All India'}`,
+    "data-tooltip": "View active workspace",
+    "aria-label": "Account"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "hidden sm:inline-flex"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: isOfficer ? 'ShieldCheck' : 'UserCheck',
+    size: 14,
+    className: "text-[#FF671F] shrink-0"
+  })), /*#__PURE__*/React.createElement("span", {
+    className: "truncate"
+  }, isOfficer ? 'Officer' : currentUser.name.split(' ')[0])) : /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: () => onOpenLogin('citizen'),
-    className: "px-2.5 py-1.5 rounded-lg text-xs font-bold text-[#0B3B60] bg-slate-100 hover:bg-[#0B3B60] hover:text-white border border-[#D9E2EC] transition flex items-center space-x-1 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#0B3B60]",
-    title: "Citizen Login: verify via +91 Mobile OTP",
+    className: "px-2 sm:px-4 py-1 sm:py-1.5 rounded-lg bg-[#0B3B60] hover:bg-[#082842] text-white text-[11px] sm:text-xs font-semibold flex items-center gap-1.5 transition shadow-sm cursor-pointer border border-[#0B3B60]",
+    title: "Citizen & Officer Login + Nationwide Location Link",
+    "data-tooltip": "Login & Set City",
     "aria-label": "Citizen Login"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDC64"), /*#__PURE__*/React.createElement("span", null, t?.common?.citizenLogin || 'Citizen Login')), /*#__PURE__*/React.createElement("button", {
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "hidden sm:inline-flex"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "LogIn",
+    size: 14
+  })), /*#__PURE__*/React.createElement("span", {
+    className: "hidden sm:inline"
+  }, navT.citizenLogin || 'Citizen Login'), /*#__PURE__*/React.createElement("span", {
+    className: "sm:hidden"
+  }, "Login")))), mobileSearchOpen && /*#__PURE__*/React.createElement("div", {
+    className: "md:hidden bg-white border-b border-[#D9E2EC] px-3 py-2.5 space-y-2 shadow-md"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "relative flex items-center"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Search",
+    size: 14,
+    className: "text-slate-400 absolute left-3"
+  }), /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    value: searchQuery,
+    onChange: e => setSearchQuery(e.target.value),
+    placeholder: "Search feature, ticket (CIV-84920), or city...",
+    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-lg pl-8 pr-8 py-2 text-xs focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
+  }), /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => onOpenLogin('officer'),
-    className: "px-2.5 py-1.5 rounded-lg text-xs font-bold text-[#FF671F] bg-orange-50 hover:bg-[#FF671F] hover:text-white border border-orange-200 transition flex items-center space-x-1 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#FF671F]",
-    title: "Officer Login: municipal engineer & field command sign-in",
-    "aria-label": "Officer Login"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFDB\uFE0F"), /*#__PURE__*/React.createElement("span", null, t?.common?.officerLogin || 'Officer Login'))), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center bg-[#F4F7FA] p-1 rounded-xl border border-[#D9E2EC]",
-    role: "tablist",
-    "aria-label": "Portal View Switcher"
-  }, /*#__PURE__*/React.createElement("button", {
+    onClick: () => setMobileSearchOpen(false),
+    className: "absolute right-2.5 text-slate-500 cursor-pointer",
+    "aria-label": "Close mobile search"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "X",
+    size: 14
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "max-h-56 overflow-y-auto divide-y divide-slate-100 rounded-lg border border-slate-200"
+  }, searchResults.map(item => /*#__PURE__*/React.createElement("button", {
+    key: item.id,
     type: "button",
-    onClick: () => setActiveView('citizen'),
-    className: `px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center space-x-1 cursor-pointer ${activeView === 'citizen' ? 'bg-[#0B3B60] text-white shadow' : 'text-[#486581] hover:text-[#0B3B60]'}`,
-    title: "Citizen Portal: report infrastructure defects and track ticket progress",
-    "aria-label": "Switch to Citizen Portal"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDC65"), /*#__PURE__*/React.createElement("span", null, t?.common?.citizenDesk || 'Citizen Portal')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setActiveView('officer'),
-    className: `px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center space-x-1 cursor-pointer ${activeView === 'officer' ? 'bg-[#FF671F] text-white shadow' : 'text-[#486581] hover:text-[#0B3B60]'}`,
-    title: "Officer Desk: open municipal AI triage queue, GIS map & work orders",
-    "aria-label": "Switch to Officer Command Desk"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCCA"), /*#__PURE__*/React.createElement("span", null, t?.common?.officerDesk || 'Officer Desk')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setActiveView('patrol'),
-    className: `px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center space-x-1 cursor-pointer ${activeView === 'patrol' ? 'bg-[#138808] text-white shadow' : 'text-[#486581] hover:text-[#0B3B60]'}`,
-    title: "Field Patrol: view mobile crew ~300m clustered route stops & repair check-off",
-    "aria-label": "Switch to Field Patrol View"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDE9C"), /*#__PURE__*/React.createElement("span", null, t?.patrolMode?.navTab || (lang === 'hi' ? 'फील्ड पेट्रोल' : lang === 'pa' ? 'ਫੀਲਡ ਪੈਟਰੋਲ' : 'Field Patrol')))))));
+    onClick: () => handleSelectSearchResult(item),
+    className: "w-full text-left px-3 py-2 text-xs hover:bg-blue-50 flex items-center justify-between gap-2 cursor-pointer"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "min-w-0"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-semibold text-slate-900 block truncate"
+  }, item.label), /*#__PURE__*/React.createElement("span", {
+    className: "text-[10px] text-slate-500 block truncate"
+  }, item.section)), /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "ChevronRight",
+    size: 13,
+    className: "text-slate-400 shrink-0"
+  }))))));
 }
 
 // ========================================================
-// COMPONENT: CITIZEN HOME VIEW & ISSUE TRACKER
+// STRUCTURED EXPANDABLE GOVERNMENT SIDEBAR WITH DESK SECTIONS
 // ========================================================
-function CitizenHomeView({
-  issues,
-  onOpenReportModal,
-  onSelectIssue,
-  onToggleUpvote,
-  onRateFix,
-  trackedTicketId,
+function SidebarNav({
+  activeView,
+  onNavigate,
+  onOpenDrishti,
+  onOpenJurisdiction,
+  collapsed,
+  setCollapsed,
+  mobileMenuOpen,
+  setMobileMenuOpen,
+  currentUser,
+  jurisdiction,
+  onLogout,
+  t
+}) {
+  const isOfficer = currentUser && currentUser.role === 'officer';
+  const navT = t?.nav || {};
+
+  // Keep Citizen Desk, Municipal Command & Triage, Field Patrol open clearly so users see sections immediately
+  const [expandedDesks, setExpandedDesks] = useState({
+    citizen_desk: true,
+    command_triage: true,
+    field_patrol: true,
+    map_zones: true,
+    support_ai: true
+  });
+  const toggleDesk = deskId => {
+    setExpandedDesks(prev => ({
+      ...prev,
+      [deskId]: !prev[deskId]
+    }));
+  };
+  const desks = [{
+    id: 'portal_home',
+    type: 'single',
+    view: 'home',
+    icon: 'Home',
+    label: navT.portalOverview || 'National Overview',
+    tip: 'Official Home, KPIs, Citizen Impact & Sector Explorer'
+  }, {
+    id: 'citizen_desk',
+    label: navT.deskCitizen || 'Citizen & Field Report Desk',
+    icon: 'FilePlus2',
+    accent: 'text-orange-300',
+    sections: [{
+      id: 'report',
+      icon: 'Camera',
+      label: navT.reportProblem || 'Report a Grievance',
+      tip: 'Step 1 Photo/QR · Step 2 Pin · Step 3 Voice & Submit'
+    }, {
+      id: 'track',
+      icon: 'Search',
+      label: navT.checkStatus || 'Track Grievance ID',
+      tip: '6-Stage Timeline, Share & Rate the Fix'
+    }, {
+      id: 'pick_spot',
+      icon: 'MapPin',
+      label: navT.pickSpot || 'Pick Location Pin',
+      tip: 'Exact OpenStreetMap coordinate selector'
+    }, {
+      id: 'my_reports',
+      icon: 'FolderCheck',
+      label: navT.myReports || 'My Grievances',
+      tip: 'Track your submitted tickets & offline sync'
+    }]
+  }, {
+    id: 'command_triage',
+    label: navT.deskCommand || 'Municipal Command & Triage',
+    icon: 'LayoutDashboard',
+    accent: 'text-amber-300',
+    badge: isOfficer ? 'ACTIVE' : 'OFFICER',
+    sections: [{
+      id: 'officer',
+      icon: 'ListFilter',
+      label: navT.officerDashboard || 'Command & Triage Queue',
+      tip: 'Priority queue, Split Map & Context Score'
+    }, {
+      id: 'analytics',
+      icon: 'BarChart3',
+      label: navT.analytics || 'Ward Analytics & Workload',
+      tip: 'KPI cards, sector counts & team load'
+    }, {
+      id: 'insights',
+      icon: 'Sparkles',
+      label: navT.drishtiInsights || 'Drishti AI Insights',
+      tip: 'Natural-language AI triage search & hotspots'
+    }]
+  }, {
+    id: 'field_patrol',
+    label: navT.deskPatrol || 'Field Patrol',
+    icon: 'Route',
+    accent: 'text-emerald-300',
+    badge: isOfficer ? 'LIVE' : 'CREW',
+    sections: [{
+      id: 'patrol',
+      icon: 'Navigation',
+      label: navT.fieldWork || 'Zone Route Batches (~300m)',
+      tip: 'Grouped crew repair stops & dispatch map'
+    }]
+  }, {
+    id: 'map_zones',
+    label: navT.deskMap || 'National Map & Zones',
+    icon: 'Map',
+    accent: 'text-sky-300',
+    sections: [{
+      id: 'map',
+      icon: 'Globe2',
+      label: navT.mapOfIssues || 'Live National Issue Map',
+      tip: 'Severity tier pins & 200m sensitive zones'
+    }]
+  }, {
+    id: 'support_ai',
+    label: navT.deskSupport || 'AI, QR & Support',
+    icon: 'QrCode',
+    accent: 'text-slate-300',
+    sections: [{
+      id: 'drishti',
+      icon: 'MessageSquare',
+      label: navT.askDrishti || 'Ask Drishti AI',
+      tip: 'Draft formal grievance or query triage',
+      isDrishti: true
+    }, {
+      id: 'qr_scan',
+      icon: 'QrCode',
+      label: navT.scanQr || 'Asset QR Scanner',
+      tip: 'Camera or upload QR tag lookup'
+    }, {
+      id: 'print_qr',
+      icon: 'Printer',
+      label: navT.printQr || 'Print QR Tags',
+      tip: 'Generate printable A4 municipal tags'
+    }, {
+      id: 'help',
+      icon: 'Compass',
+      label: navT.takeTour || 'Guide & Voice Settings',
+      tip: 'Interactive tour, SLA guide & EN/HI/PA voice'
+    }, {
+      id: 'feedback',
+      icon: 'MessageCircle',
+      label: navT.shareFeedback || 'Feedback & Nodal Desk',
+      tip: 'Send portal feedback to support email'
+    }]
+  }];
+  const handleSelectSection = sec => {
+    setMobileMenuOpen(false);
+    if (sec.isDrishti) {
+      onOpenDrishti();
+    } else {
+      onNavigate(sec.id);
+    }
+  };
+  const renderSidebarBody = (isMobileDrawer = false) => {
+    const isIconOnly = !isMobileDrawer && collapsed;
+    return /*#__PURE__*/React.createElement("div", {
+      className: "flex flex-col h-full justify-between overflow-y-auto custom-scrollbar py-3 px-2.5"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "space-y-2.5"
+    }, !isMobileDrawer && /*#__PURE__*/React.createElement("div", {
+      className: `flex items-center ${isIconOnly ? 'justify-center' : 'justify-between px-2 pb-1 border-b border-white/10'}`
+    }, !isIconOnly && /*#__PURE__*/React.createElement("span", {
+      className: "text-[11px] uppercase tracking-wider text-slate-300 font-semibold"
+    }, isOfficer ? 'Officer Command Shell' : 'Portal Navigation'), /*#__PURE__*/React.createElement("button", {
+      type: "button",
+      onClick: () => setCollapsed(prev => !prev),
+      className: "p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition cursor-pointer",
+      title: isIconOnly ? 'Expand sidebar' : 'Collapse sidebar to icons',
+      "aria-label": isIconOnly ? 'Expand sidebar' : 'Collapse sidebar'
+    }, /*#__PURE__*/React.createElement(LucideIcon, {
+      name: isIconOnly ? 'PanelLeftOpen' : 'PanelLeftClose',
+      size: 16
+    }))), desks.map(desk => {
+      if (desk.type === 'single') {
+        const isActive = activeView === desk.view;
+        return /*#__PURE__*/React.createElement("button", {
+          key: desk.id,
+          type: "button",
+          onClick: () => {
+            setMobileMenuOpen(false);
+            onNavigate(desk.view);
+          },
+          title: desk.tip,
+          "aria-label": desk.label,
+          className: `w-full flex items-center ${isIconOnly ? 'justify-center px-0 py-2.5' : 'gap-2.5 px-3 py-2.5'} rounded-xl text-sm transition cursor-pointer ${isActive ? 'bg-[#FF671F] text-white font-semibold shadow-sm' : 'text-slate-100 hover:bg-white/10 font-semibold'}`
+        }, /*#__PURE__*/React.createElement(LucideIcon, {
+          name: desk.icon,
+          size: 17
+        }), !isIconOnly && /*#__PURE__*/React.createElement("span", {
+          className: "truncate"
+        }, desk.label));
+      }
+      const isExpanded = Boolean(expandedDesks[desk.id]);
+      const hasActiveChild = desk.sections.some(s => !s.isDrishti && activeView === s.id);
+      return /*#__PURE__*/React.createElement("div", {
+        key: desk.id,
+        className: "space-y-1"
+      }, /*#__PURE__*/React.createElement("button", {
+        type: "button",
+        onClick: () => {
+          if (isIconOnly) {
+            handleSelectSection(desk.sections[0]);
+          } else {
+            toggleDesk(desk.id);
+          }
+        },
+        title: desk.label,
+        "aria-label": desk.label,
+        className: `w-full flex items-center ${isIconOnly ? 'justify-center px-0 py-2.5' : 'justify-between px-3 py-2'} rounded-xl text-xs font-semibold tracking-wide transition cursor-pointer ${hasActiveChild ? 'bg-white/15 text-white' : 'text-slate-200 hover:bg-white/10'}`
+      }, /*#__PURE__*/React.createElement("span", {
+        className: "flex items-center gap-2 min-w-0"
+      }, /*#__PURE__*/React.createElement(LucideIcon, {
+        name: desk.icon,
+        size: 16,
+        className: `${desk.accent || 'text-slate-300'} shrink-0`
+      }), !isIconOnly && /*#__PURE__*/React.createElement("span", {
+        className: "text-left leading-snug"
+      }, desk.label)), !isIconOnly && /*#__PURE__*/React.createElement("span", {
+        className: "flex items-center gap-1 shrink-0"
+      }, /*#__PURE__*/React.createElement(LucideIcon, {
+        name: isExpanded ? 'ChevronDown' : 'ChevronRight',
+        size: 14,
+        className: "text-slate-400"
+      }))), !isIconOnly && isExpanded && /*#__PURE__*/React.createElement("div", {
+        className: "pl-3 ml-2.5 border-l border-white/15 space-y-1 py-0.5"
+      }, desk.sections.map(sec => {
+        const active = !sec.isDrishti && activeView === sec.id;
+        return /*#__PURE__*/React.createElement("button", {
+          key: sec.id,
+          type: "button",
+          onClick: () => handleSelectSection(sec),
+          title: sec.tip,
+          "aria-label": sec.label,
+          "aria-current": active ? 'page' : undefined,
+          className: `w-full flex items-center gap-2.5 px-2.5 py-2 rounded-lg text-xs transition cursor-pointer ${active ? 'bg-[#2563EB] text-white font-semibold shadow-sm' : 'text-slate-300 hover:bg-white/10 hover:text-white font-normal'}`
+        }, /*#__PURE__*/React.createElement(LucideIcon, {
+          name: sec.icon,
+          size: 14,
+          className: "shrink-0"
+        }), /*#__PURE__*/React.createElement("span", {
+          className: "truncate text-left"
+        }, sec.label));
+      })));
+    })), /*#__PURE__*/React.createElement("div", {
+      className: "pt-4 mt-4 border-t border-white/10 space-y-2.5"
+    }, !isIconOnly && /*#__PURE__*/React.createElement("button", {
+      type: "button",
+      onClick: () => {
+        setMobileMenuOpen(false);
+        onOpenJurisdiction();
+      },
+      className: "w-full text-left bg-[#0B3B60] hover:bg-[#134E7E] border border-white/15 rounded-xl p-3 space-y-1 transition cursor-pointer",
+      title: "Click to update State, District, Pincode or GPS permission"
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "text-[10px] uppercase tracking-wider text-emerald-300 font-semibold block"
+    }, "Linked Municipal Body"), /*#__PURE__*/React.createElement("span", {
+      className: "text-xs font-semibold text-white block leading-snug"
+    }, jurisdiction?.municipalCorp || 'Municipal Corporation Phagwara'), /*#__PURE__*/React.createElement("span", {
+      className: "text-[11px] text-slate-300 block"
+    }, jurisdiction?.district?.split('(')[0].trim() || 'Phagwara', ", ", jurisdiction?.state || 'Punjab', " \xB7 PIN ", jurisdiction?.pincode || '144401')), !isIconOnly && /*#__PURE__*/React.createElement("div", {
+      className: "px-2 text-[11px] text-slate-400"
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "block text-slate-500"
+    }, "Nodal Helpline & Email"), /*#__PURE__*/React.createElement("a", {
+      href: "mailto:support@nagardrishti.gov.in",
+      className: "text-blue-300 hover:text-white underline break-all"
+    }, "support@nagardrishti.gov.in")), currentUser && /*#__PURE__*/React.createElement("button", {
+      type: "button",
+      onClick: () => {
+        setMobileMenuOpen(false);
+        onLogout();
+      },
+      title: "Log out of your session",
+      "aria-label": "Log out",
+      className: `w-full flex items-center ${isIconOnly ? 'justify-center py-2' : 'gap-2.5 px-3 py-2'} rounded-lg text-xs text-slate-200 hover:text-white hover:bg-white/10 transition cursor-pointer`
+    }, /*#__PURE__*/React.createElement(LucideIcon, {
+      name: "LogOut",
+      size: 15
+    }), !isIconOnly && /*#__PURE__*/React.createElement("span", null, navT.logout || 'Log out'))));
+  };
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("aside", {
+    className: `hidden md:flex md:flex-col md:fixed md:top-[92px] md:bottom-0 md:left-0 bg-[#082842] border-r border-slate-800 z-30 transition-all duration-200 no-print ${collapsed ? 'w-16' : 'w-[268px]'}`,
+    "aria-label": "Sidebar navigation"
+  }, renderSidebarBody(false)), mobileMenuOpen && /*#__PURE__*/React.createElement("div", {
+    className: "fixed inset-0 z-50 md:hidden flex animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "fixed inset-0 bg-slate-900/60",
+    onClick: () => setMobileMenuOpen(false),
+    "aria-hidden": "true"
+  }), /*#__PURE__*/React.createElement("aside", {
+    className: "relative w-72 max-w-[85vw] h-full bg-[#082842] text-slate-100 shadow-2xl z-10 flex flex-col",
+    "aria-label": "Mobile menu"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "h-14 px-4 flex items-center justify-between border-b border-white/10 shrink-0"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "ShieldCheck",
+    size: 16,
+    className: "text-[#FF671F]"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-sm font-semibold text-white"
+  }, "NagarDrishti Menu")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setMobileMenuOpen(false),
+    className: "p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 cursor-pointer",
+    "aria-label": "Close menu"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "X",
+    size: 18
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "flex-1 overflow-y-auto"
+  }, renderSidebarBody(true)))));
+}
+function MobileBottomNav({
+  activeView,
+  onNavigate,
+  onOpenDrishti,
+  t
+}) {
+  const navT = t?.nav || {};
+  const items = [{
+    id: 'report',
+    icon: 'FilePlus2',
+    label: navT.mobileReport || 'Report',
+    tip: 'Citizen & Field Report Desk'
+  }, {
+    id: 'track',
+    icon: 'Search',
+    label: navT.mobileTrack || 'Track',
+    tip: 'Track Grievance ID'
+  }, {
+    id: 'map',
+    icon: 'Map',
+    label: navT.mobileMap || 'Map',
+    tip: 'Live National Map'
+  }, {
+    id: 'drishti',
+    icon: 'Sparkles',
+    label: 'Drishti AI',
+    tip: 'Ask Drishti AI',
+    isDrishti: true
+  }];
+  return /*#__PURE__*/React.createElement("nav", {
+    className: "md:hidden fixed bottom-0 left-0 right-0 h-16 bg-white border-t border-[#D9E2EC] z-30 grid grid-cols-4 no-print",
+    "aria-label": "Mobile primary tasks"
+  }, items.map(item => {
+    const active = !item.isDrishti && activeView === item.id;
+    return /*#__PURE__*/React.createElement("button", {
+      key: item.id,
+      type: "button",
+      onClick: () => item.isDrishti ? onOpenDrishti() : onNavigate(item.id),
+      title: item.tip,
+      "aria-label": item.label,
+      className: `flex flex-col items-center justify-center gap-1 text-xs cursor-pointer transition ${active ? 'text-[#0B3B60] font-semibold' : 'text-slate-600 hover:text-[#0B3B60] font-normal'}`
+    }, /*#__PURE__*/React.createElement(LucideIcon, {
+      name: item.icon,
+      size: 18,
+      className: active ? 'text-[#FF671F]' : ''
+    }), /*#__PURE__*/React.createElement("span", null, item.label));
+  }));
+}
+
+// ========================================================
+// CITIZEN PORTAL VIEWS (ONE MAIN JOB PER SCREEN)
+// ========================================================
+
+// 1. NATIONAL GOVERNMENT PORTAL HOME OVERVIEW (RICH UI + CLEAN SPACING)
+function CitizenHomeTileView({
+  onNavigate,
+  onSelectCategoryReport,
+  onOpenDrishti,
+  onOpenJurisdiction,
+  jurisdiction,
+  recentlyChecked = [],
+  issues = [],
+  onSelectTrackedTicket,
   t,
   lang
 }) {
-  const [trackInput, setTrackInput] = useState('ND-2026-84920');
-  const [trackedIssue, setTrackedIssue] = useState(() => issues && issues[0] || null);
-  const [trackError, setTrackError] = useState('');
-  const [isTracking, setIsTracking] = useState(false);
-  const [categoryFilter, setCategoryFilter] = useState('ALL');
-  const [searchQuery, setSearchQuery] = useState('');
-
-  // Interactive Rating State for Tracked Ticket
-  const [userStars, setUserStars] = useState(5);
-  const [hoverStars, setHoverStars] = useState(0);
-  const [userComment, setUserComment] = useState('');
-  const [copiedShare, setCopiedShare] = useState(false);
-
-  // Robust tracking lookup: trims, normalizes spaces/#/_ to hyphens, interchangeable prefixes
-  const handleTrackLookup = async inputVal => {
-    setTrackError('');
-    const raw = (inputVal !== undefined ? inputVal : trackInput).trim();
-    if (!raw) {
-      setTrackError(lang === 'hi' ? 'कृपया ट्रैक करने के लिए टिकट आईडी दर्ज करें।' : lang === 'pa' ? 'ਕਿਰਪਾ ਕਰਕੇ ਟਿਕਟ ਆਈਡੀ ਦਰਜ ਕਰੋ।' : 'Please enter a ticket ID to track.');
-      return;
-    }
-    const cleaned = raw.replace(/[\s#_]/g, '-').replace(/-+/g, '-').toUpperCase();
-    const core = cleaned.replace(/^(CIV|NGD|INF|ND|TKT)-?/, '').replace(/^-+|-+$/g, '');
-
-    // 1. Search live client issues state (catches local & offline/synced reports too)
-    const local = issues.find(i => {
-      const iId = i.id.toUpperCase();
-      if (iId === cleaned) return true;
-      const iCore = iId.replace(/^(CIV|NGD|INF|ND|TKT)-?/, '').replace(/^-+|-+$/g, '');
-      return core && (core === iCore || iCore.endsWith(core) || core.endsWith(iCore));
-    });
-    if (local) {
-      setTrackedIssue(local);
-      return;
-    }
-
-    // 2. Fallback to backend /api/issues/{id}
-    setIsTracking(true);
-    try {
-      const resp = await fetch(`/api/issues/${encodeURIComponent(cleaned)}`);
-      if (resp.status === 404) {
-        setTrackedIssue(null);
-        setTrackError('No grievance found for this ID. Check the ID and try again.');
-        setIsTracking(false);
-        return;
-      }
-      if (!resp.ok) {
-        setTrackedIssue(null);
-        setTrackError('Could not reach the server. Try again.');
-        setIsTracking(false);
-        return;
-      }
-      const data = await resp.json();
-      if (data.issue) {
-        setTrackedIssue(data.issue);
-      } else {
-        setTrackedIssue(null);
-        setTrackError('No grievance found for this ID. Check the ID and try again.');
-      }
-    } catch (err) {
-      setTrackedIssue(null);
-      setTrackError('No grievance found for this ID. Check the ID and try again.');
-    } finally {
-      setIsTracking(false);
-    }
-  };
-
-  // Sync trackedIssue live whenever issues array updates (e.g. "Me Too", rating, status change)
-  useEffect(() => {
-    if (trackedIssue) {
-      const refreshed = issues.find(i => i.id === trackedIssue.id);
-      if (refreshed) {
-        setTrackedIssue(refreshed);
-      }
-    } else if (trackInput && !trackError) {
-      handleTrackLookup(trackInput);
-    }
-  }, [issues]);
-
-  // Auto-populate when URL ?track=ID or Success Modal clicks "Track This Grievance"
-  useEffect(() => {
-    if (trackedTicketId) {
-      setTrackInput(trackedTicketId);
-      handleTrackLookup(trackedTicketId);
-    }
-  }, [trackedTicketId]);
-  const filteredIssues = useMemo(() => {
-    return issues.filter(issue => {
-      if (categoryFilter !== 'ALL' && issue.category !== categoryFilter) return false;
-      if (searchQuery.trim()) {
-        const q = searchQuery.toLowerCase();
-        const title = getLoc(issue, 'title', lang).toLowerCase();
-        const loc = getLoc(issue, 'location', lang).toLowerCase();
-        const ward = getLoc(issue, 'ward', lang).toLowerCase();
-        const id = issue.id.toLowerCase();
-        if (!title.includes(q) && !loc.includes(q) && !ward.includes(q) && !id.includes(q)) return false;
-      }
-      return true;
-    });
-  }, [issues, categoryFilter, searchQuery, lang]);
-  const handleCopyShareLink = issue => {
-    const url = `${window.location.origin}${window.location.pathname}?track=${issue.id}`;
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).catch(() => {});
-    }
-    setCopiedShare(true);
-    setTimeout(() => setCopiedShare(false), 2500);
-  };
-  const handleWhatsAppShare = issue => {
-    const title = getLoc(issue, 'title', lang);
-    const loc = getLoc(issue, 'location', lang);
-    const text = encodeURIComponent(`🏛️ [NagarDrishti / नगर दृष्टि]\nTracking Grievance ID: ${issue.id}\nIssue: ${title}\nLocation: ${loc}\nStatus: ${issue.status}\nTrack live status: ${window.location.origin}${window.location.pathname}?track=${issue.id}`);
-    window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank', 'noopener,noreferrer');
-  };
-  const handleSubmitRating = e => {
-    e.preventDefault();
-    if (onRateFix && trackedIssue) {
-      onRateFix(trackedIssue.id, userStars, userComment);
-    }
-  };
-  const totalUserReported = 3 + issues.filter(i => i.reportedAt_en === 'Just now').length;
-  const totalUserResolved = issues.filter(i => i.status === 'Resolved').length;
+  const ht = t?.homeTiles || {};
+  const navT = t?.nav || {};
+  const activeOpenCount = issues.filter(i => i.status !== 'Resolved').length;
+  const resolvedTotalCount = issues.filter(i => i.status === 'Resolved').length + 142;
+  const tiles = [{
+    id: 'report',
+    icon: 'Camera',
+    title: navT.reportProblem || 'Report a Grievance',
+    desc: ht.tileReportDesc || 'Photo evidence, map pin & voice note in 3 clean steps.',
+    cardCls: 'bg-white hover:bg-orange-50/60 border-slate-200 hover:border-[#FF671F]',
+    iconBgCls: 'bg-[#FF671F] text-white',
+    onClick: () => onNavigate('report'),
+    tip: 'Open Citizen & Field Report Desk'
+  }, {
+    id: 'track',
+    icon: 'Search',
+    title: navT.checkStatus || 'Track Grievance ID',
+    desc: ht.tileStatusDesc || 'Enter ticket ID for 6-stage timeline & rating.',
+    cardCls: 'bg-white hover:bg-blue-50/60 border-slate-200 hover:border-[#0B3B60]',
+    iconBgCls: 'bg-[#0B3B60] text-white',
+    onClick: () => onNavigate('track'),
+    tip: 'Look up grievance status by ticket ID'
+  }, {
+    id: 'drishti',
+    icon: 'Sparkles',
+    title: navT.askDrishti || 'Ask Drishti AI',
+    desc: ht.tileDrishtiDesc || 'Draft clear reports or query ticket status via AI.',
+    cardCls: 'bg-white hover:bg-indigo-50/60 border-slate-200 hover:border-[#2563EB]',
+    iconBgCls: 'bg-[#2563EB] text-white',
+    onClick: () => onOpenDrishti(),
+    tip: 'Open Drishti AI assistant drawer'
+  }, {
+    id: 'map',
+    icon: 'MapPin',
+    title: navT.mapOfIssues || 'Live National Map',
+    desc: ht.tileMapDesc || 'Explore tier pins & 200m school/hospital safety zones.',
+    cardCls: 'bg-white hover:bg-emerald-50/60 border-slate-200 hover:border-[#138808]',
+    iconBgCls: 'bg-[#138808] text-white',
+    onClick: () => onNavigate('map'),
+    tip: 'Explore active ward issues on the map'
+  }];
+  const recentIssues = useMemo(() => {
+    if (!recentlyChecked || !recentlyChecked.length) return [];
+    return recentlyChecked.map(id => issues.find(i => i.id.toUpperCase() === String(id).toUpperCase())).filter(Boolean).slice(0, 5);
+  }, [recentlyChecked, issues]);
   return /*#__PURE__*/React.createElement("div", {
-    className: "space-y-8 animate-fadeIn pb-12"
+    className: "max-w-6xl mx-auto space-y-8 animate-fadeIn"
   }, /*#__PURE__*/React.createElement("section", {
-    id: "hero",
-    className: "relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#082842] via-[#0B3B60] to-[#0D4B7A] text-white p-5 sm:p-10 shadow-xl border-t-4 border-[#FF671F]"
+    className: "relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#082842] via-[#0B3B60] to-[#0D4B7A] text-white p-6 sm:p-8 shadow-md border-t-4 border-[#FF671F]"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "relative z-10 max-w-3xl space-y-4"
+    className: "max-w-4xl space-y-4"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "inline-flex items-center space-x-2 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-[#FF671F] border border-white/15"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDEE1\uFE0F"), /*#__PURE__*/React.createElement("span", null, t?.hero?.officialBadge || t?.hero?.badge || 'Active National Civic Mission • Smart Cities 2.0')), /*#__PURE__*/React.createElement("h2", {
-    className: "text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight"
-  }, t?.hero?.title || 'AI-Powered Civic Infrastructure Detection & Triage'), /*#__PURE__*/React.createElement("p", {
-    className: "text-sm sm:text-base text-slate-200 leading-relaxed font-normal"
-  }, t?.hero?.subtitle), /*#__PURE__*/React.createElement("div", {
-    className: "pt-2 flex flex-wrap items-center gap-3"
+    className: "flex flex-wrap items-center gap-2.5"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "inline-flex items-center gap-1.5 bg-white/10 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-semibold text-[#FF671F] border border-white/15"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "ShieldCheck",
+    size: 14
+  }), /*#__PURE__*/React.createElement("span", null, t?.hero?.officialBadge || 'MoHUA Public Infrastructure Portal')), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onOpenJurisdiction(),
+    className: "inline-flex items-center gap-1.5 bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 px-3 py-1 rounded-full text-xs font-semibold border border-emerald-400/30 transition cursor-pointer",
+    title: "Click to switch State, District, Pincode & Linked Municipal Corp anywhere in India"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Globe2",
+    size: 13
+  }), /*#__PURE__*/React.createElement("span", null, "Linked Authority: ", jurisdiction?.municipalCorp || 'Municipal Corporation Phagwara (MCP)', " \xB7 PIN ", jurisdiction?.pincode || '144401'))), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-2xl sm:text-3xl font-semibold tracking-tight leading-tight text-white"
+  }, t?.hero?.title || 'Smart Public Infrastructure Monitoring & Triage Portal'), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-200 leading-relaxed max-w-3xl"
+  }, t?.hero?.subtitle || 'Nationwide civic reporting across India with voice intake, QR asset tags, 200m sensitive zone alerts, and AI before-vs-after proof verification.')), /*#__PURE__*/React.createElement("div", {
+    className: "pt-1 flex flex-wrap items-center gap-3"
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: onOpenReportModal,
-    className: "bg-[#FF671F] hover:bg-[#E05514] text-white font-black px-5 sm:px-6 py-3 rounded-xl shadow-lg hover:shadow-orange-500/30 transition transform hover:-translate-y-0.5 text-sm flex items-center space-x-2 border border-orange-400/40 cursor-pointer",
-    title: "Open grievance registration form with photo compression and map pin picker",
-    "aria-label": "Report Infrastructure Defect"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-lg"
-  }, "\uD83D\uDCF8"), /*#__PURE__*/React.createElement("span", null, t?.hero?.reportBtn || 'Report Infrastructure Defect')), /*#__PURE__*/React.createElement("a", {
-    href: "#tracker-section",
-    className: "bg-white/10 hover:bg-white/20 text-white font-bold px-5 py-3 rounded-xl backdrop-blur-md transition text-sm flex items-center space-x-2 border border-white/25",
-    title: "Jump directly to Grievance ID Tracker below",
-    "aria-label": "Track by Ticket ID"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDD0D"), /*#__PURE__*/React.createElement("span", null, t?.hero?.trackBtn || 'Track by Ticket ID')))), /*#__PURE__*/React.createElement("div", {
-    className: "mt-8 pt-6 border-t border-white/15 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 text-center"
+    onClick: () => onNavigate('report'),
+    className: "bg-[#FF671F] hover:bg-[#E05514] text-white font-semibold px-5 py-2.5 rounded-xl shadow-sm transition text-sm flex items-center gap-2 cursor-pointer"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Camera",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", null, navT.reportProblem || 'Report a Grievance')), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('track'),
+    className: "bg-white/10 hover:bg-white/20 text-white font-semibold px-5 py-2.5 rounded-xl border border-white/25 transition text-sm flex items-center gap-2 cursor-pointer"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Search",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", null, navT.checkStatus || 'Track Grievance ID')), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onOpenJurisdiction(),
+    className: "bg-white/10 hover:bg-white/20 text-slate-100 font-semibold px-4 py-2.5 rounded-xl border border-white/20 transition text-sm flex items-center gap-2 cursor-pointer"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "MapPin",
+    size: 15,
+    className: "text-[#FF671F]"
+  }), /*#__PURE__*/React.createElement("span", null, "Change City / Pincode")))), /*#__PURE__*/React.createElement("div", {
+    className: "mt-7 pt-5 border-t border-white/15 grid grid-cols-2 sm:grid-cols-4 gap-3.5 text-center"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white/5 backdrop-blur-sm rounded-xl p-3 border border-white/10"
+    className: "bg-white/5 rounded-xl p-3.5 border border-white/10 space-y-0.5"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs text-slate-300 block font-semibold"
-  }, t?.hero?.statsActive || 'Active Work Orders'), /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl sm:text-3xl font-black text-[#FF671F] mt-0.5 block"
-  }, issues.filter(i => i.status !== 'Resolved').length), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-slate-400"
-  }, t?.hero?.statsActiveSub || '14 Municipal Wards')), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white/5 backdrop-blur-sm rounded-xl p-3 border border-white/10"
+    className: "text-xs text-slate-300 block"
+  }, t?.hero?.statsActive || 'Active Issues'), /*#__PURE__*/React.createElement("span", {
+    className: "text-2xl font-semibold text-[#FF671F] block"
+  }, activeOpenCount), /*#__PURE__*/React.createElement("span", {
+    className: "text-[11px] text-slate-300 block"
+  }, "Across ULB Wards")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white/5 rounded-xl p-3.5 border border-white/10 space-y-0.5"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs text-slate-300 block font-semibold"
-  }, t?.hero?.statsResolved || 'Resolved This Week'), /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl sm:text-3xl font-black text-emerald-400 mt-0.5 block"
-  }, totalUserResolved + 142), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-emerald-300"
-  }, t?.hero?.statsResolvedSub || '✓ 100% Verified')), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white/5 backdrop-blur-sm rounded-xl p-3 border border-white/10"
+    className: "text-xs text-slate-300 block"
+  }, t?.hero?.statsResolved || 'Verified Resolved'), /*#__PURE__*/React.createElement("span", {
+    className: "text-2xl font-semibold text-emerald-400 block"
+  }, resolvedTotalCount), /*#__PURE__*/React.createElement("span", {
+    className: "text-[11px] text-emerald-200 block"
+  }, "Before & After Checked")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white/5 rounded-xl p-3.5 border border-white/10 space-y-0.5"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs text-slate-300 block font-semibold"
-  }, t?.hero?.statsSla || 'Avg. SLA Turnaround'), /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl sm:text-3xl font-black text-blue-300 mt-0.5 block"
+    className: "text-xs text-slate-300 block"
+  }, t?.hero?.statsSla || 'Avg Turnaround'), /*#__PURE__*/React.createElement("span", {
+    className: "text-2xl font-semibold text-sky-300 block"
   }, "18.4h"), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-blue-200"
-  }, t?.hero?.statsSlaSub || '⚡ MoHUA SLA Standard')), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white/5 backdrop-blur-sm rounded-xl p-3 border border-white/10"
+    className: "text-[11px] text-sky-200 block"
+  }, "MoHUA SLA Standard")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white/5 rounded-xl p-3.5 border border-white/10 space-y-0.5"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs text-slate-300 block font-semibold"
+    className: "text-xs text-slate-300 block"
   }, t?.hero?.statsQuality || 'Citizen Satisfaction'), /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl sm:text-3xl font-black text-amber-300 mt-0.5 block"
+    className: "text-2xl font-semibold text-amber-300 block"
   }, "94.8%"), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-amber-200"
-  }, t?.hero?.statsQualitySub || '⭐ 4.8 / 5.0 Rating')))), /*#__PURE__*/React.createElement("section", {
-    className: "bg-gradient-to-r from-orange-50 via-white to-amber-50 rounded-2xl p-5 sm:p-6 border-2 border-orange-200 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6"
+    className: "text-[11px] text-amber-200 block"
+  }, "4.8 / 5.0 Verified")))), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"
+  }, tiles.map(tile => /*#__PURE__*/React.createElement("button", {
+    key: tile.id,
+    type: "button",
+    onClick: tile.onClick,
+    title: tile.tip,
+    "aria-label": tile.title,
+    className: `text-left p-5 rounded-xl border transition shadow-sm flex flex-col justify-between gap-4 min-h-[156px] cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#0B3B60] ${tile.cardCls}`
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-4 w-full md:w-auto"
+    className: `w-10 h-10 rounded-xl flex items-center justify-center shadow-sm ${tile.iconBgCls}`
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: tile.icon,
+    size: 20
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1.5"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-base font-semibold text-[#0B3B60] leading-snug"
+  }, tile.title), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm text-slate-600 leading-relaxed"
+  }, tile.desc))))), /*#__PURE__*/React.createElement("section", {
+    className: "bg-gradient-to-r from-orange-50/90 via-white to-amber-50/70 rounded-2xl p-5 sm:p-6 border border-orange-200 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-5"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-[#FF671F] to-amber-400 text-white flex items-center justify-center text-3xl shadow-lg border-2 border-white shrink-0"
-  }, "\uD83C\uDFC5"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
-    className: "inline-block bg-[#FF671F] text-white text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full mb-1"
-  }, t?.civicImpact?.badgeName || 'Level 3 Civic Champion'), /*#__PURE__*/React.createElement("h3", {
-    className: "text-base sm:text-lg font-black text-[#0B3B60]"
+    className: "flex items-center gap-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "w-14 h-14 rounded-2xl bg-[#FF671F] text-white flex items-center justify-center shadow-md shrink-0"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Award",
+    size: 26
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "inline-block bg-[#0B3B60] text-white text-[10px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full"
+  }, t?.civicImpact?.badgeName || 'Level 3 Civic Champion'), /*#__PURE__*/React.createElement("h2", {
+    className: "text-base sm:text-lg font-semibold text-[#0B3B60]"
   }, t?.civicImpact?.title || 'Your Citizen Civic Impact'), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-[#486581]"
-  }, t?.civicImpact?.subtitle || 'Active contributions to municipal infrastructure health in your ward.'))), /*#__PURE__*/React.createElement("div", {
+    className: "text-xs text-slate-600"
+  }, t?.civicImpact?.subtitle || 'Active contributions to municipal infrastructure health across your linked ward.'))), /*#__PURE__*/React.createElement("div", {
     className: "grid grid-cols-2 sm:grid-cols-4 gap-3 w-full md:w-auto text-center"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-3 rounded-xl border border-orange-100 shadow-sm"
+    className: "bg-white px-4 py-3 rounded-xl border border-orange-100 shadow-sm"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-lg font-black text-[#FF671F] block"
-  }, totalUserReported), /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-bold text-[#486581]"
+    className: "text-lg font-semibold text-[#FF671F] block"
+  }, "3"), /*#__PURE__*/React.createElement("span", {
+    className: "text-[11px] font-semibold text-slate-600"
   }, t?.civicImpact?.reported || 'Reported')), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-3 rounded-xl border border-emerald-100 shadow-sm"
+    className: "bg-white px-4 py-3 rounded-xl border border-emerald-100 shadow-sm"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-lg font-black text-emerald-600 block"
-  }, totalUserResolved), /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-bold text-[#486581]"
+    className: "text-lg font-semibold text-[#138808] block"
+  }, "2"), /*#__PURE__*/React.createElement("span", {
+    className: "text-[11px] font-semibold text-slate-600"
   }, t?.civicImpact?.resolved || 'Resolved')), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-3 rounded-xl border border-blue-100 shadow-sm"
+    className: "bg-white px-4 py-3 rounded-xl border border-blue-100 shadow-sm"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-lg font-black text-[#0B3B60] block"
+    className: "text-lg font-semibold text-[#0B3B60] block"
   }, "186"), /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-bold text-[#486581]"
+    className: "text-[11px] font-semibold text-slate-600"
   }, t?.civicImpact?.citizensBenefited || 'Benefited')), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-3 rounded-xl border border-amber-100 shadow-sm"
+    className: "bg-white px-4 py-3 rounded-xl border border-amber-100 shadow-sm"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-lg font-black text-amber-600 block"
+    className: "text-lg font-semibold text-amber-700 block"
   }, "18.4h"), /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-bold text-[#486581]"
-  }, t?.civicImpact?.avgTurnaround || 'Avg. Fix Time')))), /*#__PURE__*/React.createElement("section", {
+    className: "text-[11px] font-semibold text-slate-600"
+  }, t?.civicImpact?.avgTurnaround || 'Avg SLA')))), /*#__PURE__*/React.createElement("section", {
     className: "space-y-4"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b border-[#D9E2EC] pb-2"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
-    className: "text-lg font-black text-[#0B3B60]"
-  }, t?.sectors?.title || 'Public Infrastructure Service Sectors'), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-[#486581]"
-  }, t?.sectors?.subtitle || 'Select a civic category to filter live reports')), /*#__PURE__*/React.createElement("span", {
-    className: "text-xs text-[#FF671F] font-bold"
-  }, t?.sectors?.tapTip || 'Tap a sector card to filter below')), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2.5"
+    className: "flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#D9E2EC] pb-2.5"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h2", {
+    className: "text-lg font-semibold text-[#0B3B60]"
+  }, t?.sectors?.title || 'Civic Infrastructure Categories (DG-03)'), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600"
+  }, t?.sectors?.subtitle || 'Choose any infrastructure category below to raise a tagged grievance in one tap.')), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs text-[#FF671F] font-semibold shrink-0"
+  }, t?.sectors?.tapTip || 'Select a category')), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-3"
   }, CIVIC_CATEGORIES.map(cat => {
-    const isSelected = categoryFilter === cat.id;
     const countText = lang === 'hi' ? cat.countHi : lang === 'pa' ? cat.countPa : cat.countEn;
     const catName = t?.categories?.[cat.id] || cat.id;
     return /*#__PURE__*/React.createElement("button", {
       key: cat.id,
       type: "button",
-      onClick: () => setCategoryFilter(isSelected ? 'ALL' : cat.id),
-      className: `p-3.5 rounded-xl text-center border-2 transition transform hover:-translate-y-0.5 flex flex-col items-center justify-between min-h-[136px] cursor-pointer ${isSelected ? 'bg-orange-50/80 border-[#FF671F] shadow-md ring-2 ring-[#FF671F]/30' : 'bg-white border-[#D9E2EC] hover:border-[#0B3B60] hover:shadow'}`,
-      title: `Filter grievances by sector: ${catName}`,
-      "aria-label": `Filter by ${catName}`
+      onClick: () => onSelectCategoryReport ? onSelectCategoryReport(cat.id) : onNavigate('report'),
+      className: "bg-white hover:bg-blue-50/50 border border-[#D9E2EC] hover:border-[#0B3B60] rounded-xl p-4 text-center shadow-sm transition flex flex-col items-center justify-between gap-2.5 min-h-[146px] cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#0B3B60]",
+      title: `Report issue under ${catName}`
     }, /*#__PURE__*/React.createElement("div", {
-      className: "w-11 h-11 rounded-full bg-[#F4F7FA] flex items-center justify-center text-2xl mb-2 border border-slate-200"
+      className: "w-11 h-11 rounded-full bg-[#F4F7FA] border border-slate-200 flex items-center justify-center text-xl shrink-0"
     }, cat.icon), /*#__PURE__*/React.createElement("div", {
       className: "space-y-1 w-full"
     }, /*#__PURE__*/React.createElement("span", {
-      className: "text-xs font-bold text-[#102A43] block leading-snug line-clamp-2"
+      className: "text-xs font-semibold text-[#0B3B60] block leading-snug"
     }, catName), /*#__PURE__*/React.createElement("span", {
-      className: "text-[9.5px] text-slate-500 block truncate"
-    }, lang === 'hi' ? cat.subHi : lang === 'pa' ? cat.subPa : cat.subEn), /*#__PURE__*/React.createElement("span", {
-      className: "text-[10px] font-bold text-[#FF671F] block mt-0.5"
+      className: "text-[11px] font-semibold text-[#FF671F] block"
     }, countText)));
   }))), /*#__PURE__*/React.createElement("section", {
-    id: "tracker-section",
-    className: "bg-white rounded-2xl p-5 sm:p-8 border border-[#D9E2EC] shadow-sm space-y-6"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#D9E2EC] pb-4"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
-    className: "text-lg font-black text-[#0B3B60] flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCCD"), /*#__PURE__*/React.createElement("span", null, t?.tracker?.title || 'Track Grievance by Ticket ID')), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-[#486581]"
-  }, t?.tracker?.subtitle)), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2 max-w-sm w-full"
-  }, /*#__PURE__*/React.createElement("input", {
-    type: "text",
-    value: trackInput,
-    onChange: e => {
-      setTrackInput(e.target.value);
-      setTrackError('');
-    },
-    onKeyDown: e => {
-      if (e.key === 'Enter') handleTrackLookup(trackInput);
-    },
-    placeholder: t?.tracker?.placeholder || 'e.g. ND-2026-84920, CIV-2026-84920',
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-lg px-3 py-2 text-xs font-mono font-bold focus:outline-none focus:ring-2 focus:ring-[#0B3B60] uppercase",
-    title: "Enter ticket ID (case-insensitive, supports CIV-, NGD-, INF-, ND- prefixes)",
-    "aria-label": "Grievance Ticket ID"
-  }), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    disabled: isTracking,
-    onClick: () => handleTrackLookup(trackInput),
-    className: "bg-[#0B3B60] hover:bg-[#082842] disabled:opacity-50 text-white px-4 py-2 rounded-lg text-xs font-bold transition whitespace-nowrap cursor-pointer shadow-sm",
-    title: "Track grievance by ID: lookup status, map pin, and 6-stage lifecycle",
-    "aria-label": "Track grievance"
-  }, isTracking ? '...' : t?.tracker?.searchBtn || t?.tracker?.btn || 'Track'))), trackError && /*#__PURE__*/React.createElement("div", {
-    className: "bg-red-50 border-2 border-red-300 rounded-xl p-4 text-xs font-bold text-red-900 flex items-center space-x-2 animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-base shrink-0"
-  }, "\u26A0\uFE0F"), /*#__PURE__*/React.createElement("span", null, trackError)), trackedIssue ? /*#__PURE__*/React.createElement("div", {
-    className: "space-y-6"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center justify-between gap-3 bg-[#F4F7FA] p-4 rounded-xl border border-[#D9E2EC]"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1 min-w-0"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center flex-wrap gap-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "font-mono font-bold text-sm text-[#0B3B60]"
-  }, trackedIssue.id), /*#__PURE__*/React.createElement(StatusBadge, {
-    status: trackedIssue.status,
-    t: t
-  }), /*#__PURE__*/React.createElement(SeverityBadge, {
-    severity: trackedIssue.severity,
-    t: t
-  })), /*#__PURE__*/React.createElement("p", {
-    className: "text-sm font-bold text-[#102A43]"
-  }, getLoc(trackedIssue, 'title', lang)), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-[#486581]"
-  }, "\uD83D\uDCCD ", getLoc(trackedIssue, 'location', lang), " \u2022 ", getLoc(trackedIssue, 'ward', lang))), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center gap-2"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => handleWhatsAppShare(trackedIssue),
-    className: "bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center space-x-1 shadow-sm cursor-pointer",
-    title: "Share ticket summary and tracking link on WhatsApp",
-    "aria-label": "Share via WhatsApp"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCAC"), /*#__PURE__*/React.createElement("span", {
-    className: "hidden sm:inline"
-  }, t?.shareAction?.whatsappBtn || 'WhatsApp')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => handleCopyShareLink(trackedIssue),
-    className: "bg-white hover:bg-slate-100 text-[#0B3B60] border border-slate-300 px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center space-x-1 shadow-sm cursor-pointer",
-    title: "Copy direct tracker URL to clipboard",
-    "aria-label": "Copy Tracking Link"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDD17"), /*#__PURE__*/React.createElement("span", null, copiedShare ? t?.shareAction?.copiedToast || 'Copied!' : t?.shareAction?.copyLinkBtn || 'Copy Link')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => onToggleUpvote(trackedIssue.id),
-    className: `px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center space-x-1.5 border shadow-sm cursor-pointer ${trackedIssue.userUpvoted ? 'bg-[#FF671F] text-white border-[#FF671F]' : 'bg-white text-[#0B3B60] border-slate-300 hover:border-[#FF671F]'}`,
-    title: "Endorse this report with Me Too (+1 community priority)",
-    "aria-label": "Me Too endorsement"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDC4D"), /*#__PURE__*/React.createElement("span", null, (t?.consolidation?.meTooBtn || 'Me Too').split('(')[0].trim(), " (", trackedIssue.affectedCount || 1, ")")), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => onSelectIssue(trackedIssue),
-    className: "bg-[#0B3B60] hover:bg-[#082842] text-white px-3.5 py-1.5 rounded-lg text-xs font-bold transition shadow-sm cursor-pointer",
-    title: "Inspect full triage inspection details and 4-bar breakdown",
-    "aria-label": "Inspect full grievance details"
-  }, t?.tracker?.fullDetailsBtn || 'Inspect Full Details →'))), trackedIssue.coordinates && /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1.5 bg-[#F8FAFC] p-4 rounded-2xl border border-slate-200"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between flex-wrap gap-1"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold text-[#0B3B60] flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDDFA\uFE0F"), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'पुष्टीकृत शिकायत स्थल मानचित्र पिन' : lang === 'pa' ? 'ਪ੍ਰਮਾਣਿਤ ਸ਼ਿਕਾਇਤ ਸਥਾਨ ਨਕਸ਼ਾ ਪਿੰਨ' : 'Confirmed Grievance Location Pin')), /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-mono text-slate-500 font-bold"
-  }, Number(trackedIssue.coordinates.lat).toFixed(4), "\xB0 N, ", Number(trackedIssue.coordinates.lng).toFixed(4), "\xB0 E")), /*#__PURE__*/React.createElement(MiniReportPinMap, {
-    lat: trackedIssue.coordinates.lat,
-    lng: trackedIssue.coordinates.lng,
-    tier: trackedIssue.severity,
-    areaName: getLoc(trackedIssue, 'location', lang),
-    height: "180px"
-  })), trackedIssue.parentIssueId && /*#__PURE__*/React.createElement("div", {
-    className: "bg-amber-50 border-2 border-amber-300 rounded-xl p-4 flex items-start space-x-3 text-xs text-amber-950"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xl"
-  }, "\uD83D\uDD17"), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1"
-  }, /*#__PURE__*/React.createElement("p", {
-    className: "font-bold text-amber-900 uppercase tracking-wide"
-  }, t?.consolidation?.mergedNotice, " \u2022 ", t?.consolidation?.mergedInto, ":", ' ', /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      setTrackInput(trackedIssue.parentIssueId);
-      handleTrackLookup(trackedIssue.parentIssueId);
-    },
-    className: "font-mono underline cursor-pointer text-[#0B3B60]"
-  }, trackedIssue.parentIssueId)), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-amber-800"
-  }, t?.consolidation?.parentStatus, ": ", /*#__PURE__*/React.createElement("strong", {
-    className: "text-[#0B3B60]"
-  }, trackedIssue.parentStatus || 'In Progress')))), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-3 bg-[#F8FAFC] p-4 sm:p-6 rounded-2xl border border-slate-200"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center justify-between gap-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold text-[#0B3B60] uppercase tracking-wider block"
-  }, t?.tracker?.timelineHeading || t?.tracker?.lifecycleTitle, ' ', t?.tracker?.timelineSub || (lang === 'hi' ? '(6-चरणीय MoHUA जीवनचक्र)' : lang === 'pa' ? '(6-ਪੜਾਵੀ MoHUA ਜੀਵਨ-ਚੱਕਰ)' : '(6-Stage MoHUA Lifecycle)')), /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-mono font-bold text-[#FF671F]"
-  }, "Status: ", t?.statuses?.[trackedIssue.status] || trackedIssue.status)), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-center pt-2"
-  }, [{
-    key: 'Submitted',
-    icon: '📝',
-    label: t?.stepper?.stage1 || '1. Submitted',
-    sub: getLoc(trackedIssue, 'reportedAt', lang) || 'Logged'
-  }, {
-    key: 'Verified',
-    icon: '🔍',
-    label: t?.stepper?.stage2 || '2. AI Verified',
-    sub: `AI ${trackedIssue.aiConfidence || 96}%`
-  }, {
-    key: 'Assigned',
-    icon: '👷',
-    label: t?.stepper?.stage3 || '3. Crew Assigned',
-    sub: (getLoc(trackedIssue, 'assignedDept', lang) || 'MoHUA').split(' ')[0]
-  }, {
-    key: 'In Progress',
-    icon: '🛠️',
-    label: t?.stepper?.stage4 || '4. In Progress',
-    sub: trackedIssue.slaHoursRemaining ? `${trackedIssue.slaHoursRemaining}h ${t?.common?.hours || 'Hours'}` : 'Active'
-  }, {
-    key: 'Resolved',
-    icon: '✅',
-    label: t?.stepper?.stage5 || '5. Resolved',
-    sub: trackedIssue.status === 'Resolved' ? 'Repaired' : 'Pending'
-  }, {
-    key: 'Closed',
-    icon: '🔒',
-    label: t?.stepper?.stage6 || '6. Citizen Closed',
-    sub: trackedIssue.auditStatus === 'Citizen Verified Satisfied' ? 'Audited ✓' : 'Awaiting'
-  }].map((step, idx) => {
-    const currentStageIdx = trackedIssue.auditStatus === 'Citizen Verified Satisfied' ? 5 : trackedIssue.status === 'Resolved' ? 4 : trackedIssue.status === 'In Progress' ? 3 : trackedIssue.status === 'Assigned' ? 2 : trackedIssue.status === 'Verified' ? 1 : 0;
-    const isCompleted = idx <= currentStageIdx;
-    const isCurrent = idx === currentStageIdx;
-    return /*#__PURE__*/React.createElement("div", {
-      key: step.key,
-      className: "flex flex-col items-center bg-white p-3 rounded-xl border border-slate-200 shadow-sm relative"
-    }, /*#__PURE__*/React.createElement("div", {
-      className: `w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold transition border-2 ${isCompleted ? 'bg-[#138808] text-white border-[#138808] shadow' : 'bg-slate-100 text-slate-400 border-slate-300'} ${isCurrent ? 'ring-4 ring-orange-400/40 animate-pulse' : ''}`
-    }, step.icon), /*#__PURE__*/React.createElement("span", {
-      className: `text-[11px] font-bold mt-2 leading-tight ${isCompleted ? 'text-[#0B3B60]' : 'text-slate-400'}`
-    }, step.label), /*#__PURE__*/React.createElement("span", {
-      className: "text-[9px] text-[#486581] font-semibold mt-0.5 truncate max-w-full"
-    }, step.sub));
-  }))), (trackedIssue.status === 'Resolved' || trackedIssue.resolvedImageUrl) && /*#__PURE__*/React.createElement("div", {
-    className: "bg-gradient-to-r from-emerald-50 via-white to-emerald-50 border-2 border-emerald-300 rounded-2xl p-5 shadow-sm space-y-4"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center justify-between gap-2 border-b border-emerald-200 pb-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl"
-  }, "\u2B50"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h4", {
-    className: "text-sm font-black text-emerald-950"
-  }, t?.rateFix?.title || 'Rate the Repair & Service Quality'), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-emerald-800"
-  }, t?.rateFix?.starsPrompt || 'How satisfied are you with this physical repair on site?'))), trackedIssue.citizenRating && /*#__PURE__*/React.createElement("span", {
-    className: "bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full flex items-center space-x-1"
-  }, /*#__PURE__*/React.createElement("span", null, "\u2713"), /*#__PURE__*/React.createElement("span", null, t?.rateFix?.alreadyRated || 'Citizen Rating Recorded', ": ", trackedIssue.citizenRating, "/5"))), /*#__PURE__*/React.createElement("form", {
-    onSubmit: handleSubmitRating,
-    className: "space-y-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, [1, 2, 3, 4, 5].map(starVal => {
-    const isFilled = (hoverStars || userStars) >= starVal;
-    const starLabels = ['', t?.rateFix?.star1 || 'Very Poor', t?.rateFix?.star2 || 'Poor', t?.rateFix?.star3 || 'Average', t?.rateFix?.star4 || 'Good', t?.rateFix?.star5 || 'Excellent'];
-    return /*#__PURE__*/React.createElement("button", {
-      key: starVal,
-      type: "button",
-      onMouseEnter: () => setHoverStars(starVal),
-      onMouseLeave: () => setHoverStars(0),
-      onClick: () => setUserStars(starVal),
-      className: "text-2xl sm:text-3xl transition transform hover:scale-125 focus:outline-none cursor-pointer",
-      title: `Rate ${starVal} star(s): ${starLabels[starVal]}`,
-      "aria-label": `Rate ${starVal} stars`
-    }, /*#__PURE__*/React.createElement("span", {
-      className: isFilled ? 'text-amber-400' : 'text-slate-300'
-    }, "\u2605"));
-  }), /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold text-[#0B3B60] ml-2"
-  }, ['', t?.rateFix?.star1 || 'Very Poor', t?.rateFix?.star2 || 'Poor', t?.rateFix?.star3 || 'Average', t?.rateFix?.star4 || 'Good', t?.rateFix?.star5 || 'Excellent'][hoverStars || userStars])), /*#__PURE__*/React.createElement("textarea", {
-    rows: "2",
-    value: userComment,
-    onChange: e => setUserComment(e.target.value),
-    placeholder: t?.rateFix?.feedbackPlaceholder || 'Share feedback on repair quality (optional)...',
-    className: "w-full bg-white border border-slate-300 rounded-xl p-3 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-emerald-500"
-  }), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center justify-between gap-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] text-emerald-800 font-semibold"
-  }, "\uD83D\uDEE1\uFE0F ", t?.fixVerification?.acceptedDesc || 'Citizen audit verifies contractor workmanship quality.'), /*#__PURE__*/React.createElement("button", {
-    type: "submit",
-    className: "bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-5 py-2 rounded-xl text-xs shadow transition flex items-center space-x-1.5 cursor-pointer",
-    title: "Submit your star rating and social audit confirmation",
-    "aria-label": "Submit Citizen Rating"
-  }, /*#__PURE__*/React.createElement("span", null, "\u2713"), /*#__PURE__*/React.createElement("span", null, t?.rateFix?.submitRatingBtn || 'Submit Citizen Rating')))))) : /*#__PURE__*/React.createElement("div", {
-    className: "py-8 text-center text-[#486581] text-xs"
-  }, t?.tracker?.notFound || 'No grievance found for this ID. Check the ID and try again.')), /*#__PURE__*/React.createElement("section", {
-    className: "bg-white rounded-2xl p-5 sm:p-6 border border-[#D9E2EC] shadow-sm space-y-4"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#D9E2EC] pb-3"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
-    className: "text-base font-black text-[#0B3B60] flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCCB"), /*#__PURE__*/React.createElement("span", null, t?.citizenTable?.title || 'Recent Citizen & Field Infrastructure Grievances')), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-[#486581]"
-  }, t?.citizenTable?.subtitle)), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center gap-2"
-  }, /*#__PURE__*/React.createElement("input", {
-    type: "text",
-    value: searchQuery,
-    onChange: e => setSearchQuery(e.target.value),
-    placeholder: t?.citizenTable?.searchPlaceholder || 'Search Ticket ID, area, keyword...',
-    className: "bg-[#F4F7FA] border border-[#D9E2EC] rounded-lg px-3 py-1.5 text-xs font-medium focus:outline-none focus:ring-1 focus:ring-[#0B3B60]"
-  }), categoryFilter !== 'ALL' && /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setCategoryFilter('ALL'),
-    className: "text-xs text-[#FF671F] font-bold hover:underline cursor-pointer"
-  }, lang === 'hi' ? 'फ़िल्टर हटाएं' : lang === 'pa' ? 'ਫਿਲਟਰ ਹਟਾਓ' : 'Clear Filter'))), /*#__PURE__*/React.createElement("div", {
-    className: "overflow-x-auto custom-scrollbar"
-  }, /*#__PURE__*/React.createElement("table", {
-    className: "w-full text-left border-collapse text-xs"
-  }, /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", {
-    className: "bg-[#0B3B60] text-white font-black text-[11px] uppercase tracking-wider"
-  }, /*#__PURE__*/React.createElement("th", {
-    className: "py-2.5 px-3"
-  }, t?.citizenTable?.colTicket || t?.citizenTable?.colId || 'TICKET ID'), /*#__PURE__*/React.createElement("th", {
-    className: "py-2.5 px-3"
-  }, t?.citizenTable?.colCategory || 'SECTOR'), /*#__PURE__*/React.createElement("th", {
-    className: "py-2.5 px-3"
-  }, t?.citizenTable?.colLocation || 'WARD & LOCATION'), /*#__PURE__*/React.createElement("th", {
-    className: "py-2.5 px-3"
-  }, t?.citizenTable?.colSeverity || 'SEVERITY'), /*#__PURE__*/React.createElement("th", {
-    className: "py-2.5 px-3"
-  }, t?.citizenTable?.colSupport || t?.citizenTable?.colImpact || 'COMMUNITY IMPACT'), /*#__PURE__*/React.createElement("th", {
-    className: "py-2.5 px-3"
-  }, t?.citizenTable?.colStatus || 'STATUS'), /*#__PURE__*/React.createElement("th", {
-    className: "py-2.5 px-3 text-right"
-  }, t?.citizenTable?.colAction || 'ACTION'))), /*#__PURE__*/React.createElement("tbody", {
-    className: "divide-y divide-[#D9E2EC]"
-  }, filteredIssues.length === 0 ? /*#__PURE__*/React.createElement("tr", null, /*#__PURE__*/React.createElement("td", {
-    colSpan: "7",
-    className: "py-8 text-center text-[#486581] font-semibold text-xs"
-  }, t?.citizenTable?.noResults || 'No grievances found matching your filters.')) : filteredIssues.map(issue => /*#__PURE__*/React.createElement("tr", {
-    key: issue.id,
-    className: "hover:bg-slate-50 transition cursor-pointer",
-    onClick: () => onSelectIssue(issue)
-  }, /*#__PURE__*/React.createElement("td", {
-    className: "py-3 px-3 font-mono font-bold text-[#0B3B60] whitespace-nowrap"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, issue.id), issue.parentIssueId && /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] bg-amber-100 text-amber-800 px-1 rounded font-bold",
-    title: "Consolidated into master ticket"
-  }, "\uD83D\uDD17"))), /*#__PURE__*/React.createElement("td", {
-    className: "py-3 px-3 whitespace-nowrap"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "font-semibold text-[#102A43]"
-  }, t?.categories?.[issue.category] || issue.category)), /*#__PURE__*/React.createElement("td", {
-    className: "py-3 px-3 max-w-xs"
-  }, /*#__PURE__*/React.createElement("p", {
-    className: "font-bold text-[#102A43] truncate"
-  }, getLoc(issue, 'title', lang)), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-[#486581] truncate"
-  }, getLoc(issue, 'location', lang))), /*#__PURE__*/React.createElement("td", {
-    className: "py-3 px-3"
-  }, /*#__PURE__*/React.createElement(SeverityBadge, {
-    severity: issue.severity,
-    t: t
-  })), /*#__PURE__*/React.createElement("td", {
-    className: "py-3 px-3",
-    onClick: e => e.stopPropagation()
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => onToggleUpvote(issue.id),
-    className: `px-2 py-1 rounded text-xs font-bold transition flex items-center space-x-1 border cursor-pointer ${issue.userUpvoted ? 'bg-[#FF671F] text-white border-[#FF671F]' : 'bg-white text-[#486581] border-slate-300 hover:border-[#FF671F]'}`,
-    title: "Endorse this grievance (Me Too +1)",
-    "aria-label": `Endorse ${issue.id}`
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDC4D"), /*#__PURE__*/React.createElement("span", null, issue.affectedCount || 1))), /*#__PURE__*/React.createElement("td", {
-    className: "py-3 px-3 whitespace-nowrap"
-  }, /*#__PURE__*/React.createElement(StatusBadge, {
-    status: issue.status,
-    t: t
-  })), /*#__PURE__*/React.createElement("td", {
-    className: "py-3 px-3 text-right whitespace-nowrap"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: e => {
-      e.stopPropagation();
-      onSelectIssue(issue);
-    },
-    className: "bg-[#0B3B60] text-white px-2.5 py-1 rounded text-xs font-bold hover:bg-[#082842] transition cursor-pointer",
-    title: "Open ticket telemetry in command view",
-    "aria-label": `Inspect ${issue.id}`
-  }, t?.citizenTable?.inspectBtn || t?.citizenTable?.inspect || 'Inspect →')))))))));
-}
-
-// ========================================================
-// COMPONENT: OFFICER COMMAND DASHBOARD (FULL AI TRIAGE WORKBENCH)
-// ========================================================
-function OfficerCommandDashboard({
-  issues,
-  selectedIssue,
-  onSelectIssue,
-  onAssignCrew,
-  onUpdateStatus,
-  onSimulateFix,
-  onConfirmFix,
-  onReopenIssue,
-  onToggleUpvote,
-  onOpenExplainModal,
-  onUpdateIssue,
-  onOpenPrintQr,
-  onStartPatrol,
-  t,
-  lang
-}) {
-  const [activePanelTab, setActivePanelTab] = useState('queue'); // 'queue' | 'map' | 'detail'
-  const [filterCategory, setFilterCategory] = useState('ALL');
-  const [sortBy, setSortBy] = useState('priority'); // 'priority' | 'slaLeft' | 'mostSupported' | 'newest' | 'oldest'
-  const [activeChip, setActiveChip] = useState('all'); // 'all' | 'critical' | 'slaBreach' | 'highSupport' | 'consolidated' | 'resolved' | 'misuse'
-  const [searchQuery, setSearchQuery] = useState('');
-
-  // AI Copilot Search Bar state
-  const [aiQuery, setAiQuery] = useState('');
-  const [aiActiveQuery, setAiActiveQuery] = useState('');
-  const [isAiSearching, setIsAiSearching] = useState(false);
-
-  // Executive AI Insights & Team Workload drawers + Bulk actions + 45-day heatmap slider
-  const [showInsightsDrawer, setShowInsightsDrawer] = useState(true);
-  const [showWorkloadDrawer, setShowWorkloadDrawer] = useState(false);
-  const [selectedRows, setSelectedRows] = useState([]);
-  const [simulatedDay, setSimulatedDay] = useState(45);
-  const [isPlayingTimeline, setIsPlayingTimeline] = useState(false);
-  const [panTarget, setPanTarget] = useState(null);
-  const timelineTimerRef = useRef(null);
-
-  // Work order editable form state
-  const [showWorkOrderCard, setShowWorkOrderCard] = useState(false);
-  const [woContractor, setWoContractor] = useState('Jalandhar Highway Squad 3');
-  const [woCost, setWoCost] = useState('36500');
-  const [woDays, setWoDays] = useState('2');
-  const [woMaterials, setWoMaterials] = useState('Bitumen Grade VG-30 (3.5 MT), Aggregate 20mm (8 MT), Heavy Vibratory Roller');
-  const [woInstructions, setWoInstructions] = useState('IRC:SP:72-2015 standard edge milling and sealant application required.');
-  const currentIssue = selectedIssue || issues[0];
-  useEffect(() => {
-    if (currentIssue && currentIssue.workOrderDraft) {
-      const wo = currentIssue.workOrderDraft;
-      setWoContractor(wo.contractor || currentIssue.assignedCrew_en || 'Jalandhar Highway Squad 3');
-      setWoCost(String(wo.estCostINR ?? wo.estimatedCost ?? 36500));
-      setWoDays(String(wo.estDays ?? wo.completionDays ?? 2));
-      setWoMaterials(wo.materials || 'Standard IRC Civil Repair Pack');
-      setWoInstructions(wo.specialInstructions || wo.instructions || 'Adhere strictly to MoHUA IRC safety cordon standards.');
-    }
-  }, [currentIssue?.id]);
-
-  // 45-day heatmap timeline player
-  useEffect(() => {
-    if (isPlayingTimeline) {
-      timelineTimerRef.current = setInterval(() => {
-        setSimulatedDay(prev => {
-          if (prev >= 45) {
-            setIsPlayingTimeline(false);
-            return 45;
-          }
-          return prev + 1;
-        });
-      }, 300);
-    } else if (timelineTimerRef.current) {
-      clearInterval(timelineTimerRef.current);
-    }
-    return () => {
-      if (timelineTimerRef.current) clearInterval(timelineTimerRef.current);
-    };
-  }, [isPlayingTimeline]);
-
-  // Officer AI Semantic Query Engine
-  const aiSearchResult = useMemo(() => {
-    if (!aiActiveQuery.trim()) return null;
-    return executeOfficerAiQuery(aiActiveQuery, issues, lang);
-  }, [aiActiveQuery, issues, lang]);
-  const handleAiSearch = presetQuery => {
-    const targetQ = presetQuery !== undefined ? presetQuery : aiQuery;
-    if (!targetQ.trim()) {
-      setAiActiveQuery('');
-      return;
-    }
-    setIsAiSearching(true);
-    setTimeout(() => {
-      setAiActiveQuery(targetQ);
-      setIsAiSearching(false);
-    }, 180);
-  };
-  const handleClearAiSearch = () => {
-    setAiQuery('');
-    setAiActiveQuery('');
-  };
-
-  // Toggle Misuse / Authenticity Flag
-  const handleToggleMisuseFlag = () => {
-    if (!currentIssue || !onUpdateIssue) return;
-    const newFlag = !currentIssue.isMisuseFlagged;
-    onUpdateIssue(currentIssue.id, {
-      isMisuseFlagged: newFlag,
-      authenticityScore: newFlag ? 68.4 : 99.2
-    });
-  };
-
-  // Approve and save work order
-  const handleApproveWorkOrder = () => {
-    if (!currentIssue || !onUpdateIssue) return;
-    const updatedDraft = {
-      orderNo: currentIssue.workOrderDraft?.orderNo || `WO-2026-${Math.floor(1000 + Math.random() * 9000)}`,
-      contractor: woContractor,
-      estCostINR: Number(woCost) || 36500,
-      estDays: Number(woDays) || 2,
-      materials: woMaterials,
-      specialInstructions: woInstructions,
-      issuedAt: new Date().toISOString(),
-      status: 'Issued to Field Crew'
-    };
-    onUpdateIssue(currentIssue.id, {
-      workOrderDraft: updatedDraft,
-      status: 'Assigned',
-      assignedCrew_en: woContractor,
-      assignedCrew_hi: woContractor,
-      assignedCrew_pa: woContractor
-    });
-    setShowWorkOrderCard(false);
-  };
-  const workloads = useMemo(() => calculateTeamWorkload(issues), [issues]);
-
-  // Filter & Sort Issues
-  const baseIssuesList = aiSearchResult ? aiSearchResult.filteredIssues : issues;
-  const filteredIssues = useMemo(() => {
-    let result = baseIssuesList.filter(issue => {
-      if (simulatedDay < 45 && issue.createdDay && issue.createdDay > simulatedDay) return false;
-      if (filterCategory !== 'ALL' && issue.category !== filterCategory) return false;
-      if (activeChip === 'critical' && issue.severity !== 'Critical') return false;
-      if (activeChip === 'slaBreach' && ((issue.slaHoursRemaining ?? 24) > 12 || issue.status === 'Resolved')) return false;
-      if (activeChip === 'highSupport' && (issue.affectedCount || 1) < 15) return false;
-      if (activeChip === 'consolidated' && !issue.parentIssueId && !issue.isParentTicket) return false;
-      if (activeChip === 'resolved' && issue.status !== 'Resolved') return false;
-      if (activeChip === 'misuse' && !issue.isMisuseFlagged && (issue.authenticityScore || 99) >= 95) return false;
-      if (searchQuery.trim()) {
-        const q = searchQuery.toLowerCase();
-        const title = getLoc(issue, 'title', lang).toLowerCase();
-        const loc = getLoc(issue, 'location', lang).toLowerCase();
-        const id = (issue.id || '').toLowerCase();
-        const ward = (issue.ward_en || '').toLowerCase();
-        if (!title.includes(q) && !loc.includes(q) && !id.includes(q) && !ward.includes(q)) return false;
-      }
-      return true;
-    });
-    result = [...result].sort((a, b) => {
-      if (sortBy === 'priority') return (b.aiPriorityScore || 0) - (a.aiPriorityScore || 0);
-      if (sortBy === 'slaLeft') return (a.slaHoursRemaining ?? 99) - (b.slaHoursRemaining ?? 99);
-      if (sortBy === 'mostSupported') return (b.affectedCount || 1) - (a.affectedCount || 1);
-      if (sortBy === 'newest') return (b.createdDay || 1) - (a.createdDay || 1);
-      if (sortBy === 'oldest') return (a.createdDay || 1) - (b.createdDay || 1);
-      return 0;
-    });
-    return result;
-  }, [baseIssuesList, simulatedDay, filterCategory, activeChip, searchQuery, sortBy, lang]);
-  const toggleSelectRow = id => {
-    setSelectedRows(prev => prev.includes(id) ? prev.filter(r => r !== id) : [...prev, id]);
-  };
-  const toggleSelectAll = () => {
-    if (selectedRows.length === filteredIssues.length && filteredIssues.length > 0) {
-      setSelectedRows([]);
-    } else {
-      setSelectedRows(filteredIssues.map(i => i.id));
-    }
-  };
-
-  // Executive KPI summary stats
-  const totalOpen = issues.filter(i => i.status !== 'Resolved').length;
-  const criticalCount = issues.filter(i => i.severity === 'Critical' && i.status !== 'Resolved').length;
-  const resolvedCount = issues.filter(i => i.status === 'Resolved').length;
-  const slaBreachedCount = issues.filter(i => (i.slaHoursRemaining ?? 24) <= 12 && i.status !== 'Resolved').length;
-  const panInsightToMap = (lat, lng, label) => {
-    setPanTarget({
-      lat,
-      lng,
-      label,
-      ts: Date.now()
-    });
-    setActivePanelTab('map');
-  };
-  return /*#__PURE__*/React.createElement("div", {
-    className: "space-y-4 animate-fadeIn pb-12"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-2 sm:grid-cols-4 gap-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-3.5 rounded-2xl border border-[#D9E2EC] shadow-sm flex items-center space-x-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "w-10 h-10 rounded-xl bg-blue-50 text-[#0B3B60] flex items-center justify-center text-lg font-black shrink-0"
-  }, "\uD83D\uDCCB"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-[#486581] font-bold uppercase tracking-wider block"
-  }, t?.dashboard?.kpiOpen || t?.dashboard?.kpiActive || 'Open Grievances'), /*#__PURE__*/React.createElement("span", {
-    className: "text-xl font-black text-[#0B3B60] font-mono"
-  }, totalOpen))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-3.5 rounded-2xl border border-red-200 shadow-sm flex items-center space-x-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "w-10 h-10 rounded-xl bg-red-50 text-red-600 flex items-center justify-center text-lg font-black shrink-0"
-  }, "\uD83D\uDED1"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-red-800 font-bold uppercase tracking-wider block"
-  }, t?.dashboard?.kpiCritical || 'Critical Emergencies'), /*#__PURE__*/React.createElement("span", {
-    className: "text-xl font-black text-red-600 font-mono"
-  }, criticalCount))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-3.5 rounded-2xl border border-emerald-200 shadow-sm flex items-center space-x-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "w-10 h-10 rounded-xl bg-emerald-50 text-[#138808] flex items-center justify-center text-lg font-black shrink-0"
-  }, "\u2705"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-[#138808] font-bold uppercase tracking-wider block"
-  }, t?.dashboard?.kpiResolved || 'Resolved Assets'), /*#__PURE__*/React.createElement("span", {
-    className: "text-xl font-black text-[#138808] font-mono"
-  }, resolvedCount))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-3.5 rounded-2xl border border-amber-200 shadow-sm flex items-center space-x-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center text-lg font-black shrink-0"
-  }, "\u23F3"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-amber-800 font-bold uppercase tracking-wider block"
-  }, t?.dashboard?.kpiSlaAlert || 'SLA Alerts (<12h)'), /*#__PURE__*/React.createElement("span", {
-    className: "text-xl font-black text-amber-700 font-mono"
-  }, slaBreachedCount)))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-gradient-to-r from-[#0B3B60] via-[#082842] to-[#0A2540] rounded-2xl p-4 sm:p-5 text-white shadow-md border-b-4 border-[#FF671F] space-y-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center justify-between gap-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xl"
-  }, "\uD83E\uDDE0"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center flex-wrap gap-2"
-  }, /*#__PURE__*/React.createElement("h3", {
-    className: "text-sm sm:text-base font-black tracking-tight"
-  }, t?.officerAiSearch?.title || 'MoHUA Municipal AI Copilot & Query Grid'), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] bg-[#FF671F] text-white px-2 py-0.5 rounded-full font-bold uppercase"
-  }, t?.officerAiSearch?.badge || 'AI Assist')), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-300"
-  }, t?.officerAiSearch?.subtitle || 'Natural language semantic search across grievances, hot-spots, and SLA timelines'))), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center gap-2"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onOpenPrintQr,
-    className: "px-3 py-1.5 bg-white/10 hover:bg-white/20 text-white rounded-xl text-xs font-bold border border-white/20 transition flex items-center space-x-1 cursor-pointer",
-    title: "Print Asset QR Tags (A4 Printable Sheet)",
-    "aria-label": "Print QR Tags A4"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDDA8\uFE0F"), /*#__PURE__*/React.createElement("span", null, t?.qrTags?.printBtn || 'Print QR Tags (A4)')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onStartPatrol,
-    className: "px-3 py-1.5 bg-[#138808] hover:bg-[#0E6606] text-white rounded-xl text-xs font-bold transition flex items-center space-x-1 cursor-pointer shadow",
-    title: "Open Field Patrol Routing Mode (~300m clustered stops)",
-    "aria-label": "Open Field Patrol View"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDC77"), /*#__PURE__*/React.createElement("span", null, t?.patrolMode?.navTab || 'Field Patrol')))), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "relative flex-1"
-  }, /*#__PURE__*/React.createElement("input", {
-    type: "text",
-    value: aiQuery,
-    onChange: e => setAiQuery(e.target.value),
-    onKeyDown: e => {
-      if (e.key === 'Enter') handleAiSearch();
-    },
-    placeholder: t?.officerAiSearch?.placeholder || 'e.g. "critical potholes in Ward 12", "sla breach", "misuse"',
-    className: "w-full bg-white/10 border border-white/20 rounded-xl px-4 py-2 text-xs text-white placeholder-slate-300 focus:outline-none focus:ring-2 focus:ring-[#FF671F]",
-    title: "Ask AI Copilot in plain language to filter and synthesize municipal queue",
-    "aria-label": "Officer AI search bar"
-  }), (aiQuery || aiActiveQuery) && /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: handleClearAiSearch,
-    className: "absolute right-3 top-1/2 -translate-y-1/2 text-slate-300 hover:text-white text-xs font-bold cursor-pointer",
-    title: "Clear AI search query",
-    "aria-label": "Clear search"
-  }, "\u2715")), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => handleAiSearch(),
-    className: "px-4 py-2 bg-[#FF671F] hover:bg-[#E05514] text-white rounded-xl text-xs font-black shadow transition flex items-center space-x-1.5 cursor-pointer shrink-0",
-    title: "Run semantic AI query across active grievances",
-    "aria-label": "Ask AI Copilot"
-  }, /*#__PURE__*/React.createElement("span", null, isAiSearching ? '⏳' : '✨'), /*#__PURE__*/React.createElement("span", null, t?.officerAiSearch?.btnSearch || t?.officerAiSearch?.askAiBtn || 'Ask AI'))), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center gap-1.5 text-xs"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-slate-300 font-bold text-[11px] mr-1"
-  }, "\u26A1 ", t?.officerAiSearch?.quickQueries || 'Quick Queries:'), [{
-    label: t?.officerAiSearch?.queryTag1 || '🔥 Critical Potholes (Ward 12)',
-    query: 'critical potholes ward 12'
-  }, {
-    label: t?.officerAiSearch?.queryTag2 || '⏳ SLA Breach < 12h',
-    query: 'sla breach'
-  }, {
-    label: t?.officerAiSearch?.queryTag3 || '👥 High Crowd Endorsements',
-    query: 'crowd support'
-  }, {
-    label: t?.officerAiSearch?.queryTag4 || '🌊 Drainage & Sewers',
-    query: 'drainage sewer'
-  }, {
-    label: t?.officerAiSearch?.queryTag5 || '🗑️ Garbage Hotspots',
-    query: 'garbage dump'
-  }, {
-    label: t?.misuse?.filterMisuse || '⚠️ Misuse Audit Queue',
-    query: 'misuse'
-  }].map((chip, idx) => /*#__PURE__*/React.createElement("button", {
-    key: idx,
-    type: "button",
-    onClick: () => {
-      setAiQuery(chip.query);
-      handleAiSearch(chip.query);
-    },
-    className: `px-2.5 py-1 rounded-lg border text-[11px] font-semibold transition cursor-pointer ${aiActiveQuery === chip.query ? 'bg-[#FF671F] text-white border-[#FF671F] shadow' : 'bg-white/10 hover:bg-white/20 text-slate-200 border-white/15'}`,
-    title: `Run preset AI query: ${chip.query}`
-  }, chip.label))), aiSearchResult && /*#__PURE__*/React.createElement("div", {
-    className: "bg-white/10 border border-amber-400/50 p-3 rounded-xl text-xs space-y-1 animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between text-amber-300 font-bold text-[11px]"
-  }, /*#__PURE__*/React.createElement("span", null, "\u2728 ", t?.officerAiSearch?.resultBadge || 'AI Synthesis & Filter Applied'), /*#__PURE__*/React.createElement("span", {
-    className: "text-slate-200 font-mono"
-  }, aiSearchResult.filteredIssues.length, " matching records")), /*#__PURE__*/React.createElement("p", {
-    className: "text-slate-100 font-medium leading-relaxed"
-  }, aiSearchResult.aiSummary))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-2xl border border-[#D9E2EC] p-4 shadow-sm space-y-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between border-b border-[#D9E2EC] pb-2"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-lg"
-  }, "\u26A1"), /*#__PURE__*/React.createElement("h3", {
-    className: "text-xs sm:text-sm font-black text-[#0B3B60]"
-  }, t?.insights?.barTitle || t?.insights?.title || 'Executive AI Insights & Corridor Telemetry')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setShowInsightsDrawer(prev => !prev),
-    className: "text-xs text-[#0B3B60] font-bold hover:underline cursor-pointer",
-    title: "Expand or collapse Executive AI Insights strip"
-  }, showInsightsDrawer ? lang === 'hi' ? '▲ छुपाएं' : lang === 'pa' ? '▲ ਛੁਪਾਓ' : '▲ Hide Insights' : lang === 'hi' ? '▼ देखें' : lang === 'pa' ? '▼ ਦੇਖੋ' : '▼ View Insights')), showInsightsDrawer && /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-1 md:grid-cols-3 gap-3"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => panInsightToMap(31.2536, 75.7037, 'GT Road Corridor Cluster'),
-    className: "text-left bg-red-50 hover:bg-red-100/70 cursor-pointer border border-red-200 rounded-xl p-3 space-y-1 transition group",
-    title: "Click to center GIS Map on GT Road Corridor Cluster"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between text-xs font-bold text-red-900"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\u26A0\uFE0F"), /*#__PURE__*/React.createElement("span", null, t?.insights?.alert1Title)), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-red-600 font-bold group-hover:underline"
-  }, "\uD83D\uDDFA\uFE0F Map \u2192")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-red-800 leading-snug font-medium"
-  }, t?.insights?.alert1Sub)), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => panInsightToMap(31.3321, 75.5689, 'Ward 06 Stormwater Forecast'),
-    className: "text-left bg-amber-50 hover:bg-amber-100/70 cursor-pointer border border-amber-200 rounded-xl p-3 space-y-1 transition group",
-    title: "Click to center GIS Map on Ward 06 Stormwater Culvert"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between text-xs font-bold text-amber-900"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDF27\uFE0F"), /*#__PURE__*/React.createElement("span", null, t?.insights?.alert2Title)), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-amber-700 font-bold group-hover:underline"
-  }, "\uD83D\uDDFA\uFE0F Map \u2192")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-amber-800 leading-snug font-medium"
-  }, t?.insights?.alert2Sub)), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => panInsightToMap(31.2987, 75.6125, 'Ward 08 Co-Dispatch Route'),
-    className: "text-left bg-blue-50 hover:bg-blue-100/70 cursor-pointer border border-blue-200 rounded-xl p-3 space-y-1 transition group",
-    title: "Click to center GIS Map on Ward 08 Electrical Grid Route"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between text-xs font-bold text-blue-900"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDE9A"), /*#__PURE__*/React.createElement("span", null, t?.insights?.alert3Title)), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-blue-700 font-bold group-hover:underline"
-  }, "\uD83D\uDDFA\uFE0F Map \u2192")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-blue-800 leading-snug font-medium"
-  }, t?.insights?.alert3Sub)))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-2xl border border-[#D9E2EC] p-3 shadow-sm flex flex-wrap items-center justify-between gap-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center gap-1.5 text-xs"
-  }, [{
-    key: 'all',
-    label: t?.filterChips?.all || 'All Issues'
-  }, {
-    key: 'critical',
-    label: t?.filterChips?.critical || '🚨 Critical Priority'
-  }, {
-    key: 'slaBreach',
-    label: t?.filterChips?.slaBreach || '⏳ SLA Breach < 12h'
-  }, {
-    key: 'highSupport',
-    label: t?.filterChips?.highSupport || '👥 High Support'
-  }, {
-    key: 'consolidated',
-    label: t?.filterChips?.consolidated || '🔗 Consolidated'
-  }, {
-    key: 'resolved',
-    label: t?.filterChips?.resolved || '✅ Resolved'
-  }, {
-    key: 'misuse',
-    label: t?.misuse?.filterMisuse || '⚠️ Misuse Audit'
-  }].map(chip => /*#__PURE__*/React.createElement("button", {
-    key: chip.key,
-    type: "button",
-    onClick: () => setActiveChip(chip.key),
-    className: `px-3 py-1 rounded-full text-xs font-bold transition cursor-pointer ${activeChip === chip.key ? 'bg-[#0B3B60] text-white shadow' : 'bg-[#F4F7FA] text-[#486581] hover:bg-slate-200'}`
-  }, chip.label))), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center gap-2 text-xs"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setShowWorkloadDrawer(prev => !prev),
-    className: "bg-slate-100 hover:bg-slate-200 text-[#0B3B60] px-3 py-1 rounded-lg font-bold border border-slate-300 transition cursor-pointer",
-    title: "Show crew workload breakdown across field squads"
-  }, "\uD83D\uDC65 ", t?.workload?.title || 'Crew Workload'), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "font-bold text-[#486581]"
-  }, t?.sortOptions?.label || 'Sort', ":"), /*#__PURE__*/React.createElement("select", {
-    value: sortBy,
-    onChange: e => setSortBy(e.target.value),
-    className: "bg-[#F4F7FA] border border-[#D9E2EC] rounded-lg px-2.5 py-1 text-xs font-bold text-[#0B3B60] focus:outline-none cursor-pointer",
-    "aria-label": "Sort triage queue"
-  }, /*#__PURE__*/React.createElement("option", {
-    value: "priority"
-  }, t?.sortOptions?.priority || 'Priority Score ↓'), /*#__PURE__*/React.createElement("option", {
-    value: "slaLeft"
-  }, t?.sortOptions?.slaLeft || 'SLA Urgency ↑'), /*#__PURE__*/React.createElement("option", {
-    value: "mostSupported"
-  }, t?.sortOptions?.mostSupported || 'Most Supported ↓'), /*#__PURE__*/React.createElement("option", {
-    value: "newest"
-  }, t?.sortOptions?.newest || 'Newest First'), /*#__PURE__*/React.createElement("option", {
-    value: "oldest"
-  }, t?.sortOptions?.oldest || 'Oldest First'))))), showWorkloadDrawer && /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-2xl border border-[#D9E2EC] p-4 shadow-sm space-y-2 animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-black text-[#0B3B60] uppercase"
-  }, "\uD83D\uDC77 Municipal Squad Load Distribution"), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setShowWorkloadDrawer(false),
-    className: "text-xs text-slate-500 font-bold cursor-pointer"
-  }, "\u2715")), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs"
-  }, workloads.map(w => /*#__PURE__*/React.createElement("div", {
-    key: w.crew,
-    className: "bg-[#F4F7FA] p-2.5 rounded-xl border border-slate-200 space-y-1"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "font-bold text-[#0B3B60] truncate"
-  }, w.crew), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between text-[11px] font-mono"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-orange-700 font-bold"
-  }, "Active: ", w.active), /*#__PURE__*/React.createElement("span", {
-    className: "text-red-700 font-bold"
-  }, "Crit: ", w.critical), /*#__PURE__*/React.createElement("span", {
-    className: "text-emerald-700 font-bold"
-  }, "Done: ", w.resolved)))))), selectedRows.length > 0 && /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#0B3B60] text-white p-3 rounded-2xl shadow-md flex flex-wrap items-center justify-between gap-3 text-xs animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "bg-[#FF671F] font-mono font-bold px-2 py-0.5 rounded text-white"
-  }, selectedRows.length), /*#__PURE__*/React.createElement("span", {
-    className: "font-bold"
-  }, t?.bulkActions?.selected || 'issues selected')), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center gap-2"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      selectedRows.forEach(id => onAssignCrew(id, 'Jalandhar Highway Squad 3'));
-      setSelectedRows([]);
-    },
-    className: "bg-[#138808] hover:bg-[#0E6606] text-white font-bold px-3 py-1.5 rounded-lg transition cursor-pointer"
-  }, t?.bulkActions?.assignCrew || 'Assign Crew'), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => exportIssuesToCsv(issues.filter(i => selectedRows.includes(i.id))),
-    className: "bg-white/10 hover:bg-white/20 text-white font-bold px-3 py-1.5 rounded-lg transition cursor-pointer"
-  }, "\uD83D\uDCE5 ", t?.bulkActions?.exportCsv || 'Export CSV'), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setSelectedRows([]),
-    className: "bg-white/10 hover:bg-white/20 text-white font-bold px-3 py-1.5 rounded-lg transition cursor-pointer"
-  }, t?.bulkActions?.clearSelection || 'Clear'))), /*#__PURE__*/React.createElement("div", {
-    className: "md:hidden flex items-center bg-white p-1 rounded-xl border border-[#D9E2EC] shadow-sm"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setActivePanelTab('queue'),
-    className: `flex-1 py-2 text-xs font-bold rounded-lg transition cursor-pointer ${activePanelTab === 'queue' ? 'bg-[#0B3B60] text-white shadow' : 'text-[#486581]'}`
-  }, "\uD83D\uDCCB Queue (", filteredIssues.length, ")"), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setActivePanelTab('map'),
-    className: `flex-1 py-2 text-xs font-bold rounded-lg transition cursor-pointer ${activePanelTab === 'map' ? 'bg-[#0B3B60] text-white shadow' : 'text-[#486581]'}`
-  }, "\uD83D\uDDFA\uFE0F GIS Map"), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setActivePanelTab('detail'),
-    className: `flex-1 py-2 text-xs font-bold rounded-lg transition cursor-pointer ${activePanelTab === 'detail' ? 'bg-[#0B3B60] text-white shadow' : 'text-[#486581]'}`
-  }, "\uD83D\uDD0D Action Desk")), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-1 md:grid-cols-12 gap-4"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: `md:col-span-4 bg-white rounded-2xl border border-[#D9E2EC] shadow-sm overflow-hidden flex flex-col h-[780px] ${activePanelTab !== 'queue' ? 'hidden md:flex' : 'flex'}`
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#0B3B60] text-white p-3.5 flex items-center justify-between border-b-2 border-[#FF671F]"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCCB"), /*#__PURE__*/React.createElement("h3", {
-    className: "text-xs font-black uppercase tracking-wider"
-  }, t?.threePanel?.panelQueue || 'Priority Triage Queue', " (", filteredIssues.length, ")")), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: toggleSelectAll,
-    className: "text-[10px] text-slate-300 hover:text-white underline font-semibold cursor-pointer"
-  }, selectedRows.length === filteredIssues.length && filteredIssues.length > 0 ? 'None' : 'All'), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => exportIssuesToCsv(filteredIssues),
-    className: "text-[10px] bg-white/10 hover:bg-white/20 text-white px-2 py-0.5 rounded font-bold cursor-pointer",
-    title: "Export filtered triage queue to CSV"
-  }, "\uD83D\uDCE5 CSV"))), /*#__PURE__*/React.createElement("div", {
-    className: "p-2.5 bg-[#F4F7FA] border-b border-[#D9E2EC] space-y-2"
-  }, /*#__PURE__*/React.createElement("input", {
-    type: "text",
-    value: searchQuery,
-    onChange: e => setSearchQuery(e.target.value),
-    placeholder: t?.threePanel?.filterQueuePlaceholder || 'Filter by ID, Ward, Title...',
-    className: "w-full bg-white border border-[#D9E2EC] rounded-lg px-2.5 py-1.5 text-xs focus:outline-none focus:ring-1 focus:ring-[#0B3B60]"
-  }), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1 overflow-x-auto custom-scrollbar pb-1 text-[11px]"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setFilterCategory('ALL'),
-    className: `px-2 py-0.5 rounded-full font-bold shrink-0 transition cursor-pointer ${filterCategory === 'ALL' ? 'bg-[#0B3B60] text-white' : 'bg-white text-[#486581] border border-[#D9E2EC]'}`
-  }, "All"), CIVIC_CATEGORIES.map(cat => /*#__PURE__*/React.createElement("button", {
-    key: cat.id,
-    type: "button",
-    onClick: () => setFilterCategory(cat.id),
-    className: `px-2 py-0.5 rounded-full font-bold shrink-0 transition flex items-center space-x-1 cursor-pointer ${filterCategory === cat.id ? 'bg-[#FF671F] text-white' : 'bg-white text-[#486581] border border-[#D9E2EC]'}`
-  }, /*#__PURE__*/React.createElement("span", null, cat.icon), /*#__PURE__*/React.createElement("span", null, (t?.categories?.[cat.id] || cat.id).split('&')[0]))))), /*#__PURE__*/React.createElement("div", {
-    className: "flex-1 overflow-y-auto p-2 space-y-2 custom-scrollbar"
-  }, filteredIssues.length === 0 ? /*#__PURE__*/React.createElement("div", {
-    className: "p-8 text-center text-[#486581] space-y-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-3xl block"
-  }, "\uD83D\uDD0D"), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs font-bold"
-  }, "No grievances match your criteria")) : filteredIssues.map((issue, idx) => {
-    const isSelected = currentIssue && currentIssue.id === issue.id;
-    const isChecked = selectedRows.includes(issue.id);
-    const slaLeft = Number(issue.slaHoursRemaining ?? 24);
-    const slaLabel = issue.status === 'Resolved' ? '✓ Resolved' : slaLeft <= 0 ? `Overdue (${Math.abs(slaLeft)}h)` : `${slaLeft}h left`;
-    return /*#__PURE__*/React.createElement("div", {
-      key: issue.id,
-      onClick: () => {
-        onSelectIssue(issue);
-        setActivePanelTab('detail');
-      },
-      className: `p-3 rounded-xl border transition-all cursor-pointer flex items-start space-x-2 ${isSelected ? 'bg-blue-50/90 border-[#0B3B60] shadow-md ring-2 ring-[#0B3B60]/20' : 'bg-white border-[#D9E2EC] hover:border-slate-400 hover:shadow-sm'}`
-    }, /*#__PURE__*/React.createElement("div", {
-      className: "pt-0.5 shrink-0",
-      onClick: e => e.stopPropagation()
-    }, /*#__PURE__*/React.createElement("input", {
-      type: "checkbox",
-      checked: isChecked,
-      onChange: () => toggleSelectRow(issue.id),
-      className: "rounded text-[#0B3B60] focus:ring-[#0B3B60] cursor-pointer",
-      "aria-label": `Select ${issue.id}`
-    })), /*#__PURE__*/React.createElement("div", {
-      className: "flex-1 min-w-0 space-y-1.5"
-    }, /*#__PURE__*/React.createElement("div", {
-      className: "flex items-center justify-between gap-1"
-    }, /*#__PURE__*/React.createElement("div", {
-      className: "flex items-center space-x-1.5 min-w-0"
-    }, /*#__PURE__*/React.createElement("span", {
-      className: "font-mono text-xs font-black text-[#0B3B60] truncate"
-    }, "#", idx + 1, " ", issue.id), issue.nearSensitiveZone && /*#__PURE__*/React.createElement("span", {
-      className: "text-[10px] bg-red-100 text-red-800 px-1.5 rounded font-black border border-red-200 shrink-0"
-    }, "200m Zone"), issue.isMisuseFlagged && /*#__PURE__*/React.createElement("span", {
-      className: "text-[10px] bg-amber-100 text-amber-900 px-1 rounded font-bold shrink-0",
-      title: "Flagged for misuse audit"
-    }, "\u26A0\uFE0F")), /*#__PURE__*/React.createElement("span", {
-      className: "font-mono text-xs font-black text-red-600 bg-red-50 px-1.5 py-0.5 rounded border border-red-200 shrink-0"
-    }, issue.aiPriorityScore, "/100")), /*#__PURE__*/React.createElement("h4", {
-      className: "text-xs font-bold text-[#102A43] line-clamp-1"
-    }, getLoc(issue, 'title', lang)), /*#__PURE__*/React.createElement("div", {
-      className: "flex items-center justify-between text-[11px] text-[#486581]"
-    }, /*#__PURE__*/React.createElement("span", {
-      className: "truncate pr-1"
-    }, "\uD83D\uDCCD ", getLoc(issue, 'ward', lang).split('(')[0]), /*#__PURE__*/React.createElement("span", {
-      className: `font-bold shrink-0 ${issue.status === 'Resolved' ? 'text-emerald-700' : slaLeft <= 10 ? 'text-red-600' : 'text-orange-600'}`
-    }, "\u23F3 ", slaLabel)), /*#__PURE__*/React.createElement("div", {
-      className: "flex items-center justify-between pt-0.5 gap-1"
-    }, /*#__PURE__*/React.createElement("div", {
-      className: "flex items-center space-x-1"
-    }, /*#__PURE__*/React.createElement(SeverityTierBadge, {
-      tier: issue.severityTier || issue.severity,
-      t: t
-    }), /*#__PURE__*/React.createElement(StatusBadge, {
-      status: issue.status,
-      t: t
-    })), /*#__PURE__*/React.createElement("span", {
-      className: "text-[10px] font-bold text-[#0B3B60] flex items-center space-x-0.5 shrink-0"
-    }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDC65"), /*#__PURE__*/React.createElement("span", null, issue.affectedCount || 1)))));
-  }))), /*#__PURE__*/React.createElement("div", {
-    className: `md:col-span-4 bg-white rounded-2xl border border-[#D9E2EC] shadow-sm overflow-hidden flex flex-col h-[780px] ${activePanelTab !== 'map' ? 'hidden md:flex' : 'flex'}`
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#0B3B60] text-white p-3.5 flex items-center justify-between border-b-2 border-[#FF671F]"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDDFA\uFE0F"), /*#__PURE__*/React.createElement("h3", {
-    className: "text-xs font-black uppercase tracking-wider"
-  }, t?.threePanel?.panelMap || 'GIS Map & Sensitive Zones')), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] bg-emerald-700 text-white px-2 py-0.5 rounded font-mono font-bold"
-  }, "GIS Live")), /*#__PURE__*/React.createElement("div", {
-    className: "bg-slate-900 text-white p-3 border-b border-slate-700 space-y-1.5 shrink-0"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold text-slate-200 flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\u23F1\uFE0F"), /*#__PURE__*/React.createElement("span", null, t?.timeSlider?.title || '45-Day Heatmap Timeline')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      if (!isPlayingTimeline && simulatedDay >= 45) setSimulatedDay(1);
-      setIsPlayingTimeline(prev => !prev);
-    },
-    className: "bg-[#FF671F] hover:bg-[#E05514] text-white font-bold px-2.5 py-0.5 rounded text-xs cursor-pointer"
-  }, isPlayingTimeline ? '⏸ Pause' : '▶ Play')), /*#__PURE__*/React.createElement("div", {
-    className: "flex justify-between text-[10px] font-mono text-amber-300"
-  }, /*#__PURE__*/React.createElement("span", null, "Day ", simulatedDay, " / 45"), /*#__PURE__*/React.createElement("span", null, filteredIssues.length, " active pins visible")), /*#__PURE__*/React.createElement("input", {
-    type: "range",
-    min: "1",
-    max: "45",
-    value: simulatedDay,
-    onChange: e => setSimulatedDay(Number(e.target.value)),
-    className: "w-full accent-[#FF671F] cursor-pointer h-1.5 bg-slate-700 rounded-lg",
-    "aria-label": "45-day heatmap timeline slider"
-  })), /*#__PURE__*/React.createElement("div", {
-    className: "flex-1 relative min-h-[380px]"
-  }, /*#__PURE__*/React.createElement(LeafletGovMap, {
-    issues: filteredIssues,
-    selectedIssue: currentIssue,
-    panTarget: panTarget,
-    onSelectIssue: issue => {
-      onSelectIssue(issue);
-      setActivePanelTab('detail');
-    },
-    t: t,
-    lang: lang
-  }))), /*#__PURE__*/React.createElement("div", {
-    className: `md:col-span-4 bg-white rounded-2xl border border-[#D9E2EC] shadow-sm overflow-hidden flex flex-col h-[780px] ${activePanelTab !== 'detail' ? 'hidden md:flex' : 'flex'}`
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#0B3B60] text-white p-3.5 flex items-center justify-between border-b-2 border-[#FF671F]"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDD0D"), /*#__PURE__*/React.createElement("h3", {
-    className: "text-xs font-black uppercase tracking-wider"
-  }, t?.threePanel?.panelDetail || 'Issue Telemetry & Action Desk')), currentIssue && /*#__PURE__*/React.createElement("span", {
-    className: "font-mono font-bold text-xs bg-[#FF671F] px-2 py-0.5 rounded text-white"
-  }, currentIssue.id)), currentIssue ? /*#__PURE__*/React.createElement("div", {
-    className: "flex-1 overflow-y-auto p-4 space-y-4 custom-scrollbar"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1 border-b border-[#D9E2EC] pb-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between flex-wrap gap-1"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold text-[#486581]"
-  }, t?.categories?.[currentIssue.category] || currentIssue.category), /*#__PURE__*/React.createElement(SeverityTierBadge, {
-    tier: currentIssue.severityTier || currentIssue.severity,
-    t: t,
-    showSla: true
-  })), /*#__PURE__*/React.createElement("h4", {
-    className: "text-sm font-extrabold text-[#102A43]"
-  }, getLoc(currentIssue, 'title', lang)), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-[#486581]"
-  }, "\uD83D\uDCCD ", getLoc(currentIssue, 'location', lang), " \u2022 ", getLoc(currentIssue, 'ward', lang))), /*#__PURE__*/React.createElement(ContextScoringCard, {
-    issue: currentIssue,
-    onOpenExplainModal: onOpenExplainModal,
-    t: t,
-    lang: lang
-  }), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1.5"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold text-[#0B3B60] block"
-  }, t?.beforeAfterSlider?.title || 'Interactive Before vs. After Drag Slider', ":"), /*#__PURE__*/React.createElement(BeforeAfterSlider, {
-    beforeUrl: currentIssue.imageUrl,
-    afterUrl: currentIssue.resolvedImageUrl,
-    beforeLabel: t?.beforeAfterSlider?.before || 'Reported Defect (Before)',
-    afterLabel: t?.beforeAfterSlider?.after || 'Restored Asset (After)'
-  })), /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#F4F7FA] p-3 rounded-xl border border-[#D9E2EC] space-y-2"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold text-[#0B3B60] flex items-center space-x-1"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83E\uDDE0"), /*#__PURE__*/React.createElement("span", null, t?.aiUnderstanding?.title || 'AI Damage Telemetry')), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] font-mono font-bold bg-blue-100 text-blue-900 px-1.5 py-0.5 rounded"
-  }, currentIssue.aiConfidence || 96, "% Confidence")), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-slate-800 font-medium leading-relaxed bg-white p-2 rounded border border-slate-200"
-  }, getLoc(currentIssue, 'damageSummary', lang)), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap gap-1"
-  }, (currentIssue[`hazards_${lang}`] || currentIssue.hazards_en || []).map((hazard, hIdx) => /*#__PURE__*/React.createElement("span", {
-    key: hIdx,
-    className: "text-[10px] font-semibold bg-red-100 text-red-900 px-2 py-0.5 rounded-full border border-red-200 flex items-center space-x-1"
-  }, /*#__PURE__*/React.createElement("span", null, "\u26A0\uFE0F"), /*#__PURE__*/React.createElement("span", null, hazard))))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-slate-50 border border-slate-300 rounded-xl p-3 space-y-2"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-base"
-  }, "\uD83D\uDEE1\uFE0F"), /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-black text-[#0B3B60]"
-  }, t?.misuse?.badgeTitle || 'Integrity & Misuse Guard')), /*#__PURE__*/React.createElement("span", {
-    className: `text-[10px] font-mono font-bold px-2 py-0.5 rounded ${currentIssue.isMisuseFlagged ? 'bg-red-100 text-red-800 border border-red-300' : 'bg-emerald-100 text-emerald-800 border border-emerald-300'}`
-  }, currentIssue.authenticityScore || 99.2, "% ", t?.misuse?.scoreSuffix || 'Authenticity')), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-700 font-medium"
-  }, currentIssue.isMisuseFlagged ? t?.misuse?.flaggedText || '⚠️ Flagged for Misuse & Audit Review' : t?.misuse?.verifiedText || '✅ Verified Genuine Citizen Telemetry'), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-end pt-1 border-t border-slate-200"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: handleToggleMisuseFlag,
-    className: `px-2.5 py-1 rounded text-[11px] font-bold transition cursor-pointer ${currentIssue.isMisuseFlagged ? 'bg-emerald-600 text-white hover:bg-emerald-700' : 'bg-slate-200 text-red-700 hover:bg-red-50 hover:border-red-300 border border-transparent'}`
-  }, currentIssue.isMisuseFlagged ? t?.misuse?.confirmBtn || '✓ Confirm Authenticity' : t?.misuse?.flagBtn || '⚠️ Flag for Audit'))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-gradient-to-r from-blue-50 via-indigo-50 to-blue-50 border-2 border-indigo-200 rounded-2xl p-3.5 space-y-2"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5 text-xs font-extrabold text-indigo-950"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDD2C"), /*#__PURE__*/React.createElement("span", null, t?.rootCause?.title || 'Spatial Cluster & Root-Cause Analysis')), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1 text-xs"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] font-bold text-indigo-900 uppercase tracking-wide block"
-  }, t?.rootCause?.diagnosisTitle || 'Underlying Structural Failure Diagnosis:'), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-800 bg-white/90 p-2.5 rounded-lg border border-indigo-100 leading-relaxed font-medium"
-  }, currentIssue[`rootCause_${lang}`] || currentIssue.rootCause_en || 'Subterranean moisture seepage causing soil cavitation.')), /*#__PURE__*/React.createElement("div", {
-    className: "text-[10px] text-indigo-900 font-bold flex items-center space-x-1"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCCD"), /*#__PURE__*/React.createElement("span", null, t?.rootCause?.clusterWeight || 'Correlated Defects within 150m:'), /*#__PURE__*/React.createElement("strong", {
-    className: "text-[#FF671F] font-mono"
-  }, t?.rootCause?.hotspotsLinked || '3 Hotspots Linked'))), /*#__PURE__*/React.createElement("div", {
-    className: "border-2 border-orange-200 bg-orange-50/50 rounded-2xl p-3.5 space-y-3"
+    className: "space-y-3 pt-1"
   }, /*#__PURE__*/React.createElement("div", {
     className: "flex items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-lg font-semibold text-[#0B3B60]"
+  }, ht.recentTitle || 'Recently checked'), recentIssues.length > 0 && /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('track'),
+    className: "text-xs font-semibold text-[#2563EB] hover:underline cursor-pointer"
+  }, navT.checkStatus || 'Check status')), recentIssues.length === 0 ? /*#__PURE__*/React.createElement(EmptyStateCard, {
+    icon: "Clock",
+    title: "No recently checked tickets",
+    description: ht.recentEmpty || 'Search a ticket ID in Track Grievance ID to keep quick access to recent updates here.',
+    actionLabel: navT.checkStatus || 'Check status',
+    onAction: () => onNavigate('track')
+  }) : /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-[#D9E2EC] rounded-xl shadow-sm divide-y divide-slate-200"
+  }, recentIssues.map(issue => /*#__PURE__*/React.createElement("button", {
+    key: issue.id,
+    type: "button",
+    onClick: () => onSelectTrackedTicket(issue.id),
+    className: "w-full text-left p-4 hover:bg-slate-50 transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 cursor-pointer",
+    title: `Check latest status of ${issue.id}`
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5 min-w-0"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-lg shrink-0"
-  }, "\uD83D\uDCDD"), /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-extrabold text-[#0B3B60] truncate"
-  }, t?.workOrder?.title || 'Official Municipal Work Order (MoHUA WO-4)')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setShowWorkOrderCard(prev => !prev),
-    className: "bg-[#FF671F] hover:bg-[#E05514] text-white px-3 py-1 rounded-lg text-xs font-bold transition shadow-sm cursor-pointer shrink-0"
-  }, showWorkOrderCard ? t?.workOrder?.collapseBtn || '▲ Collapse' : t?.workOrder?.draftBtn || '📝 Edit Work Order')), !showWorkOrderCard ? /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-2.5 rounded-xl border border-orange-200 text-xs flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-[#486581] font-semibold block"
-  }, t?.workOrder?.orderNo || 'Ref No:'), /*#__PURE__*/React.createElement("span", {
-    className: "font-mono font-bold text-[#0B3B60]"
-  }, currentIssue.workOrderDraft?.orderNo || 'WO-2026-9481')), /*#__PURE__*/React.createElement("div", {
-    className: "text-right"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-[#486581] font-semibold block"
-  }, t?.workOrder?.estCostLabel || 'Est. Sanction:'), /*#__PURE__*/React.createElement("span", {
-    className: "font-mono font-bold text-emerald-700"
-  }, formatCurrencyINR(woCost)))) : /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-3.5 rounded-xl border border-orange-300 space-y-3 text-xs animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-[10px] font-bold text-[#486581] block mb-0.5"
-  }, t?.workOrder?.contractorLabel || 'Assigned Contractor / Rapid Squad:'), /*#__PURE__*/React.createElement("input", {
-    type: "text",
-    value: woContractor,
-    onChange: e => setWoContractor(e.target.value),
-    className: "w-full bg-[#F4F7FA] border border-slate-300 rounded px-2.5 py-1.5 text-xs font-semibold text-[#102A43]"
-  })), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-2 gap-2"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-[10px] font-bold text-[#486581] block mb-0.5"
-  }, t?.workOrder?.estCostLabel || 'Estimated Cost (INR):'), /*#__PURE__*/React.createElement("input", {
-    type: "number",
-    value: woCost,
-    onChange: e => setWoCost(e.target.value),
-    className: "w-full bg-[#F4F7FA] border border-slate-300 rounded px-2.5 py-1.5 text-xs font-mono font-bold text-emerald-800"
-  })), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-[10px] font-bold text-[#486581] block mb-0.5"
-  }, t?.workOrder?.estDaysLabel || 'SLA Days:'), /*#__PURE__*/React.createElement("input", {
-    type: "number",
-    value: woDays,
-    onChange: e => setWoDays(e.target.value),
-    className: "w-full bg-[#F4F7FA] border border-slate-300 rounded px-2.5 py-1.5 text-xs font-mono font-bold text-[#0B3B60]"
-  }))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-[10px] font-bold text-[#486581] block mb-0.5"
-  }, t?.workOrder?.materialsLabel || 'Bill of Quantities (BOQ):'), /*#__PURE__*/React.createElement("textarea", {
-    rows: "2",
-    value: woMaterials,
-    onChange: e => setWoMaterials(e.target.value),
-    className: "w-full bg-[#F4F7FA] border border-slate-300 rounded p-2 text-xs font-medium"
-  })), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between pt-1"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      const csv = `OrderID,Contractor,CostINR,SLADays\n${currentIssue.id},"${woContractor}",${woCost},${woDays}\n`;
-      const blob = new Blob([csv], {
-        type: 'text/csv'
-      });
-      const link = document.createElement('a');
-      link.href = URL.createObjectURL(blob);
-      link.download = `WorkOrder_${currentIssue.id}.csv`;
-      link.click();
-    },
-    className: "text-[11px] text-[#0B3B60] font-bold hover:underline cursor-pointer"
-  }, "\uD83D\uDDA8\uFE0F Export Work Order CSV"), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: handleApproveWorkOrder,
-    className: "bg-[#138808] hover:bg-[#0E6606] text-white font-bold px-4 py-2 rounded-xl text-xs shadow transition cursor-pointer"
-  }, t?.workOrder?.saveBtn || 'Approve & Issue')))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-3 rounded-xl border border-[#D9E2EC] space-y-2 text-xs"
+    className: "min-w-0 space-y-1"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-2 gap-2"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-[10px] font-semibold text-[#486581] block mb-0.5"
-  }, "Assigned Squad"), /*#__PURE__*/React.createElement("select", {
-    value: currentIssue.assignedCrew_en || 'Jalandhar Highway Squad 3',
-    onChange: e => onAssignCrew(currentIssue.id, e.target.value),
-    className: "w-full bg-[#F4F7FA] border border-slate-300 rounded px-2 py-1 text-xs font-medium cursor-pointer"
-  }, /*#__PURE__*/React.createElement("option", {
-    value: "Jalandhar Highway Squad 3"
-  }, "Jalandhar Highway Squad 3"), /*#__PURE__*/React.createElement("option", {
-    value: "Hydraulic Emergency Crew B"
-  }, "Hydraulic Emergency Crew B"), /*#__PURE__*/React.createElement("option", {
-    value: "Grid Line Maintenance Unit 1"
-  }, "Grid Line Maintenance Unit 1"), /*#__PURE__*/React.createElement("option", {
-    value: "Super-Sucker Vac Unit 4"
-  }, "Super-Sucker Vac Unit 4"), /*#__PURE__*/React.createElement("option", {
-    value: "Sanitation Maintenance Group C"
-  }, "Sanitation Maintenance Group C"))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-[10px] font-semibold text-[#486581] block mb-0.5"
-  }, "Workflow Status"), /*#__PURE__*/React.createElement("select", {
-    value: currentIssue.status,
-    onChange: e => onUpdateStatus(currentIssue.id, e.target.value),
-    className: "w-full bg-[#F4F7FA] border border-slate-300 rounded px-2 py-1 text-xs font-medium cursor-pointer"
-  }, /*#__PURE__*/React.createElement("option", {
-    value: "Pending"
-  }, "Pending"), /*#__PURE__*/React.createElement("option", {
-    value: "Submitted"
-  }, "Submitted"), /*#__PURE__*/React.createElement("option", {
-    value: "Verified"
-  }, "AI Verified"), /*#__PURE__*/React.createElement("option", {
-    value: "Assigned"
-  }, "Assigned"), /*#__PURE__*/React.createElement("option", {
-    value: "In Progress"
-  }, "In Progress"), /*#__PURE__*/React.createElement("option", {
-    value: "Resolved"
-  }, "Resolved"))))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-slate-50 border border-slate-300 rounded-xl p-3 space-y-2"
+    className: "flex items-center gap-2 flex-wrap"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold text-[#0B3B60] block"
-  }, "Municipal Action & Inspection:"), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-2 gap-2"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => onSimulateFix(currentIssue.id),
-    className: "bg-[#138808] hover:bg-[#0E6606] text-white text-xs font-bold py-2 px-2 rounded-lg transition shadow-sm cursor-pointer"
-  }, "\uD83D\uDCF8 Verify & Close Fix"), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => onReopenIssue(currentIssue.id),
-    className: "bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300 text-xs font-bold py-2 px-2 rounded-lg transition cursor-pointer"
-  }, "\uD83D\uDD04 Reopen / Escalate")))) : /*#__PURE__*/React.createElement("div", {
-    className: "p-8 text-center text-[#486581]"
-  }, "Select a record to view telemetry"))));
+    className: "font-mono text-xs font-semibold text-[#2563EB]"
+  }, issue.id), /*#__PURE__*/React.createElement(StatusBadge, {
+    status: issue.status,
+    t: t
+  })), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm font-semibold text-slate-900 truncate"
+  }, getLoc(issue, 'title', lang)), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600 truncate"
+  }, getLoc(issue, 'location', lang))), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-3 shrink-0"
+  }, /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: issue.severityTier || issue.severity,
+    t: t
+  }), /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "ChevronRight",
+    size: 16,
+    className: "text-slate-400"
+  })))))));
 }
 
-// ========================================================
-// NAGARDRISHTI MODALS, GIS MAP, FIELD PATROL & ROOT CONTAINER
-// Note: Every conditional modal uses a thin hook-safe wrapper
-//       so React Hooks rules are NEVER violated (#300/#310).
-// ========================================================
-
-// ========================================================
-// 1. INTRO & OTP LOGIN MODAL (E.164, RESEND TIMER, DEV_OTP)
-// ========================================================
-function IntroLoginModal(props) {
-  if (!props.isOpen) return null;
-  return /*#__PURE__*/React.createElement(IntroLoginModalInner, props);
-}
-function IntroLoginModalInner({
-  onClose,
-  onLogin,
-  lang,
-  setLang,
-  t
-}) {
-  const [loginTab, setLoginTab] = useState('citizen');
-  const [mobileInput, setMobileInput] = useState('');
-  const [officerIdInput, setOfficerIdInput] = useState('');
-  const [step, setStep] = useState(1);
-  const [otpInput, setOtpInput] = useState('');
-  const [devOtp, setDevOtp] = useState('');
-  const [countdown, setCountdown] = useState(0);
-  const [resendCount, setResendCount] = useState(0);
-  const [errorMsg, setErrorMsg] = useState('');
-  const [loading, setLoading] = useState(false);
-  const [formattedPhone, setFormattedPhone] = useState('');
-  useEffect(() => {
-    let timer;
-    if (countdown > 0) {
-      timer = setInterval(() => setCountdown(prev => prev - 1), 1000);
-    }
-    return () => clearInterval(timer);
-  }, [countdown]);
-  const normalizePhone = input => {
-    const cleaned = input.replace(/[\s\-\(\)]/g, '');
-    let digits = cleaned;
-    if (cleaned.startsWith('+91')) digits = cleaned.slice(3);else if (cleaned.startsWith('91') && cleaned.length === 12) digits = cleaned.slice(2);else if (cleaned.startsWith('0') && cleaned.length === 11) digits = cleaned.slice(1);
-    if (!/^[6-9]\d{9}$/.test(digits)) return null;
-    return `+91${digits}`;
-  };
-  const handleSendOtp = async (e, overridePhone) => {
-    if (e) e.preventDefault();
-    setErrorMsg('');
-    const phoneToUse = (overridePhone || mobileInput).trim() || '9876543210';
-    console.log(`[NagarDrishti Auth] Mobile number entered: '${phoneToUse}'`);
-    const e164 = normalizePhone(phoneToUse);
-    if (!e164) {
-      const err = lang === 'hi' ? 'कृपया 10 अंकों का वैध भारतीय मोबाइल नंबर दर्ज करें (उदा. 9876543210)' : lang === 'pa' ? 'ਕਿਰਪਾ ਕਰਕੇ 10 ਅੰਕਾਂ ਦਾ ਪ੍ਰਮਾਣਿਤ ਭਾਰਤੀ ਮੋਬਾਈਲ ਨੰਬਰ ਦਰਜ ਕਰੋ (ਜਿਵੇਂ 9876543210)' : 'Please enter a valid 10-digit Indian mobile number (e.g., 9876543210)';
-      setErrorMsg(err);
-      return;
-    }
-    setFormattedPhone(e164);
-    setLoading(true);
-    try {
-      const resp = await fetch('/api/otp/send', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
-          phone: e164
-        })
-      });
-      const data = await resp.json();
-      if (!resp.ok) throw new Error(data.detail || data.message || 'Failed to dispatch OTP');
-      setStep(2);
-      setCountdown(data.cooldown_seconds || 30);
-      setResendCount(prev => prev + 1);
-      if (data.dev_otp) setDevOtp(data.dev_otp);
-    } catch (err) {
-      if (String(err.message).includes('Failed to fetch')) {
-        // Standalone file:// graceful demo OTP
-        setStep(2);
-        setCountdown(30);
-        setResendCount(prev => prev + 1);
-        setDevOtp('654321');
-      } else {
-        setErrorMsg(err.message || 'SMS Gateway Error. Please retry.');
-      }
-    } finally {
-      setLoading(false);
-    }
-  };
-  const handleVerifyOtp = async e => {
-    if (e) e.preventDefault();
-    setErrorMsg('');
-    const code = otpInput.trim();
-    if (!code || code.length < 4) {
-      setErrorMsg(lang === 'hi' ? 'कृपया 6 अंकों का ओटीपी कोड दर्ज करें।' : lang === 'pa' ? 'ਕਿਰਪਾ ਕਰਕੇ 6 ਅੰਕਾਂ ਦਾ ਓ.ਟੀ.ਪੀ. ਕੋਡ ਦਰਜ ਕਰੋ।' : 'Please enter the 6-digit OTP code.');
-      return;
-    }
-    setLoading(true);
-    try {
-      const resp = await fetch('/api/otp/verify', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
-          phone: formattedPhone,
-          otp: code
-        })
-      });
-      const data = await resp.json();
-      if (!resp.ok) throw new Error(data.detail || data.message || 'Invalid OTP code.');
-      onLogin(data.user);
-      onClose();
-    } catch (err) {
-      if (String(err.message).includes('Failed to fetch') && code === '654321') {
-        onLogin({
-          phone: formattedPhone,
-          name: `Citizen (${formattedPhone.slice(-4)})`,
-          role: 'citizen',
-          roleTitle: 'Verified Citizen Reporter'
-        });
-        onClose();
-      } else {
-        setErrorMsg(err.message || 'Invalid verification code. Please check and try again.');
-      }
-    } finally {
-      setLoading(false);
-    }
-  };
-  return /*#__PURE__*/React.createElement("div", {
-    className: "fixed inset-0 z-50 bg-[#082842]/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-3xl shadow-2xl max-w-2xl w-full max-h-[95vh] overflow-y-auto custom-scrollbar border-4 border-[#0B3B60]"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-gradient-to-r from-[#082842] via-[#0B3B60] to-[#0D4B7A] text-white p-5 sm:p-6 border-b-4 border-[#FF671F] relative"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onClose,
-    className: "absolute top-4 right-4 text-slate-300 hover:text-white bg-white/10 hover:bg-white/20 rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm transition cursor-pointer",
-    title: "Close login modal",
-    "aria-label": "Close"
-  }, "\u2715"), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-3 mb-2"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-1 rounded-xl shadow-lg border-2 border-[#FF671F] flex items-center justify-center"
-  }, /*#__PURE__*/React.createElement(NationalEmblemLogo, {
-    className: "w-10 h-12",
-    showMotto: true
-  })), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
-    className: "inline-block bg-[#138808] text-white text-[10px] font-black uppercase px-2 py-0.5 rounded tracking-wider"
-  }, "MoHUA Digital India"), /*#__PURE__*/React.createElement("h2", {
-    className: "text-xl sm:text-2xl font-black text-white leading-tight mt-0.5"
-  }, t?.introModal?.welcomeTitle || 'Welcome to NagarDrishti (नगर दृष्टि)'))), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-slate-200 font-medium"
-  }, t?.introModal?.govHeading || 'Government of India', " \u2022 ", t?.introModal?.portalSubtitle), /*#__PURE__*/React.createElement("div", {
-    className: "mt-4 pt-3 border-t border-white/15 flex items-center justify-between flex-wrap gap-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-bold text-slate-300"
-  }, t?.introModal?.selectLangTitle || 'Select Language:'), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5"
-  }, [{
-    code: 'en',
-    label: 'English'
-  }, {
-    code: 'hi',
-    label: 'हिंदी'
-  }, {
-    code: 'pa',
-    label: 'ਪੰਜਾਬੀ'
-  }].map(l => /*#__PURE__*/React.createElement("button", {
-    key: l.code,
-    type: "button",
-    onClick: () => setLang(l.code),
-    className: `px-2.5 py-1 rounded text-xs font-bold transition cursor-pointer ${lang === l.code ? 'bg-[#FF671F] text-white shadow' : 'bg-white/10 text-slate-200 hover:bg-white/20'}`
-  }, l.label))))), /*#__PURE__*/React.createElement("div", {
-    className: "p-5 sm:p-6 space-y-4"
-  }, /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-[#102A43] font-medium leading-relaxed bg-[#F4F7FA] p-3 rounded-xl border border-[#D9E2EC]"
-  }, t?.introModal?.portalMission), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center bg-[#F4F7FA] p-1 rounded-xl border border-[#D9E2EC]"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      setLoginTab('citizen');
-      setStep(1);
-      setErrorMsg('');
-    },
-    className: `flex-1 py-2 text-xs font-bold rounded-lg transition flex items-center justify-center space-x-1.5 cursor-pointer ${loginTab === 'citizen' ? 'bg-[#0B3B60] text-white shadow' : 'text-[#486581]'}`
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDC64"), /*#__PURE__*/React.createElement("span", null, t?.introModal?.tabCitizen || 'Citizen Login (OTP)')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      setLoginTab('officer');
-      setStep(1);
-      setErrorMsg('');
-    },
-    className: `flex-1 py-2 text-xs font-bold rounded-lg transition flex items-center justify-center space-x-1.5 cursor-pointer ${loginTab === 'officer' ? 'bg-[#FF671F] text-white shadow' : 'text-[#486581]'}`
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFDB\uFE0F"), /*#__PURE__*/React.createElement("span", null, t?.introModal?.tabOfficer || 'Municipal Officer / Engineer'))), errorMsg && /*#__PURE__*/React.createElement("div", {
-    className: "p-3 bg-red-50 border-2 border-red-300 rounded-xl text-xs text-red-900 font-bold flex items-center space-x-2 animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-base shrink-0"
-  }, "\u26A0\uFE0F"), /*#__PURE__*/React.createElement("span", null, errorMsg)), devOtp && step === 2 && /*#__PURE__*/React.createElement("div", {
-    className: "p-3 bg-emerald-50 border-2 border-emerald-400 rounded-xl text-xs text-emerald-950 font-bold flex flex-wrap items-center justify-between gap-2 animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-base"
-  }, "\uD83D\uDD27"), /*#__PURE__*/React.createElement("span", null, "Demo OTP Mode (DEV_OTP=1): ", /*#__PURE__*/React.createElement("strong", {
-    className: "font-mono text-emerald-700 text-sm tracking-wider"
-  }, devOtp))), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setOtpInput(devOtp),
-    className: "bg-emerald-600 hover:bg-emerald-700 text-white px-2.5 py-1 rounded-lg text-[11px] font-bold cursor-pointer shrink-0"
-  }, "Auto-fill")), loginTab === 'citizen' ? step === 1 ? /*#__PURE__*/React.createElement("form", {
-    onSubmit: handleSendOtp,
-    className: "space-y-3"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-xs font-bold text-[#102A43] block mb-1"
-  }, t?.introModal?.loginMobileLabel || 'Indian Mobile Number (E.164 +91):'), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "bg-slate-200 text-[#0B3B60] font-mono font-bold px-3 py-2 text-xs rounded-l-xl border border-r-0 border-[#D9E2EC]"
-  }, "+91"), /*#__PURE__*/React.createElement("input", {
-    type: "tel",
-    value: mobileInput,
-    onChange: e => setMobileInput(e.target.value),
-    placeholder: "98765 43210",
-    maxLength: 10,
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-r-xl px-3 py-2 text-xs font-mono font-semibold focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
-  }))), /*#__PURE__*/React.createElement("button", {
-    type: "submit",
-    disabled: loading,
-    className: "w-full bg-[#0B3B60] hover:bg-[#082842] text-white font-bold py-2.5 rounded-xl text-xs transition shadow cursor-pointer disabled:opacity-50"
-  }, loading ? 'Dispatching OTP...' : t?.introModal?.otpBtn || 'Generate Secure OTP & Enter'), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      setMobileInput('9876543210');
-      handleSendOtp(null, '9876543210');
-    },
-    className: "w-full bg-slate-100 hover:bg-slate-200 text-[#0B3B60] font-bold py-2 rounded-xl text-xs transition border border-slate-300 cursor-pointer"
-  }, "\u26A1 Quick Demo OTP Login (+91 98765 43210)")) : /*#__PURE__*/React.createElement("form", {
-    onSubmit: handleVerifyOtp,
-    className: "space-y-3 animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-blue-50 p-2.5 rounded-xl border border-blue-200 text-xs text-[#0B3B60] flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("span", null, "OTP sent to: ", /*#__PURE__*/React.createElement("strong", {
-    className: "font-mono"
-  }, formattedPhone)), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      setStep(1);
-      setErrorMsg('');
-    },
-    className: "text-[#FF671F] font-bold underline cursor-pointer"
-  }, "Change Number")), /*#__PURE__*/React.createElement("input", {
-    type: "text",
-    value: otpInput,
-    onChange: e => setOtpInput(e.target.value),
-    placeholder: "Enter 6-digit OTP",
-    maxLength: 6,
-    autoFocus: true,
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl px-3 py-2 text-center text-sm font-mono font-black tracking-widest focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
-  }), /*#__PURE__*/React.createElement("button", {
-    type: "submit",
-    disabled: loading,
-    className: "w-full bg-[#138808] hover:bg-[#0E6606] text-white font-bold py-2.5 rounded-xl text-xs transition shadow cursor-pointer disabled:opacity-50"
-  }, loading ? 'Verifying...' : 'Verify OTP & Enter Portal'), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between text-xs text-[#486581] pt-1"
-  }, /*#__PURE__*/React.createElement("span", null, "Resend attempt: ", resendCount, "/3 (10m window)"), countdown > 0 ? /*#__PURE__*/React.createElement("span", {
-    className: "font-mono text-orange-600 font-bold"
-  }, "Resend in ", countdown, "s") : /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: e => handleSendOtp(e, formattedPhone),
-    disabled: resendCount >= 3,
-    className: "font-bold text-[#0B3B60] hover:text-[#FF671F] underline cursor-pointer disabled:opacity-40"
-  }, "Resend New OTP"))) : /*#__PURE__*/React.createElement("div", {
-    className: "space-y-3"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-xs font-bold text-[#102A43] block mb-1"
-  }, t?.introModal?.loginOfficerLabel || 'Gov Employee ID / Parichay SSO:'), /*#__PURE__*/React.createElement("input", {
-    type: "text",
-    value: officerIdInput,
-    onChange: e => setOfficerIdInput(e.target.value),
-    placeholder: "NIC-MOHUA-84920",
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl px-3 py-2 text-xs font-mono font-semibold focus:outline-none focus:ring-2 focus:ring-[#FF671F]"
-  })), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      onLogin({
-        name: officerIdInput || 'Er. Rajesh Verma',
-        role: 'officer',
-        roleTitle: 'Executive Engineer (PWD)',
-        phone: '+919876549999'
-      });
-      onClose();
-    },
-    className: "w-full bg-[#FF671F] hover:bg-[#E05514] text-white font-bold py-2.5 rounded-xl text-xs transition shadow cursor-pointer"
-  }, "Sign in to Officer Command Desk"), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-1 sm:grid-cols-2 gap-2"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      onLogin({
-        name: 'Er. Rajesh Verma',
-        role: 'officer',
-        roleTitle: 'Executive Engineer (PWD)',
-        phone: '+919876549999'
-      });
-      onClose();
-    },
-    className: "bg-orange-50 hover:bg-orange-100 text-[#FF671F] font-bold py-2 px-2 rounded-xl text-[11px] transition border border-orange-200 cursor-pointer"
-  }, "\u26A1 Er. Rajesh Verma (PWD)"), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      onLogin({
-        name: 'Suresh Kumar',
-        role: 'officer',
-        roleTitle: 'Rapid Squad 3 Crew Lead',
-        phone: '+919876541111'
-      });
-      onClose();
-    },
-    className: "bg-slate-100 hover:bg-slate-200 text-[#0B3B60] font-bold py-2 px-2 rounded-xl text-[11px] transition border border-slate-300 cursor-pointer"
-  }, "\u26A1 Suresh Kumar (Rapid Squad)"))), /*#__PURE__*/React.createElement("div", {
-    className: "pt-2 text-center border-t border-slate-200"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onClose,
-    className: "text-xs font-bold text-[#486581] hover:text-[#0B3B60] underline transition cursor-pointer"
-  }, t?.introModal?.continueGuest || 'Continue as Guest Citizen →')))));
-}
-
-// ========================================================
-// 2. CITIZEN ISSUE SUBMISSION MODAL (HOOK-SAFE WRAPPER + INNER)
-// ========================================================
-function IssueSubmissionModal(props) {
-  if (!props.isOpen) return null;
-  return /*#__PURE__*/React.createElement(IssueSubmissionModalInner, props);
-}
-function IssueSubmissionModalInner({
-  onClose,
-  onSubmit,
-  issues,
+// 2. REPORT A PROBLEM PAGE (3-STEP FLOW WITH EMBEDDED LOCATION MAP)
+function ReportProblemFlow({
+  onSubmitIssue,
   onToggleUpvote,
+  issues,
   initialTag,
-  draftReport,
-  isOffline,
+  initialCategory = null,
+  prepickedLocation,
+  draftFromDrishti,
+  jurisdiction,
+  voiceLangPref = 'en-IN',
+  isOffline = false,
+  onNavigate,
   t,
   lang
 }) {
   const DRAFT_KEY = 'nagardrishti_citizen_draft';
-  const [photos, setPhotos] = useState(['https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=800&q=80']);
-  const [category, setCategory] = useState(initialTag?.category || draftReport?.category || 'Roads');
-  const [severity, setSeverity] = useState(draftReport?.severity || 'Critical');
-  const [title, setTitle] = useState(initialTag?.asset_name ? `Defect reported on ${initialTag.asset_name}` : draftReport?.title || '');
-  const [description, setDescription] = useState(draftReport?.description || '');
-  const [ward, setWard] = useState(initialTag?.ward || 'Ward 12 (North Corridor / LPU)');
-  const [locationText, setLocationText] = useState(initialTag?.landmark || 'GT Road Express Corridor, opp. LPU Gate 1');
-  const [coords, setCoords] = useState({
-    lat: initialTag?.lat || 31.2536,
-    lng: initialTag?.lng || 75.7037
-  });
-  const [uploadStep, setUploadStep] = useState(null); // 1: compress | 2: AI vision | 3: spatial check
-  const [selectedHazards, setSelectedHazards] = useState(['Physical transit hazard']);
-  const [draftRestored, setDraftRestored] = useState(false);
+  const [step, setStep] = useState(prepickedLocation ? 3 : 1);
+  const [submittedIssue, setSubmittedIssue] = useState(null);
 
-  // Pick on map state
-  const [showLocationPicker, setShowLocationPicker] = useState(false);
-  const [isPinConfirmed, setIsPinConfirmed] = useState(Boolean(initialTag));
-  const [pinWarning, setPinWarning] = useState(false);
-
-  // Asset QR quick input & scanner
+  // Step 1: Photos & Asset QR
+  const [photos, setPhotos] = useState([]);
+  const [isCompressing, setIsCompressing] = useState(false);
   const [qrInput, setQrInput] = useState(initialTag?.tag_id || '');
   const [activeTagMeta, setActiveTagMeta] = useState(initialTag || null);
-  const [showQrScanner, setShowQrScanner] = useState(false);
-  const [qrScanError, setQrScanError] = useState('');
-  const [qrCameraBlocked, setQrCameraBlocked] = useState(false);
-  const qrInstanceRef = useRef(null);
+  const [qrError, setQrError] = useState('');
 
-  // Nearby <30m issues from API + local fallback
+  // Step 2: Location Pin + Sensitive Zone + Nearby 30m (Jurisdiction-aware across India)
+  const [coords, setCoords] = useState(initialTag ? {
+    lat: initialTag.lat,
+    lng: initialTag.lng
+  } : prepickedLocation ? {
+    lat: prepickedLocation.lat,
+    lng: prepickedLocation.lng
+  } : jurisdiction?.lat ? {
+    lat: jurisdiction.lat,
+    lng: jurisdiction.lng
+  } : {
+    lat: 31.2536,
+    lng: 75.7037
+  });
+  const [locationText, setLocationText] = useState(initialTag ? initialTag.landmark || initialTag.asset_name : prepickedLocation ? prepickedLocation.areaName : jurisdiction ? `${jurisdiction.district}, ${jurisdiction.state} (${jurisdiction.pincode})` : 'GT Road Corridor, Phagwara');
+  const [ward, setWard] = useState(initialTag?.ward || (jurisdiction?.municipalCorp ? `${jurisdiction.municipalCorp}` : 'Ward 12 (North Corridor / LPU)'));
+  const [isPinConfirmed, setIsPinConfirmed] = useState(Boolean(initialTag || prepickedLocation));
   const [nearbyApiIssues, setNearbyApiIssues] = useState([]);
 
-  // Web Speech API State
-  const [voiceLang, setVoiceLang] = useState(lang === 'hi' ? 'hi-IN' : lang === 'pa' ? 'pa-IN' : 'en-IN');
+  // Step 3: Category, Hazards, Voice, Title & Description
+  const [category, setCategory] = useState(initialTag?.category || initialCategory || draftFromDrishti?.category || 'Roads');
+  const [severity, setSeverity] = useState(draftFromDrishti?.severity || 'High');
+  const [title, setTitle] = useState(initialTag ? `Defect reported on ${initialTag.asset_name}` : draftFromDrishti?.title || '');
+  const [description, setDescription] = useState(draftFromDrishti?.description || '');
+  const [selectedHazards, setSelectedHazards] = useState([]);
+  const [stepError, setStepError] = useState('');
+
+  // Web Speech API voice input
+  const [voiceLang, setVoiceLang] = useState(voiceLangPref || (lang === 'hi' ? 'hi-IN' : lang === 'pa' ? 'pa-IN' : 'en-IN'));
   const [isRecording, setIsRecording] = useState(false);
   const [speechError, setSpeechError] = useState('');
   const recognitionRef = useRef(null);
+  const speechSupported = typeof window !== 'undefined' && Boolean(window.SpeechRecognition || window.webkitSpeechRecognition);
 
-  // Restore saved draft if no explicit initialTag/draftReport
-  useEffect(() => {
-    if (initialTag || draftReport) return;
-    try {
-      const saved = safeStorageGet(DRAFT_KEY);
-      if (saved) {
-        const parsed = JSON.parse(saved);
-        if (parsed.title || parsed.description) {
-          if (parsed.title) setTitle(parsed.title);
-          if (parsed.description) setDescription(parsed.description);
-          if (parsed.category) setCategory(parsed.category);
-          if (parsed.severity) setSeverity(parsed.severity);
-          if (parsed.ward) setWard(parsed.ward);
-          if (parsed.locationText) setLocationText(parsed.locationText);
-          if (parsed.coords) setCoords(parsed.coords);
-          if (Array.isArray(parsed.photos) && parsed.photos.length) setPhotos(parsed.photos);
-          setDraftRestored(true);
-        }
-      }
-    } catch (e) {}
-  }, []);
-
-  // Sync from initialTag or draftReport updates
+  // Sync external initialTag / prepickedLocation / draftFromDrishti updates cleanly
   useEffect(() => {
     if (initialTag) {
       setActiveTagMeta(initialTag);
-      if (initialTag.category) setCategory(initialTag.category);
-      if (initialTag.asset_name) setTitle(`Defect reported on ${initialTag.asset_name}`);
-      if (initialTag.lat && initialTag.lng) setCoords({
+      setQrInput(initialTag.tag_id || '');
+      setCategory(initialTag.category || 'Roads');
+      setCoords({
         lat: initialTag.lat,
         lng: initialTag.lng
       });
-      if (initialTag.ward) setWard(initialTag.ward);
-      if (initialTag.landmark) setLocationText(initialTag.landmark);
+      setWard(initialTag.ward || 'Ward 4');
+      setLocationText(initialTag.landmark || initialTag.asset_name);
+      setTitle(`Defect reported on ${initialTag.asset_name}`);
       setIsPinConfirmed(true);
-    } else if (draftReport) {
-      if (draftReport.category) setCategory(draftReport.category);
-      if (draftReport.severity) setSeverity(draftReport.severity);
-      if (draftReport.title) setTitle(draftReport.title);
-      if (draftReport.description) setDescription(draftReport.description);
     }
-  }, [initialTag, draftReport]);
-
-  // Autosave draft to localStorage
+  }, [initialTag]);
   useEffect(() => {
-    if (!title && !description) return;
+    if (prepickedLocation) {
+      setCoords({
+        lat: prepickedLocation.lat,
+        lng: prepickedLocation.lng
+      });
+      setLocationText(prepickedLocation.areaName || '');
+      setIsPinConfirmed(true);
+    }
+  }, [prepickedLocation]);
+  useEffect(() => {
+    if (draftFromDrishti) {
+      if (draftFromDrishti.category) setCategory(draftFromDrishti.category);
+      if (draftFromDrishti.severity) setSeverity(draftFromDrishti.severity);
+      if (draftFromDrishti.title) setTitle(draftFromDrishti.title);
+      if (draftFromDrishti.description) setDescription(draftFromDrishti.description);
+      setStep(3);
+    }
+  }, [draftFromDrishti]);
+  useEffect(() => {
+    if (initialCategory) {
+      setCategory(initialCategory);
+    }
+  }, [initialCategory]);
+
+  // Restore saved draft on mount if blank
+  useEffect(() => {
+    if (initialTag || initialCategory || prepickedLocation || draftFromDrishti) return;
     try {
-      safeStorageSet(DRAFT_KEY, JSON.stringify({
-        title,
-        description,
-        category,
-        severity,
-        ward,
-        locationText,
-        coords
-      }));
-    } catch (e) {}
-  }, [title, description, category, severity, ward, locationText, coords]);
-
-  // Check nearby open issues (<30m via backend + local Haversine check)
-  useEffect(() => {
-    let active = true;
-    fetch(`/api/nearby?lat=${coords.lat}&lng=${coords.lng}&radius_m=30&fallback_radius_m=250`).then(r => r.ok ? r.json() : null).then(d => {
-      if (active && d && Array.isArray(d.issues)) setNearbyApiIssues(d.issues);
-    }).catch(() => {});
-    return () => {
-      active = false;
-    };
-  }, [coords.lat, coords.lng]);
-
-  // Cleanup Web Speech API if closed
-  useEffect(() => {
-    return () => {
-      if (recognitionRef.current) {
-        try {
-          recognitionRef.current.stop();
-        } catch (e) {}
+      const raw = safeStorageGet(DRAFT_KEY);
+      if (raw) {
+        const d = JSON.parse(raw);
+        if (d.title) setTitle(d.title);
+        if (d.description) setDescription(d.description);
+        if (d.category) setCategory(d.category);
       }
-    };
+    } catch (e) {}
   }, []);
-  const nearZone = useMemo(() => checkSensitiveZoneProximity(coords.lat, coords.lng), [coords]);
-  const aiInference = useMemo(() => inferIssueFromInput(`${title} ${description}`, category, lang), [title, description, category, lang]);
+  useEffect(() => {
+    safeStorageSet(DRAFT_KEY, JSON.stringify({
+      title,
+      description,
+      category
+    }));
+  }, [title, description, category]);
 
-  // Combine nearby backend matches + local ward/distance matches
+  // Live nearby check & AI preview
+  useEffect(() => {
+    fetch(`/api/nearby?lat=${coords.lat}&lng=${coords.lng}`).then(r => r.ok ? r.json() : null).then(d => {
+      if (d && Array.isArray(d.issues)) setNearbyApiIssues(d.issues);
+    }).catch(() => {});
+  }, [coords]);
+  const sensitiveZoneAlert = useMemo(() => checkSensitiveZoneProximity(coords.lat, coords.lng), [coords]);
+  const aiInference = useMemo(() => inferIssueFromInput(`${title} ${description}`, category, lang), [title, description, category, lang]);
   const nearbyIssue = useMemo(() => {
     if (nearbyApiIssues.length > 0) return nearbyApiIssues[0];
     return issues.find(i => {
       if (i.status === 'Resolved') return false;
       if (i.coordinates) {
         const d = calculateDistanceMeters(coords.lat, coords.lng, i.coordinates.lat, i.coordinates.lng);
-        if (d <= 200) return true;
+        if (d <= 30) return true;
       }
-      return i.ward_en === ward && i.category === category;
+      return false;
     });
-  }, [nearbyApiIssues, issues, coords, ward, category]);
-  const handleLookupAssetQr = async explicitTag => {
-    const raw = typeof explicitTag === 'string' ? explicitTag : qrInput;
-    let cleanTag = String(raw || '').trim();
+  }, [nearbyApiIssues, issues, coords]);
+  const handlePhotoUpload = async e => {
+    const files = Array.from(e.target.files || []);
+    if (!files.length) return;
+    setIsCompressing(true);
+    const out = [];
+    for (const file of files) {
+      const compressed = await compressImage(file, 1600, 1600, 0.8);
+      if (compressed) out.push(compressed);
+    }
+    setPhotos(prev => [...prev, ...out].slice(0, 4));
+    setIsCompressing(false);
+  };
+  const handleApplyQr = async tagVal => {
+    setQrError('');
+    const clean = String(tagVal !== undefined ? tagVal : qrInput).trim().toUpperCase();
+    if (!clean) return;
     try {
-      if (cleanTag.includes('tag=')) {
-        const match = cleanTag.match(/[?&]tag=([^&#]+)/i);
-        if (match && match[1]) cleanTag = decodeURIComponent(match[1]);
-      } else if (cleanTag.startsWith('http')) {
-        const u = new URL(cleanTag);
-        cleanTag = u.searchParams.get('tag') || cleanTag;
-      }
-    } catch (e) {}
-    cleanTag = cleanTag.trim().toUpperCase();
-    if (!cleanTag) return;
-    setQrInput(cleanTag);
-    try {
-      const r = await fetch(`/api/tags/${encodeURIComponent(cleanTag)}`);
+      const r = await fetch(`/api/tags/${encodeURIComponent(clean)}`);
       if (r.ok) {
         const d = await r.json();
         if (d.tag) {
@@ -6982,15 +7093,14 @@ function IssueSubmissionModalInner({
             lat: d.tag.lat,
             lng: d.tag.lng
           });
-          setWard(d.tag.ward);
+          setWard(d.tag.ward || ward);
           setLocationText(d.tag.landmark || d.tag.asset_name);
           setIsPinConfirmed(true);
-          setShowQrScanner(false);
           return;
         }
       }
-    } catch (e) {}
-    const localTag = ASSET_TAGS_DATA.find(tItem => tItem.tag_id.toUpperCase() === cleanTag);
+    } catch (err) {}
+    const localTag = ASSET_TAGS_DATA.find(item => item.tag_id.toUpperCase() === clean);
     if (localTag) {
       setActiveTagMeta(localTag);
       setCategory(localTag.category);
@@ -7002,676 +7112,1386 @@ function IssueSubmissionModalInner({
       setWard(localTag.ward);
       setLocationText(localTag.landmark);
       setIsPinConfirmed(true);
-      setShowQrScanner(false);
     } else {
-      setQrScanError(`Unknown Asset Tag "${cleanTag}". Try TAG-SL-402 or TAG-RD-204.`);
+      setQrError(`Tag "${clean}" not found. Try TAG-SL-402 or TAG-RD-204.`);
     }
   };
-  useEffect(() => {
-    if (!showQrScanner) {
-      if (qrInstanceRef.current) {
-        try {
-          qrInstanceRef.current.stop().catch(() => {});
-        } catch (e) {}
-        qrInstanceRef.current = null;
-      }
-      return;
-    }
-    setQrScanError('');
-    setQrCameraBlocked(false);
-    const timer = setTimeout(() => {
-      if (typeof window.Html5Qrcode === 'undefined') {
-        setQrCameraBlocked(true);
-        setQrScanError('Camera QR scanner unavailable offline; upload a QR photo below or enter the tag ID.');
-        return;
-      }
-      try {
-        const scanner = new window.Html5Qrcode('nd-qr-reader-region');
-        qrInstanceRef.current = scanner;
-        scanner.start({
-          facingMode: 'environment'
-        }, {
-          fps: 10,
-          qrbox: {
-            width: 180,
-            height: 180
-          }
-        }, decodedText => {
-          handleLookupAssetQr(decodedText);
-        }, () => {}).catch(() => {
-          setQrCameraBlocked(true);
-          setQrScanError('Camera permission denied or no camera found. Use QR image upload below.');
-        });
-      } catch (err) {
-        setQrCameraBlocked(true);
-        setQrScanError('Camera blocked. Upload a QR photo file below instead.');
-      }
-    }, 150);
-    return () => {
-      clearTimeout(timer);
-      if (qrInstanceRef.current) {
-        try {
-          qrInstanceRef.current.stop().catch(() => {});
-        } catch (e) {}
-        qrInstanceRef.current = null;
-      }
-    };
-  }, [showQrScanner]);
-  const handleQrFileUpload = async e => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    setQrScanError('');
-    if (typeof window.Html5Qrcode === 'undefined') {
-      setQrScanError('QR decoder library not loaded yet. Enter Tag ID directly (e.g. TAG-SL-402).');
-      return;
-    }
-    try {
-      const fileScanner = new window.Html5Qrcode('nd-qr-file-tmp', {
-        verbose: false
-      });
-      const decoded = await fileScanner.scanFile(file, false);
-      handleLookupAssetQr(decoded);
-    } catch (err) {
-      setQrScanError('Could not read a valid QR code from this image. Try clearer lighting or enter Tag ID.');
-    }
-  };
-
-  // Web Speech API voice dictation handler
   const handleToggleVoice = () => {
     setSpeechError('');
-    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-    if (!SpeechRecognition) {
-      setSpeechError(t?.voiceInput?.unsupported || 'Voice dictation is not supported in this browser. Please type your description.');
+    if (!speechSupported) {
+      setSpeechError('Voice input needs Chrome or Edge');
       return;
     }
-    if (isRecording) {
-      if (recognitionRef.current) {
-        try {
-          recognitionRef.current.stop();
-        } catch (e) {}
+    if (isRecording && recognitionRef.current) {
+      try {
+        recognitionRef.current.stop();
+      } catch (e) {}
+      setIsRecording(false);
+      return;
+    }
+    const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const recognition = new SpeechRec();
+    recognition.lang = voiceLang;
+    recognition.continuous = true;
+    recognition.interimResults = false;
+    recognition.onresult = event => {
+      let chunk = '';
+      for (let i = event.resultIndex; i < event.results.length; i++) {
+        if (event.results[i].isFinal) chunk += event.results[i][0].transcript + ' ';
       }
-      setIsRecording(false);
-      return;
-    }
-    try {
-      const recognition = new SpeechRecognition();
-      recognition.lang = voiceLang;
-      recognition.continuous = false;
-      recognition.interimResults = false;
-      recognition.onstart = () => setIsRecording(true);
-      recognition.onresult = event => {
-        const transcript = event.results[0][0].transcript;
-        if (transcript) {
-          setDescription(prev => prev ? `${prev} ${transcript}` : transcript);
-        }
-        setIsRecording(false);
-      };
-      recognition.onerror = e => {
-        setIsRecording(false);
-        if (e.error !== 'no-speech') {
-          setSpeechError(`Voice Error: ${e.error}. Please type manually.`);
-        }
-      };
-      recognition.onend = () => setIsRecording(false);
-      recognitionRef.current = recognition;
-      recognition.start();
-    } catch (err) {
-      setIsRecording(false);
-      setSpeechError('Could not initialize speech recognition.');
-    }
-  };
-
-  // Multi-photo upload with canvas compression (~1600px, 0.8 JPEG) and 3-step AI indicator
-  const handleFileSelect = async e => {
-    const files = Array.from(e.target.files || []);
-    if (!files.length) return;
-    setUploadStep(1);
-    const compressedList = [];
-    for (const f of files) {
-      const compressed = await compressImage(f, 1600, 1600, 0.8);
-      if (compressed) compressedList.push(compressed);
-    }
-    setUploadStep(2);
-    await new Promise(r => setTimeout(r, 350));
-    setUploadStep(3);
-    await new Promise(r => setTimeout(r, 300));
-    if (compressedList.length) {
-      setPhotos(prev => [...prev, ...compressedList]);
-    }
-    setUploadStep(null);
-  };
-
-  // Use 1-click preset
-  const handleApplyPreset = async preset => {
-    setUploadStep(1);
-    await new Promise(r => setTimeout(r, 150));
-    setUploadStep(2);
-    setCategory(preset.category);
-    setSeverity(preset.ai?.severity || 'Critical');
-    setTitle(preset.title || '');
-    setDescription(preset.desc || '');
-    setWard(preset.ward || 'Ward 12 (North Corridor / LPU)');
-    setLocationText(preset.location || '');
-    if (preset.coords) setCoords(preset.coords);
-    setPhotos([preset.imageUrl || preset.img || FALLBACK_ISSUE_IMAGE]);
-    setIsPinConfirmed(true);
-    setPinWarning(false);
-    setUploadStep(3);
-    await new Promise(r => setTimeout(r, 180));
-    setUploadStep(null);
-  };
-
-  // Auto-detect GPS using browser geolocation or smart fallback
-  const handleAutoDetectGps = () => {
-    const applyLoc = (lat, lng, label) => {
-      setCoords({
-        lat,
-        lng
-      });
-      setLocationText(label || resolveAreaName(lat, lng, ward, lang));
-      setIsPinConfirmed(true);
-      setPinWarning(false);
+      if (chunk.trim()) {
+        setDescription(prev => prev ? `${prev.trim()} ${chunk.trim()}` : chunk.trim());
+      }
     };
-    if (navigator.geolocation) {
-      navigator.geolocation.getCurrentPosition(pos => applyLoc(pos.coords.latitude, pos.coords.longitude), () => applyLoc(31.2530, 75.7035, 'Near Govt Model Senior Secondary School, GT Road'), {
-        timeout: 3000
-      });
-    } else {
-      applyLoc(31.2530, 75.7035, 'Near Govt Model Senior Secondary School, GT Road');
+    recognition.onerror = () => {
+      setSpeechError('Could not access microphone. Check browser permission.');
+      setIsRecording(false);
+    };
+    recognition.onend = () => setIsRecording(false);
+    recognitionRef.current = recognition;
+    try {
+      recognition.start();
+      setIsRecording(true);
+    } catch (e) {
+      setSpeechError('Voice input unavailable right now.');
     }
   };
-  const handleFormSubmit = e => {
+  const handleFinalSubmit = e => {
     e.preventDefault();
+    setStepError('');
     if (!isPinConfirmed) {
-      setPinWarning(true);
-      setShowLocationPicker(true);
+      setStepError('Please confirm a location pin in Step 2 before submitting.');
+      setStep(2);
       return;
     }
-    const finalCat = category;
-    const finalSev = severity;
-    const id = `ND-2026-${Math.floor(10000 + Math.random() * 90000)}`;
+    if (!title.trim() || !description.trim()) {
+      setStepError('Please enter both a short headline and problem details.');
+      return;
+    }
+    const effectiveTier = sensitiveZoneAlert ? 'Critical' : aiInference.severity || severity || 'High';
+    const score = effectiveTier === 'Critical' ? 95 : effectiveTier === 'High' ? 84 : 68;
+    const newId = `ND-2026-${Math.floor(10000 + Math.random() * 89999)}`;
+    const primaryImg = photos[0] || FALLBACK_ISSUE_IMAGE;
     const newIssue = {
-      id,
-      title_en: title || `${finalCat} issue near ${ward}`,
-      title_hi: title || `${ward} के पास ${finalCat} समस्या`,
-      title_pa: title || `${ward} ਨੇੜੇ ${finalCat} ਸਮੱਸਿਆ`,
-      category: finalCat,
-      severity: finalSev,
-      severityTier: finalSev,
+      id: newId,
+      category,
+      severity: effectiveTier,
+      severityTier: effectiveTier,
       status: 'Submitted',
+      title_en: title.trim(),
+      title_hi: title.trim(),
+      title_pa: title.trim(),
+      damageSummary_en: description.trim(),
+      damageSummary_hi: description.trim(),
+      damageSummary_pa: description.trim(),
+      location_en: locationText.trim(),
+      location_hi: locationText.trim(),
+      location_pa: locationText.trim(),
       ward_en: ward,
-      ward_hi: t?.wards?.[ward] || ward,
-      ward_pa: t?.wards?.[ward] || ward,
-      location_en: locationText,
-      location_hi: locationText,
-      location_pa: locationText,
-      damageSummary_en: description || 'Georeferenced citizen defect report.',
-      damageSummary_hi: description || 'नागरिक द्वारा दर्ज की गई समस्या।',
-      damageSummary_pa: description || 'ਨਾਗਰਿਕ ਦੁਆਰਾ ਦਰਜ ਕੀਤੀ ਗਈ ਸਮੱਸਿਆ।',
+      ward_hi: ward,
+      ward_pa: ward,
+      state: jurisdiction?.state || 'Punjab',
+      district: jurisdiction?.district || 'Kapurthala (Phagwara)',
+      pincode: jurisdiction?.pincode || '144401',
+      municipalCorp: jurisdiction?.municipalCorp || 'Municipal Corporation Phagwara (MCP)',
       coordinates: coords,
-      imageUrl: photos[0] || FALLBACK_ISSUE_IMAGE,
-      resolvedImageUrl: null,
-      aiPriorityScore: finalSev === 'Critical' ? 95 : finalSev === 'High' ? 82 : 64,
-      aiConfidence: aiInference?.confidence || 96,
-      slaHoursRemaining: finalSev === 'Critical' ? 24 : 48,
-      reportedAt_en: 'Just now',
-      reportedAt_hi: 'अभी-अभी',
-      reportedAt_pa: 'ਹੁਣੇ-ਹੁਣੇ',
+      imageUrl: primaryImg,
+      beforeUrl: primaryImg,
+      afterUrl: primaryImg,
+      photos,
+      aiPriorityScore: score,
+      aiConfidence: aiInference.confidence || 94,
+      aiDamageScore: effectiveTier === 'Critical' ? 94 : 80,
+      realWorldRiskScore: sensitiveZoneAlert ? 98 : 76,
+      duplicateBoostScore: 28,
+      slaAgeScore: 28,
+      slaHoursRemaining: effectiveTier === 'Critical' ? 24 : effectiveTier === 'High' ? 24 : 168,
       affectedCount: 1,
-      userUpvoted: true,
-      nearSensitiveZone: nearZone ? {
-        name: nearZone.name,
-        type: nearZone.type,
-        distance_m: nearZone.distance_m
-      } : null,
-      contextReason_en: nearZone ? `Escalated: within ${nearZone.distance_m}m of ${nearZone.name}` : 'New citizen report queued for field triage.',
-      hazards_en: selectedHazards,
-      createdDay: 45
+      nearSensitiveZone: Boolean(sensitiveZoneAlert),
+      sensitiveZoneName: sensitiveZoneAlert?.name || null,
+      assetTagId: activeTagMeta?.tag_id || null,
+      hazards: selectedHazards,
+      assignedDept_en: jurisdiction?.municipalCorp ? `${jurisdiction.municipalCorp} — Engineering Wing` : 'Municipal Rapid Engineering Cell',
+      assignedCrew_en: 'Zonal Rapid Action Squad',
+      estCostINR: effectiveTier === 'Critical' ? 18500 : 9500,
+      estDays: effectiveTier === 'Critical' ? 1 : 3,
+      reportedAt_en: 'Just now',
+      contextReason_en: sensitiveZoneAlert ? `Escalated to Critical: within ${sensitiveZoneAlert.distance_m}m of ${sensitiveZoneAlert.name}.` : 'Categorized using Citizen Report telemetry and map coordinates.'
     };
     safeStorageRemove(DRAFT_KEY);
-    onSubmit(newIssue, {
+    onSubmitIssue(newIssue, {
       isOffline
     });
+    setSubmittedIssue(newIssue);
   };
+  if (submittedIssue) {
+    return /*#__PURE__*/React.createElement("div", {
+      className: "max-w-2xl mx-auto space-y-6 animate-fadeIn"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "bg-white border border-slate-200 rounded-xl shadow-sm p-6 space-y-5"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "flex items-start gap-3"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "w-10 h-10 rounded-xl bg-[#EFF6FF] text-[#2563EB] flex items-center justify-center shrink-0"
+    }, /*#__PURE__*/React.createElement(LucideIcon, {
+      name: "CheckCircle2",
+      size: 22
+    })), /*#__PURE__*/React.createElement("div", {
+      className: "space-y-1"
+    }, /*#__PURE__*/React.createElement("h1", {
+      className: "text-[1.375rem] font-semibold text-slate-900"
+    }, "Report submitted"), /*#__PURE__*/React.createElement("p", {
+      className: "text-sm text-slate-600"
+    }, "Use the ticket ID below to follow inspection and repair progress."))), /*#__PURE__*/React.createElement("div", {
+      className: "bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-wrap items-center justify-between gap-3"
+    }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
+      className: "text-xs text-slate-500 block"
+    }, "Ticket ID"), /*#__PURE__*/React.createElement("span", {
+      className: "text-xl font-mono font-semibold text-slate-900"
+    }, submittedIssue.id)), /*#__PURE__*/React.createElement(SeverityTierBadge, {
+      tier: submittedIssue.severityTier || submittedIssue.severity,
+      showSla: true,
+      t: t
+    })), /*#__PURE__*/React.createElement(MiniReportPinMap, {
+      lat: submittedIssue.coordinates.lat,
+      lng: submittedIssue.coordinates.lng,
+      tier: submittedIssue.severityTier || submittedIssue.severity,
+      areaName: submittedIssue.location_en,
+      height: "200px"
+    }), /*#__PURE__*/React.createElement("div", {
+      className: "flex flex-wrap items-center justify-between gap-3 pt-2"
+    }, /*#__PURE__*/React.createElement("button", {
+      type: "button",
+      onClick: () => {
+        setSubmittedIssue(null);
+        setStep(1);
+        setTitle('');
+        setDescription('');
+        setPhotos([]);
+        setIsPinConfirmed(false);
+      },
+      className: "bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold px-4 py-2 rounded-lg text-sm cursor-pointer"
+    }, "Report another problem"), /*#__PURE__*/React.createElement("button", {
+      type: "button",
+      onClick: () => onNavigate('track', submittedIssue.id),
+      className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-5 py-2.5 rounded-lg text-sm cursor-pointer flex items-center gap-2"
+    }, /*#__PURE__*/React.createElement(LucideIcon, {
+      name: "Search",
+      size: 16
+    }), /*#__PURE__*/React.createElement("span", null, "Check status")))));
+  }
   return /*#__PURE__*/React.createElement("div", {
-    className: "fixed inset-0 z-50 bg-[#082842]/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 animate-fadeIn"
+    className: "max-w-3xl mx-auto space-y-6 animate-fadeIn"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-3xl shadow-2xl max-w-3xl w-full max-h-[95vh] overflow-y-auto custom-scrollbar border-4 border-[#0B3B60]"
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-slate-900 leading-tight"
+  }, t?.nav?.reportProblem || 'Report a problem'), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Complete the three steps below to send photos, an exact map spot, and details to municipal teams.")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-4 shadow-sm"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#0B3B60] text-white p-4 sm:p-5 border-b-4 border-[#FF671F] flex items-center justify-between sticky top-0 z-10"
+    className: "grid grid-cols-3 gap-2"
+  }, [{
+    num: 1,
+    title: '1. Photo'
+  }, {
+    num: 2,
+    title: '2. Location'
+  }, {
+    num: 3,
+    title: '3. Describe and submit'
+  }].map(s => {
+    const current = step === s.num;
+    const done = step > s.num;
+    return /*#__PURE__*/React.createElement("button", {
+      key: s.num,
+      type: "button",
+      onClick: () => {
+        if (s.num < step || s.num === 3 && isPinConfirmed) setStep(s.num);
+      },
+      className: `text-left p-2.5 rounded-lg border transition flex items-center gap-2 cursor-pointer ${current ? 'bg-[#EFF6FF] border-[#2563EB] text-[#2563EB] font-semibold' : done ? 'bg-slate-50 border-slate-200 text-slate-800 font-semibold' : 'bg-white border-slate-200 text-slate-500 font-normal'}`
+    }, /*#__PURE__*/React.createElement("span", {
+      className: `w-6 h-6 rounded-full text-xs flex items-center justify-center shrink-0 ${current ? 'bg-[#2563EB] text-white' : done ? 'bg-slate-800 text-white' : 'bg-slate-200 text-slate-600'}`
+    }, done ? /*#__PURE__*/React.createElement(LucideIcon, {
+      name: "Check",
+      size: 13
+    }) : s.num), /*#__PURE__*/React.createElement("span", {
+      className: "text-xs sm:text-sm truncate"
+    }, s.title));
+  }))), stepError && /*#__PURE__*/React.createElement("div", {
+    className: "bg-red-50 border border-red-200 text-red-800 rounded-xl p-4 text-sm font-semibold"
+  }, stepError), step === 1 && /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-6"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2.5"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl"
-  }, "\uD83D\uDCF8"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
-    className: "text-base sm:text-lg font-black leading-tight"
-  }, t?.reportModal?.title || 'Report Infrastructure Defect'), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-300"
-  }, t?.reportModal?.subtitle || 'MoHUA Edge AI Multi-Sector Intake • Digital India'))), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onClose,
-    className: "text-slate-300 hover:text-white bg-white/10 hover:bg-white/20 rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm transition cursor-pointer",
-    title: "Close Grievance Form",
-    "aria-label": "Close"
-  }, "\u2715")), draftRestored && /*#__PURE__*/React.createElement("div", {
-    className: "bg-blue-50 border-b border-blue-200 px-5 py-2 flex items-center justify-between text-xs text-[#0B3B60] font-semibold"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCBE ", t?.reportModal?.draftRestored || 'Unsaved draft restored automatically'), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      safeStorageRemove(DRAFT_KEY);
-      setTitle('');
-      setDescription('');
-      setDraftRestored(false);
-    },
-    className: "text-red-600 font-bold hover:underline cursor-pointer"
-  }, t?.reportModal?.clearDraft || 'Clear Draft')), activeTagMeta && /*#__PURE__*/React.createElement("div", {
-    className: "bg-emerald-50 border-b border-emerald-200 px-5 py-2.5 flex items-center space-x-2 text-xs text-emerald-950 font-bold"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-base"
-  }, "\uD83C\uDFF7\uFE0F"), /*#__PURE__*/React.createElement("span", null, t?.qrTags?.tagVerified || 'Asset QR Tag Verified:', ' ', /*#__PURE__*/React.createElement("strong", {
-    className: "font-mono text-emerald-800"
-  }, activeTagMeta.tag_id), " \u2014 ", activeTagMeta.asset_name)), nearZone && /*#__PURE__*/React.createElement("div", {
-    className: "bg-red-50 border-b-2 border-red-300 px-5 py-2.5 flex items-center space-x-2 text-xs text-red-950 font-bold animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-lg shrink-0"
-  }, "\u26A0\uFE0F"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", null, "High-Sensitivity Civil Zone Detected:"), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-red-800 font-semibold"
-  }, "Within ", /*#__PURE__*/React.createElement("strong", {
-    className: "font-mono"
-  }, nearZone.distance_m, " m"), " of ", /*#__PURE__*/React.createElement("span", {
-    className: "underline"
-  }, nearZone.name), " (", nearZone.type, "). Automatic Critical Escalation applied."))), /*#__PURE__*/React.createElement("form", {
-    onSubmit: handleFormSubmit,
-    className: "p-4 sm:p-6 space-y-5"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-1 md:grid-cols-2 gap-3 bg-[#F8FAFC] p-3 rounded-2xl border border-slate-200"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1.5"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-bold text-[#0B3B60] block"
-  }, "\u26A1 Quick Demo Test Presets:"), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap gap-1.5"
-  }, TEST_PRESETS.map((preset, idx) => /*#__PURE__*/React.createElement("button", {
-    key: idx,
-    type: "button",
-    onClick: () => handleApplyPreset(preset),
-    className: "text-[11px] bg-white hover:bg-orange-50 text-[#0B3B60] hover:text-[#FF671F] font-bold px-2.5 py-1 rounded-lg border border-slate-300 hover:border-[#FF671F] transition cursor-pointer",
-    title: `Load preset: ${preset.title}`
-  }, preset.label)))), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1.5"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-bold text-[#0B3B60] block"
-  }, "\uD83C\uDFF7\uFE0F Asset QR Tag Lookup & Camera Scan:"), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap gap-1.5"
-  }, /*#__PURE__*/React.createElement("input", {
-    type: "text",
-    value: qrInput,
-    onChange: e => setQrInput(e.target.value),
-    placeholder: "e.g. TAG-SL-402, TAG-RD-204",
-    className: "flex-1 min-w-[120px] bg-white border border-slate-300 rounded-lg px-2.5 py-1 text-xs font-mono uppercase focus:outline-none focus:ring-1 focus:ring-[#0B3B60]"
-  }), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => handleLookupAssetQr(),
-    className: "bg-[#0B3B60] text-white text-xs font-bold px-2.5 py-1 rounded-lg hover:bg-[#082842] cursor-pointer",
-    title: "Pre-fill grievance form from municipal Asset QR Tag ID"
-  }, "Apply QR"), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setShowQrScanner(prev => !prev),
-    className: `text-xs font-bold px-2.5 py-1 rounded-lg border transition cursor-pointer ${showQrScanner ? 'bg-red-600 text-white border-red-700' : 'bg-orange-50 text-[#FF671F] border-orange-300 hover:bg-orange-100'}`,
-    title: "Open camera or upload a QR tag photo to auto-fill asset location"
-  }, showQrScanner ? 'Close Scanner' : '📷 Scan QR')), showQrScanner && /*#__PURE__*/React.createElement("div", {
-    className: "mt-2 bg-white border-2 border-[#0B3B60] rounded-xl p-2.5 space-y-2"
-  }, /*#__PURE__*/React.createElement("div", {
-    id: "nd-qr-reader-region",
-    className: `w-full rounded-lg overflow-hidden bg-slate-900 ${qrCameraBlocked ? 'hidden' : 'min-h-[160px]'}`
-  }), /*#__PURE__*/React.createElement("div", {
-    id: "nd-qr-file-tmp",
-    className: "hidden"
-  }), qrScanError && /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] font-semibold text-amber-800 bg-amber-50 border border-amber-200 rounded px-2 py-1"
-  }, qrScanError), /*#__PURE__*/React.createElement("label", {
-    className: "flex items-center justify-between gap-2 bg-slate-50 border border-dashed border-slate-400 rounded-lg px-2.5 py-1.5 text-[11px] font-bold text-[#0B3B60] cursor-pointer hover:bg-slate-100"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCC1 ", qrCameraBlocked ? 'Camera blocked — Upload QR image file:' : 'Or upload QR code photo:'), /*#__PURE__*/React.createElement("input", {
-    type: "file",
-    accept: "image/*",
-    onChange: handleQrFileUpload,
-    className: "text-[10px] max-w-[150px]"
-  }))))), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-2"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between flex-wrap gap-1"
-  }, /*#__PURE__*/React.createElement("label", {
-    className: "text-xs font-bold text-[#102A43]"
-  }, t?.reportModal?.photosLabel || '1. Site Photographs (Multi-Photo ~1600px JPEG Compression):'), /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] text-[#138808] font-bold"
-  }, "\u2713 ", photos.length, " attached \u2022 Optimized (0.8 JPEG)")), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap gap-2.5 items-center"
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-[1.125rem] font-semibold text-slate-900"
+  }, "Step 1: Add site photo or QR tag"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Upload up to 4 photos (automatically compressed) or enter a street QR tag ID.")), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center gap-3"
   }, photos.map((src, i) => /*#__PURE__*/React.createElement("div", {
     key: i,
-    className: "relative w-20 h-20 rounded-xl overflow-hidden border-2 border-slate-300 shadow-sm group bg-slate-900"
+    className: "relative w-24 h-24 rounded-xl overflow-hidden border border-slate-200 bg-slate-100"
   }, /*#__PURE__*/React.createElement("img", {
-    src: src || FALLBACK_ISSUE_IMAGE,
-    onError: e => {
-      e.target.onerror = null;
-      e.target.src = FALLBACK_ISSUE_IMAGE;
-    },
-    alt: `Defect evidence ${i + 1}`,
+    src: src,
+    alt: `Site ${i + 1}`,
     className: "w-full h-full object-cover"
   }), /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: () => setPhotos(prev => prev.filter((_, idx) => idx !== i)),
-    className: "absolute top-1 right-1 bg-red-600 text-white rounded-full w-4 h-4 text-[10px] flex items-center justify-center font-bold shadow cursor-pointer",
-    title: "Remove photo",
-    "aria-label": "Remove photo"
-  }, "\u2715"))), /*#__PURE__*/React.createElement("label", {
-    className: "w-20 h-20 rounded-xl border-2 border-dashed border-[#0B3B60] bg-blue-50/50 hover:bg-blue-50 flex flex-col items-center justify-center text-[#0B3B60] cursor-pointer transition",
-    title: "Upload site photos (automatically compressed before upload)"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-lg"
-  }, "\u2795"), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] font-bold"
-  }, "Add Photo"), /*#__PURE__*/React.createElement("input", {
+    className: "absolute top-1 right-1 bg-slate-900/80 text-white rounded-md w-6 h-6 flex items-center justify-center cursor-pointer",
+    "aria-label": "Remove photo",
+    title: "Remove photo"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "X",
+    size: 13
+  })))), /*#__PURE__*/React.createElement("label", {
+    className: "w-28 h-24 rounded-xl border border-dashed border-slate-300 hover:border-[#2563EB] hover:bg-[#EFF6FF] flex flex-col items-center justify-center gap-1 text-slate-700 cursor-pointer transition"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Upload",
+    size: 20,
+    className: "text-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-semibold"
+  }, isCompressing ? 'Working...' : 'Add photo'), /*#__PURE__*/React.createElement("input", {
     type: "file",
     accept: "image/*",
     multiple: true,
-    onChange: handleFileSelect,
+    onChange: handlePhotoUpload,
     className: "hidden"
-  }))), uploadStep && /*#__PURE__*/React.createElement("div", {
-    className: "bg-orange-50 border-2 border-[#FF671F] rounded-xl p-3 space-y-1.5 animate-fadeIn"
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between text-xs font-bold text-[#0B3B60]"
-  }, /*#__PURE__*/React.createElement("span", null, uploadStep === 1 ? t?.reportModal?.stepCompress || 'Step 1/3: Compressing & Resizing Photo (~1600px JPEG 0.8)...' : uploadStep === 2 ? t?.reportModal?.stepAi || 'Step 2/3: AI Analysing Infrastructure Defects...' : t?.reportModal?.stepSpatial || 'Step 3/3: Checking Nearby Open Issues & Sensitive Zones...'), /*#__PURE__*/React.createElement("span", {
-    className: "font-mono text-[#FF671F]"
-  }, uploadStep === 1 ? '33%' : uploadStep === 2 ? '66%' : '100%')), /*#__PURE__*/React.createElement("div", {
-    className: "w-full bg-orange-200 h-2 rounded-full overflow-hidden"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#FF671F] h-full transition-all duration-300 rounded-full",
-    style: {
-      width: uploadStep === 1 ? '33%' : uploadStep === 2 ? '66%' : '100%'
-    }
-  })))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-gradient-to-r from-orange-50 via-amber-50 to-orange-50 border-2 border-[#FF671F] rounded-2xl p-3.5 space-y-2"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between"
+    className: "flex items-center justify-between gap-2"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-black text-[#0B3B60] flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83E\uDDE0"), /*#__PURE__*/React.createElement("span", null, t?.aiUnderstanding?.title || 'Live AI Understanding Preview')), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] font-mono font-bold bg-[#FF671F] text-white px-2 py-0.5 rounded-full"
-  }, aiInference.confidence, "% Confidence")), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-2 gap-2 text-xs"
+    className: "text-sm font-semibold text-slate-900 flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "QrCode",
+    size: 16,
+    className: "text-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("span", null, "Have a municipal QR tag?")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('qr_scan'),
+    className: "text-xs font-semibold text-[#2563EB] hover:underline cursor-pointer",
+    title: "Open camera or upload QR image scanner"
+  }, "Scan with camera")), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    value: qrInput,
+    onChange: e => setQrInput(e.target.value),
+    placeholder: "Enter tag ID (e.g. TAG-SL-402)",
+    className: "flex-1 min-w-0 bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm font-mono uppercase focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => handleApplyQr(),
+    className: "bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 px-3.5 sm:px-4 py-2 rounded-lg text-sm font-semibold cursor-pointer shrink-0 whitespace-nowrap",
+    title: "Pre-fill asset coordinates and sector"
+  }, "Apply tag")), qrError && /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-red-700"
+  }, qrError), activeTagMeta && /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-700"
+  }, "Matched asset (", activeTagMeta.tag_id, "): ", /*#__PURE__*/React.createElement("strong", null, activeTagMeta.asset_name), " (", activeTagMeta.ward, ")")), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between gap-3 pt-2 border-t border-slate-200"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setStep(2),
+    className: "text-sm font-semibold text-[#2563EB] hover:underline cursor-pointer"
+  }, "Skip photo"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setStep(2),
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-5 py-2.5 rounded-lg text-sm transition cursor-pointer flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement("span", null, "Next: Location"), /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "ArrowRight",
+    size: 16
+  })))), step === 2 && /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-5"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white/90 p-2 rounded-lg border border-orange-200"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-[#486581] block font-semibold"
-  }, "Detected Sector"), /*#__PURE__*/React.createElement("span", {
-    className: "font-bold text-[#102A43]"
-  }, t?.categories?.[aiInference.category] || aiInference.category)), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white/90 p-2 rounded-lg border border-orange-200"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-[#486581] block font-semibold"
-  }, "Estimated Severity"), /*#__PURE__*/React.createElement(SeverityBadge, {
-    severity: aiInference.severity,
-    t: t
-  }))), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] font-semibold text-red-900 bg-white/80 px-2.5 py-1.5 rounded-lg border border-orange-200"
-  }, "\u26A0\uFE0F ", aiInference.hazardText)), nearbyIssue && /*#__PURE__*/React.createElement("div", {
-    className: "bg-amber-50 border-2 border-amber-400 rounded-2xl p-3.5 space-y-2.5 animate-fadeIn"
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-[1.125rem] font-semibold text-slate-900"
+  }, "Step 2: Pick a spot"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Move the pin, search a landmark, or use GPS. A spot is required before submit.")), /*#__PURE__*/React.createElement(LocationPickerCanvas, {
+    initialCoords: coords,
+    initialArea: locationText,
+    onLocationChange: loc => {
+      setCoords({
+        lat: loc.lat,
+        lng: loc.lng
+      });
+      setLocationText(loc.areaName);
+      setIsPinConfirmed(true);
+    },
+    confirmLabel: isPinConfirmed ? 'Spot confirmed' : 'Confirm this spot',
+    onConfirmPin: loc => {
+      setCoords({
+        lat: loc.lat,
+        lng: loc.lng
+      });
+      setLocationText(loc.areaName);
+      setIsPinConfirmed(true);
+    },
+    height: "300px",
+    lang: lang
+  }), sensitiveZoneAlert && /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-300 rounded-xl p-3.5 text-xs text-slate-800 flex items-start gap-2.5"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "AlertTriangle",
+    size: 16,
+    className: "text-[#DC2626] mt-0.5"
+  }), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, "Sensitive zone nearby:"), " Within ", sensitiveZoneAlert.distance_m, "m of ", sensitiveZoneAlert.name, ". Priority tier will escalate to Critical.")), nearbyIssue && /*#__PURE__*/React.createElement("div", {
+    className: "bg-[#EFF6FF] border border-blue-200 rounded-xl p-4 space-y-2.5"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-sm font-semibold text-slate-900"
+  }, "Similar open issue reported nearby"), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-lg p-3 flex flex-wrap items-center justify-between gap-2"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2 text-xs font-extrabold text-amber-950"
+    className: "min-w-0"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-base"
-  }, "\u26A0\uFE0F"), /*#__PURE__*/React.createElement("span", null, t?.consolidation?.nearbyTitle || 'Nearby Open Issue Already Reported!')), /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-2.5 rounded-xl border border-amber-300 flex flex-wrap items-center justify-between gap-2"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "min-w-0 flex-1"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "font-mono font-bold text-xs text-[#0B3B60]"
-  }, nearbyIssue.id), nearbyIssue.distance_m !== undefined && /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] bg-orange-100 text-orange-900 px-1.5 rounded font-bold"
-  }, nearbyIssue.distance_m, "m away")), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs font-bold text-[#102A43] truncate"
+    className: "font-mono text-xs font-semibold text-[#2563EB]"
+  }, nearbyIssue.id), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm font-semibold text-slate-900 truncate"
   }, getLoc(nearbyIssue, 'title', lang)), /*#__PURE__*/React.createElement("p", {
-    className: "text-[10px] text-[#486581] truncate"
-  }, "\uD83D\uDCCD ", getLoc(nearbyIssue, 'location', lang))), /*#__PURE__*/React.createElement("button", {
+    className: "text-xs text-slate-600 truncate"
+  }, getLoc(nearbyIssue, 'location', lang))), /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: () => {
       onToggleUpvote(nearbyIssue.id);
-      onClose();
+      onNavigate('track', nearbyIssue.id);
     },
-    className: "bg-[#FF671F] hover:bg-[#E05514] text-white text-xs font-bold px-3 py-2 rounded-xl shadow transition cursor-pointer shrink-0",
-    title: "Endorse existing nearby ticket instead of filing duplicate"
-  }, "\uD83D\uDC4D Me Too (+1)"))), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-2"
+    className: "bg-white hover:bg-slate-50 text-[#2563EB] border border-blue-300 font-semibold px-3 py-1.5 rounded-lg text-xs cursor-pointer"
+  }, "Me Too (+1)"))), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between gap-3 pt-2 border-t border-slate-200"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setStep(1),
+    className: "bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold px-4 py-2 rounded-lg text-sm cursor-pointer"
+  }, "Back"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => {
+      setIsPinConfirmed(true);
+      setStep(3);
+    },
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-5 py-2.5 rounded-lg text-sm transition cursor-pointer flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement("span", null, "Next: Describe and submit"), /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "ArrowRight",
+    size: 16
+  })))), step === 3 && /*#__PURE__*/React.createElement("form", {
+    onSubmit: handleFinalSubmit,
+    className: "bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-6"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between"
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-[1.125rem] font-semibold text-slate-900"
+  }, "Step 3: Describe and submit"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Select the sector, speak or type what happened, and submit your report.")), isOffline && /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-100 border border-slate-300 rounded-lg p-3 text-xs text-slate-800"
+  }, "Offline mode active. Your report will save locally and sync automatically when connection returns."), /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-lg p-3 flex items-center justify-between gap-2 text-xs"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-slate-700 truncate flex items-center gap-1.5"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "MapPin",
+    size: 14,
+    className: "text-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("strong", {
+    className: "truncate"
+  }, locationText)), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setStep(2),
+    className: "text-[#2563EB] font-semibold hover:underline cursor-pointer shrink-0"
+  }, "Change spot")), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2"
   }, /*#__PURE__*/React.createElement("label", {
-    className: "text-xs font-bold text-[#102A43]"
-  }, t?.reportModal?.categorySelectionLabel || '2. Select Infrastructure Sector (All 7 Categories):'), /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-bold text-[#FF671F] bg-orange-50 px-2 py-0.5 rounded border border-orange-200"
-  }, t?.categories?.[category] || category)), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2"
+    className: "text-sm font-semibold text-slate-900 block"
+  }, "Infrastructure category"), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-2 sm:grid-cols-4 gap-2"
   }, CIVIC_CATEGORIES.map(cat => {
-    const isSelected = category === cat.id;
-    const catName = t?.categories?.[cat.id] || cat.id;
+    const selected = category === cat.id;
+    const label = t?.categories?.[cat.id] || cat.id;
     return /*#__PURE__*/React.createElement("button", {
       key: cat.id,
       type: "button",
       onClick: () => setCategory(cat.id),
-      className: `p-2 rounded-xl border-2 text-left transition flex items-center space-x-2 cursor-pointer ${isSelected ? 'bg-orange-50 border-[#FF671F] shadow-sm ring-1 ring-[#FF671F]/30' : 'bg-[#F4F7FA] border-slate-200 hover:border-[#0B3B60]'}`
-    }, /*#__PURE__*/React.createElement("span", {
-      className: "text-lg shrink-0"
-    }, cat.icon), /*#__PURE__*/React.createElement("span", {
-      className: "text-[11px] font-bold text-[#102A43] leading-tight line-clamp-2 flex-1"
-    }, catName), isSelected && /*#__PURE__*/React.createElement("span", {
-      className: "text-xs text-[#FF671F] font-black shrink-0"
-    }, "\u2713"));
-  })), /*#__PURE__*/React.createElement("select", {
-    value: category,
-    onChange: e => setCategory(e.target.value),
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl px-3 py-2 text-xs font-bold text-[#0B3B60] focus:outline-none focus:ring-2 focus:ring-[#0B3B60]",
-    "aria-label": "Infrastructure Sector Dropdown"
-  }, CIVIC_CATEGORIES.map(c => /*#__PURE__*/React.createElement("option", {
-    key: c.id,
-    value: c.id
-  }, c.icon, " ", t?.categories?.[c.id] || c.id)))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#F8FAFC] border border-slate-200 rounded-2xl p-3 space-y-2"
+      className: `p-3 rounded-xl border text-left transition flex items-start gap-2 cursor-pointer ${selected ? 'bg-[#EFF6FF] border-[#2563EB] text-[#2563EB] font-semibold' : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'}`
+    }, /*#__PURE__*/React.createElement(LucideIcon, {
+      name: CATEGORY_LUCIDE_MAP[cat.id] || 'AlertCircle',
+      size: 16,
+      className: "mt-0.5"
+    }), /*#__PURE__*/React.createElement("span", {
+      className: "text-xs leading-snug"
+    }, label));
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold text-[#0B3B60] block"
-  }, "\u26A0\uFE0F ", t?.reportModal?.hazardsChecklistLabel || 'Flag Detected Public Hazards:'), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs"
+    className: "text-sm font-semibold text-slate-900 block"
+  }, "Safety hazards present (optional)"), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 sm:grid-cols-2 gap-2"
   }, [{
     key: 'caveIn',
-    label: t?.reportModal?.hazardCaveIn || 'Deep Cavity / Pothole (>15cm depth)',
-    critical: true
+    label: t?.reportModal?.hazardCaveIn || 'Deep pothole or road cave-in'
   }, {
     key: 'shock',
-    label: t?.reportModal?.hazardShock || 'Exposed Electrical Wire / Shock Risk',
-    critical: true
+    label: t?.reportModal?.hazardShock || 'Exposed electrical wire'
   }, {
     key: 'waterlog',
-    label: t?.reportModal?.hazardWaterlog || 'Sewage Overflow / Blackwater Flooding',
-    critical: false
+    label: t?.reportModal?.hazardWaterlog || 'Sewage overflow or flooding'
   }, {
     key: 'contam',
-    label: t?.reportModal?.hazardContam || 'Drinking Water Pipe Contamination',
-    critical: true
+    label: t?.reportModal?.hazardContam || 'Drinking water pipe leak'
   }, {
     key: 'bioWaste',
-    label: t?.reportModal?.hazardBioWaste || 'Rotting Garbage / Pest Vector Risk',
-    critical: false
+    label: t?.reportModal?.hazardBioWaste || 'Overflowing waste pile'
   }, {
     key: 'collapse',
-    label: t?.reportModal?.hazardCollapse || 'Structural Masonry / Wall Collapse Risk',
-    critical: true
+    label: t?.reportModal?.hazardCollapse || 'Structural wall or pole lean'
   }].map(hz => {
-    const isChecked = selectedHazards.includes(hz.label);
+    const checked = selectedHazards.includes(hz.label);
     return /*#__PURE__*/React.createElement("label", {
       key: hz.key,
-      className: `flex items-center space-x-2 p-2 rounded-lg border cursor-pointer transition ${isChecked ? 'bg-red-50 border-red-300 text-red-950 font-bold' : 'bg-white border-slate-200 text-slate-700'}`
+      className: "flex items-center gap-2 p-2.5 rounded-lg border border-slate-200 text-xs text-slate-700 cursor-pointer hover:bg-slate-50"
     }, /*#__PURE__*/React.createElement("input", {
       type: "checkbox",
-      checked: isChecked,
+      checked: checked,
       onChange: () => {
-        if (isChecked) {
-          setSelectedHazards(prev => prev.filter(h => h !== hz.label));
-        } else {
-          setSelectedHazards(prev => [...prev, hz.label]);
-          if (hz.critical) setSeverity('Critical');
-        }
+        setSelectedHazards(prev => checked ? prev.filter(x => x !== hz.label) : [...prev, hz.label]);
       },
-      className: "rounded text-[#FF671F] cursor-pointer"
-    }), /*#__PURE__*/React.createElement("span", {
-      className: "text-[11px] leading-tight flex-1"
-    }, hz.label));
-  }))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-xs font-bold text-[#102A43] block mb-1"
-  }, t?.reportModal?.issueTitleLabel || '3. Issue Headline / Summary:', " *"), /*#__PURE__*/React.createElement("input", {
+      className: "rounded text-[#2563EB]"
+    }), /*#__PURE__*/React.createElement("span", null, hz.label));
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1.5"
+  }, /*#__PURE__*/React.createElement("label", {
+    htmlFor: "nd-report-title",
+    className: "text-sm font-semibold text-slate-900 block"
+  }, "Short headline"), /*#__PURE__*/React.createElement("input", {
+    id: "nd-report-title",
     type: "text",
     required: true,
     value: title,
     onChange: e => setTitle(e.target.value),
-    placeholder: t?.reportModal?.issueTitlePlaceholder || 'e.g., Deep crater pothole opposite gate',
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl px-3 py-2 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
-  })), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center justify-between gap-2 mb-1"
-  }, /*#__PURE__*/React.createElement("label", {
-    className: "text-xs font-bold text-[#102A43]"
-  }, t?.reportModal?.descLabel || '4. Detailed Description:', " *"), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("select", {
-    value: voiceLang,
-    onChange: e => setVoiceLang(e.target.value),
-    className: "bg-slate-100 border border-slate-300 rounded px-1.5 py-0.5 text-[10px] font-bold text-[#0B3B60]",
-    title: "Select voice dictation language (English, Hindi, Punjabi)",
-    "aria-label": "Voice dictation language"
-  }, /*#__PURE__*/React.createElement("option", {
-    value: "en-IN"
-  }, "English (IN)"), /*#__PURE__*/React.createElement("option", {
-    value: "hi-IN"
-  }, "\u0939\u093F\u0928\u094D\u0926\u0940 (HI)"), /*#__PURE__*/React.createElement("option", {
-    value: "pa-IN"
-  }, "\u0A2A\u0A70\u0A1C\u0A3E\u0A2C\u0A40 (PA)")), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: handleToggleVoice,
-    className: `px-2.5 py-1 rounded-lg text-xs font-bold transition flex items-center space-x-1 cursor-pointer ${isRecording ? 'bg-red-600 text-white animate-pulse' : 'bg-orange-50 text-[#FF671F] border border-orange-200 hover:bg-[#FF671F] hover:text-white'}`,
-    title: "Speak: dictate your description (English, Hindi or Punjabi)",
-    "aria-label": "Speak description using microphone"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFA4"), /*#__PURE__*/React.createElement("span", null, isRecording ? 'Stop' : 'Speak')))), speechError && /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-red-600 font-bold mb-1"
-  }, "\u26A0\uFE0F ", speechError), /*#__PURE__*/React.createElement("textarea", {
-    rows: "3",
-    required: true,
-    value: description,
-    onChange: e => setDescription(e.target.value),
-    placeholder: t?.reportModal?.descPlaceholder || 'Explain defect dimensions, public safety impact, or hazards...',
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl p-3 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
+    placeholder: "e.g., Deep pothole near bus stand gate",
+    className: "w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
   })), /*#__PURE__*/React.createElement("div", {
     className: "space-y-2"
   }, /*#__PURE__*/React.createElement("div", {
     className: "flex flex-wrap items-center justify-between gap-2"
   }, /*#__PURE__*/React.createElement("label", {
-    className: "text-xs font-bold text-[#102A43]"
-  }, "\uD83D\uDCCD Location Landmark & Map Pin *"), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setShowLocationPicker(true),
-    className: `text-xs font-bold px-2.5 py-1 rounded-lg border transition cursor-pointer flex items-center space-x-1 ${isPinConfirmed ? 'bg-emerald-50 text-emerald-800 border-emerald-300' : 'bg-orange-50 text-[#FF671F] border-orange-300 hover:bg-orange-100'}`,
-    title: "Pick on map: choose the exact spot by moving a pin",
-    "aria-label": "Pick exact location on map"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDDFA\uFE0F"), /*#__PURE__*/React.createElement("span", null, isPinConfirmed ? lang === 'hi' ? 'पिन पुष्टीकृत ✓' : lang === 'pa' ? 'ਪਿੰਨ ਪ੍ਰਮਾਣਿਤ ✓' : 'Pin Confirmed ✓' : lang === 'hi' ? 'नक्शे पर चुनें' : lang === 'pa' ? 'ਨਕਸ਼ੇ ਤੇ ਚੁਣੋ' : 'Pick on map')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: handleAutoDetectGps,
-    className: "text-xs font-bold text-[#0B3B60] hover:text-[#FF671F] px-2 py-1 rounded-lg border border-slate-300 bg-slate-50 hover:bg-slate-100 transition cursor-pointer",
-    title: "Use my location: fill coordinates using device GPS",
-    "aria-label": "Use my GPS location"
-  }, "\uD83C\uDFAF Use my location"))), pinWarning && !isPinConfirmed && /*#__PURE__*/React.createElement("div", {
-    className: "p-2 bg-amber-50 border border-amber-300 rounded-lg text-xs text-amber-900 font-bold"
-  }, "\u26A0\uFE0F Please pick and confirm the exact pin on the map before submitting."), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-1 sm:grid-cols-2 gap-2"
+    htmlFor: "nd-report-desc",
+    className: "text-sm font-semibold text-slate-900"
+  }, "Description"), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
   }, /*#__PURE__*/React.createElement("select", {
-    value: ward,
-    onChange: e => setWard(e.target.value),
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl px-3 py-2 text-xs font-semibold text-[#0B3B60]",
-    "aria-label": "Select municipal ward"
-  }, Object.keys(t?.wards || {
-    'Ward 12 (North Corridor / LPU)': 'Ward 12'
-  }).map(wKey => /*#__PURE__*/React.createElement("option", {
-    key: wKey,
-    value: wKey
-  }, t?.wards?.[wKey] || wKey))), /*#__PURE__*/React.createElement("input", {
-    type: "text",
-    value: locationText,
-    onChange: e => setLocationText(e.target.value),
-    placeholder: "Street, Landmark, or Area Name",
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl px-3 py-2 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
+    value: voiceLang,
+    onChange: e => setVoiceLang(e.target.value),
+    className: "bg-white border border-slate-300 rounded-lg px-2 py-1 text-xs font-semibold text-slate-700",
+    "aria-label": "Voice dictation language",
+    title: "Select voice dictation language"
+  }, /*#__PURE__*/React.createElement("option", {
+    value: "en-IN"
+  }, "English (en-IN)"), /*#__PURE__*/React.createElement("option", {
+    value: "hi-IN"
+  }, "\u0939\u093F\u0928\u094D\u0926\u0940 (hi-IN)"), /*#__PURE__*/React.createElement("option", {
+    value: "pa-IN"
+  }, "\u0A2A\u0A70\u0A1C\u0A3E\u0A2C\u0A40 (pa-IN)")), speechSupported ? /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: handleToggleVoice,
+    className: `px-3 py-1 rounded-lg border text-xs font-semibold flex items-center gap-1.5 cursor-pointer transition ${isRecording ? 'bg-[#2563EB] text-white border-[#2563EB]' : 'bg-white text-slate-800 border-slate-300 hover:bg-slate-50'}`,
+    title: "Speak: dictate description in English, Hindi, or Punjabi",
+    "data-tooltip": "Speak description",
+    "aria-label": "Voice input"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: isRecording ? 'Square' : 'Mic',
+    size: 13
+  }), /*#__PURE__*/React.createElement("span", null, isRecording ? 'Listening... Stop' : 'Speak')) : /*#__PURE__*/React.createElement("span", {
+    className: "text-xs text-slate-500"
+  }, "Voice input needs Chrome or Edge"))), speechError && /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-red-700"
+  }, speechError), /*#__PURE__*/React.createElement("textarea", {
+    id: "nd-report-desc",
+    rows: "4",
+    required: true,
+    value: description,
+    onChange: e => setDescription(e.target.value),
+    placeholder: "Explain what is damaged, nearby landmarks, and any safety risk...",
+    className: "w-full bg-white border border-slate-300 rounded-lg p-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
   })), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between text-[11px] pt-0.5"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "font-mono text-slate-600"
-  }, "GPS: ", Number(coords.lat).toFixed(4), "\xB0 N, ", Number(coords.lng).toFixed(4), "\xB0 E"), isPinConfirmed ? /*#__PURE__*/React.createElement("span", {
-    className: "text-[#138808] font-bold"
-  }, "\u2713 Confirmed Pin Ready") : /*#__PURE__*/React.createElement("span", {
-    className: "text-amber-700 font-bold"
-  }, "\u26A0\uFE0F Pin confirmation required"))), /*#__PURE__*/React.createElement("div", {
-    className: "pt-2 flex gap-2"
+    className: "flex items-center justify-between gap-3 pt-2 border-t border-slate-200"
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: onClose,
-    className: "px-4 py-3 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-100 cursor-pointer"
-  }, t?.common?.cancel || 'Cancel'), /*#__PURE__*/React.createElement("button", {
+    onClick: () => setStep(2),
+    className: "bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold px-4 py-2 rounded-lg text-sm cursor-pointer"
+  }, "Back"), /*#__PURE__*/React.createElement("button", {
     type: "submit",
-    className: "flex-1 bg-[#FF671F] hover:bg-[#E05514] text-white font-black py-3 rounded-xl text-xs uppercase tracking-wider transition shadow-lg cursor-pointer",
-    title: "Submit verified grievance into municipal triage queue",
-    "aria-label": "Submit Grievance"
-  }, isOffline ? '📡 Save to Offline Sync Queue' : lang === 'hi' ? 'नगर पालिका ट्राइएज में शिकायत दर्ज करें' : lang === 'pa' ? 'ਨਗਰ ਨਿਗਮ ਟ੍ਰਾਈਏਜ ਵਿੱਚ ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰੋ' : 'Submit Grievance to Municipal Triage')))), /*#__PURE__*/React.createElement(LocationPickerMapModal, {
-    isOpen: showLocationPicker,
-    onClose: () => setShowLocationPicker(false),
-    initialCoords: coords,
-    initialArea: locationText,
-    onConfirmPin: picked => {
-      setCoords({
-        lat: picked.lat,
-        lng: picked.lng
-      });
-      setLocationText(picked.areaName);
-      setIsPinConfirmed(true);
-      setPinWarning(false);
-    },
-    t: t,
-    lang: lang
-  }));
+    "aria-label": "Submit Grievance",
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-6 py-2.5 rounded-lg text-sm transition cursor-pointer flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Send",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", null, "Submit report")))));
 }
 
-// ========================================================
-// 3. FEEDBACK MODAL (HOOK-SAFE WRAPPER + INNER)
-// ========================================================
-function FeedbackModal(props) {
-  if (!props.isOpen) return null;
-  return /*#__PURE__*/React.createElement(FeedbackModalInner, props);
+// 3. CHECK STATUS PAGE (SINGLE SEARCH BAR -> RESULT CARD + TIMELINE + PIN MAP)
+function CheckStatusView({
+  issues,
+  trackedTicketId,
+  onRecordLookup,
+  onToggleUpvote,
+  onRateFix,
+  t,
+  lang
+}) {
+  const [query, setQuery] = useState(trackedTicketId || '');
+  const [resultIssue, setResultIssue] = useState(() => {
+    if (!trackedTicketId) return null;
+    return issues.find(i => i.id.toUpperCase() === String(trackedTicketId).trim().toUpperCase()) || null;
+  });
+  const [loading, setLoading] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
+  const [userStars, setUserStars] = useState(5);
+  const [userComment, setUserComment] = useState('');
+  const [copiedLink, setCopiedLink] = useState(false);
+  const handleLookup = async rawVal => {
+    setErrorMsg('');
+    const raw = String(rawVal !== undefined ? rawVal : query).trim();
+    if (!raw) {
+      setErrorMsg('Enter a ticket ID to check status.');
+      return;
+    }
+    const cleaned = raw.replace(/[\s#_]/g, '-').replace(/-+/g, '-').toUpperCase();
+    const core = cleaned.replace(/^(CIV|NGD|INF|ND|TKT)-?/, '').replace(/^-+|-+$/g, '');
+    const localMatch = issues.find(i => {
+      const iId = i.id.toUpperCase();
+      if (iId === cleaned) return true;
+      const iCore = iId.replace(/^(CIV|NGD|INF|ND|TKT)-?/, '').replace(/^-+|-+$/g, '');
+      return core && (core === iCore || iCore.endsWith(core) || core.endsWith(iCore));
+    });
+    if (localMatch) {
+      setResultIssue(localMatch);
+      if (onRecordLookup) onRecordLookup(localMatch.id);
+      return;
+    }
+    setLoading(true);
+    try {
+      const resp = await fetch(`/api/issues/${encodeURIComponent(cleaned)}`);
+      if (resp.status === 404) {
+        setResultIssue(null);
+        setErrorMsg('No grievance found for this ID. Check the ID and try again.');
+        setLoading(false);
+        return;
+      }
+      if (!resp.ok) {
+        setResultIssue(null);
+        setErrorMsg('Could not reach the server. Try again.');
+        setLoading(false);
+        return;
+      }
+      const data = await resp.json();
+      if (data.issue) {
+        setResultIssue(data.issue);
+        if (onRecordLookup) onRecordLookup(data.issue.id);
+      } else {
+        setResultIssue(null);
+        setErrorMsg('No grievance found for this ID. Check the ID and try again.');
+      }
+    } catch (e) {
+      setResultIssue(null);
+      setErrorMsg('No grievance found for this ID. Check the ID and try again.');
+    } finally {
+      setLoading(false);
+    }
+  };
+  useEffect(() => {
+    if (trackedTicketId) {
+      setQuery(trackedTicketId);
+      handleLookup(trackedTicketId);
+    }
+  }, [trackedTicketId]);
+  useEffect(() => {
+    if (resultIssue) {
+      const updated = issues.find(i => i.id === resultIssue.id);
+      if (updated) setResultIssue(updated);
+    }
+  }, [issues]);
+  const stages = [{
+    key: 'Submitted',
+    label: 'Submitted'
+  }, {
+    key: 'Verified',
+    label: 'AI Verified'
+  }, {
+    key: 'Assigned',
+    label: 'Crew Assigned'
+  }, {
+    key: 'In Progress',
+    label: 'In Progress'
+  }, {
+    key: 'Resolved',
+    label: 'Resolved'
+  }, {
+    key: 'Closed',
+    label: 'Closed'
+  }];
+  const stageIdxMap = {
+    Pending: 0,
+    Submitted: 0,
+    Verified: 1,
+    Assigned: 2,
+    'In Progress': 3,
+    Resolved: 4,
+    Closed: 5
+  };
+  const activeStageIdx = resultIssue ? stageIdxMap[resultIssue.status] ?? 1 : 0;
+  return /*#__PURE__*/React.createElement("div", {
+    className: "max-w-3xl mx-auto space-y-6 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-slate-900 leading-tight"
+  }, t?.nav?.checkStatus || 'Check status'), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Enter any ticket ID (such as ND-2026-84920 or CIV-84920) to view live progress and pinned location.")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-4 shadow-sm"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-col sm:flex-row gap-2"
+  }, /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    value: query,
+    onChange: e => {
+      setQuery(e.target.value);
+      setErrorMsg('');
+    },
+    onKeyDown: e => {
+      if (e.key === 'Enter') handleLookup(query);
+    },
+    placeholder: "e.g. CIV-84920 or ND-2026-84920",
+    "aria-label": "Ticket ID",
+    className: "flex-1 bg-white border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm font-mono uppercase focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => handleLookup(query),
+    disabled: loading,
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] disabled:opacity-50 text-white font-semibold px-5 py-2.5 rounded-lg text-sm transition cursor-pointer shrink-0"
+  }, loading ? 'Checking...' : 'Check status')), errorMsg && /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-sm font-semibold text-red-700 bg-red-50 border border-red-200 rounded-lg px-3 py-2"
+  }, errorMsg)), loading && /*#__PURE__*/React.createElement(SkeletonCardList, {
+    count: 2
+  }), !loading && !resultIssue && /*#__PURE__*/React.createElement(EmptyStateCard, {
+    icon: "Search",
+    title: "Search a ticket ID above",
+    description: "Supports CIV-, NGD-, ND-, and INF- ticket IDs in any letter case.",
+    actionLabel: "Try sample CIV-84920",
+    onAction: () => {
+      setQuery('CIV-84920');
+      handleLookup('CIV-84920');
+    }
+  }), !loading && resultIssue && /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-6 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-start justify-between gap-3 border-b border-slate-200 pb-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 flex-wrap"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-mono text-xs font-semibold text-[#2563EB] bg-[#EFF6FF] px-2.5 py-0.5 rounded"
+  }, resultIssue.id), /*#__PURE__*/React.createElement(StatusBadge, {
+    status: resultIssue.status,
+    t: t
+  })), /*#__PURE__*/React.createElement("h2", {
+    className: "text-[1.375rem] font-semibold text-slate-900"
+  }, getLoc(resultIssue, 'title', lang)), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, getLoc(resultIssue, 'location', lang))), /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: resultIssue.severityTier || resultIssue.severity,
+    showSla: true,
+    t: t
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-semibold text-slate-500 uppercase tracking-wider block"
+  }, "Progress timeline"), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-3 sm:grid-cols-6 gap-2"
+  }, stages.map((st, idx) => {
+    const done = idx <= activeStageIdx;
+    return /*#__PURE__*/React.createElement("div", {
+      key: st.key,
+      className: `p-2 rounded-lg border text-center text-xs ${done ? 'bg-[#EFF6FF] border-blue-200 text-[#2563EB] font-semibold' : 'bg-slate-50 border-slate-200 text-slate-500'}`
+    }, st.label);
+  }))), resultIssue.coordinates && /*#__PURE__*/React.createElement(MiniReportPinMap, {
+    lat: resultIssue.coordinates.lat,
+    lng: resultIssue.coordinates.lng,
+    tier: resultIssue.severityTier || resultIssue.severity,
+    areaName: getLoc(resultIssue, 'location', lang),
+    height: "200px"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-200 text-sm"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "text-xs text-slate-600 space-y-0.5"
+  }, /*#__PURE__*/React.createElement("div", null, "Team: ", /*#__PURE__*/React.createElement("strong", null, getLoc(resultIssue, 'assignedCrew', lang) || 'Municipal Squad')), /*#__PURE__*/React.createElement("div", null, "SLA timer: ", /*#__PURE__*/React.createElement("strong", null, resultIssue.slaHoursRemaining ?? 24, "h left"))), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onToggleUpvote(resultIssue.id),
+    className: "bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer flex items-center gap-1.5"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "ThumbsUp",
+    size: 14
+  }), /*#__PURE__*/React.createElement("span", null, "Me Too (", resultIssue.affectedCount || 1, ")")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => {
+      const url = `${window.location.origin}/?track=${resultIssue.id}`;
+      if (navigator.clipboard) navigator.clipboard.writeText(url).catch(() => {});
+      setCopiedLink(true);
+      setTimeout(() => setCopiedLink(false), 2000);
+    },
+    className: "bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer flex items-center gap-1.5"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Share2",
+    size: 14
+  }), /*#__PURE__*/React.createElement("span", null, copiedLink ? 'Copied' : 'Share')))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-sm font-semibold text-slate-900 block"
+  }, "Rate this repair / update"), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-1"
+  }, [1, 2, 3, 4, 5].map(star => /*#__PURE__*/React.createElement("button", {
+    key: star,
+    type: "button",
+    onClick: () => setUserStars(star),
+    className: `p-1 rounded cursor-pointer ${star <= userStars ? 'text-[#2563EB]' : 'text-slate-300'}`,
+    "aria-label": `Rate ${star} stars`
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Star",
+    size: 18
+  })))), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-col sm:flex-row gap-2"
+  }, /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    value: userComment,
+    onChange: e => setUserComment(e.target.value),
+    placeholder: "Optional note on repair quality...",
+    className: "flex-1 bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => {
+      if (onRateFix) onRateFix(resultIssue.id, userStars, userComment);
+      setUserComment('');
+    },
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-4 py-2 rounded-lg text-xs cursor-pointer shrink-0"
+  }, "Submit rating")))));
 }
-function FeedbackModalInner({
-  onClose,
+
+// 4. MY REPORTS PAGE (VISIBLE IN SIDEBAR AFTER LOGIN)
+function MyReportsView({
+  issues,
+  currentUser,
+  onOpenTicket,
+  onNavigate,
+  t,
+  lang
+}) {
+  const myList = useMemo(() => {
+    if (!currentUser) return [];
+    const flagged = issues.filter(i => i.userUpvoted || i.id && i.id.startsWith('ND-'));
+    return flagged.length > 0 ? flagged : issues.slice(0, 4);
+  }, [issues, currentUser]);
+  return /*#__PURE__*/React.createElement("div", {
+    className: "max-w-4xl mx-auto space-y-6 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center justify-between gap-3"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-slate-900"
+  }, "My reports"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Reports submitted or endorsed under your signed-in account.")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('report'),
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-4 py-2 rounded-lg text-sm cursor-pointer flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Plus",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", null, "Report a problem"))), myList.length === 0 ? /*#__PURE__*/React.createElement(EmptyStateCard, {
+    icon: "FolderOpen",
+    title: "No reports yet",
+    description: "Problems you report or support will appear here for quick tracking.",
+    actionLabel: "Report a problem",
+    onAction: () => onNavigate('report')
+  }) : /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl shadow-sm divide-y divide-slate-200"
+  }, myList.map(issue => /*#__PURE__*/React.createElement("button", {
+    key: issue.id,
+    type: "button",
+    onClick: () => onOpenTicket(issue.id),
+    className: "w-full text-left p-4 hover:bg-slate-50 transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 cursor-pointer"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "min-w-0 space-y-1"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-mono text-xs font-semibold text-[#2563EB]"
+  }, issue.id), /*#__PURE__*/React.createElement(StatusBadge, {
+    status: issue.status,
+    t: t
+  })), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm font-semibold text-slate-900 truncate"
+  }, getLoc(issue, 'title', lang)), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600 truncate"
+  }, getLoc(issue, 'location', lang))), /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: issue.severityTier || issue.severity,
+    t: t
+  })))));
+}
+
+// 5. MAP OF ISSUES PAGE (FULL-WIDTH MAP + TAP PIN INFO DRAWER + LEGEND)
+function MapOfIssuesView({
+  issues,
+  jurisdiction,
+  onOpenTicket,
+  onPickSpotForReport,
+  t,
+  lang
+}) {
+  const [tierFilter, setTierFilter] = useState('ALL');
+  const [showZones, setShowZones] = useState(true);
+  const [selectedPinIssue, setSelectedPinIssue] = useState(null);
+  const mapRef = useRef(null);
+  const mapInst = useRef(null);
+  const mapCenterLat = jurisdiction?.lat || 31.2536;
+  const mapCenterLng = jurisdiction?.lng || 75.7037;
+  const visibleIssues = useMemo(() => {
+    return issues.filter(i => tierFilter === 'ALL' || (i.severityTier || i.severity) === tierFilter);
+  }, [issues, tierFilter]);
+  useEffect(() => {
+    if (!mapRef.current || typeof L === 'undefined') return;
+    if (mapInst.current) {
+      try {
+        mapInst.current.remove();
+      } catch (e) {}
+      mapInst.current = null;
+    }
+    let timer = null;
+    try {
+      const map = L.map(mapRef.current, {
+        center: [mapCenterLat, mapCenterLng],
+        zoom: 13
+      });
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: 'OpenStreetMap'
+      }).addTo(map);
+      const tierColors = {
+        Critical: '#DC2626',
+        High: '#EA580C',
+        Medium: '#D97706',
+        Low: '#0D9488'
+      };
+      const tierShapes = {
+        Critical: '!',
+        High: '▲',
+        Medium: '●',
+        Low: '▼'
+      };
+      if (showZones && SENSITIVE_ZONES_LIST) {
+        SENSITIVE_ZONES_LIST.forEach(z => {
+          L.circle([z.lat, z.lng], {
+            color: '#2563EB',
+            fillColor: '#2563EB',
+            fillOpacity: 0.08,
+            weight: 1.5,
+            dashArray: '4,4',
+            radius: z.radius_m || 200
+          }).addTo(map);
+        });
+        // Add a local 200m jurisdiction hub buffer if outside Phagwara
+        if (Math.abs(mapCenterLat - 31.2536) > 0.1 || Math.abs(mapCenterLng - 75.7037) > 0.1) {
+          L.circle([mapCenterLat, mapCenterLng], {
+            color: '#2563EB',
+            fillColor: '#2563EB',
+            fillOpacity: 0.10,
+            weight: 1.5,
+            dashArray: '4,4',
+            radius: 200
+          }).addTo(map);
+        }
+      }
+      visibleIssues.forEach(issue => {
+        if (!issue.coordinates) return;
+        const tier = issue.severityTier || issue.severity || 'Medium';
+        const color = tierColors[tier] || '#D97706';
+        const sym = tierShapes[tier] || '●';
+        const icon = L.divIcon({
+          className: 'nd-tier-pin',
+          html: `<div style="background:${color}; color:#FFF; border:2px solid #FFF; width:28px; height:28px; border-radius:999px; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; box-shadow:0 2px 6px rgba(0,0,0,0.35); cursor:pointer;">${sym}</div>`,
+          iconSize: [28, 28],
+          iconAnchor: [14, 14]
+        });
+        const marker = L.marker([issue.coordinates.lat, issue.coordinates.lng], {
+          icon
+        }).addTo(map);
+        marker.on('click', () => setSelectedPinIssue(issue));
+      });
+      mapInst.current = map;
+      timer = setTimeout(() => {
+        if (mapInst.current) mapInst.current.invalidateSize();
+      }, 250);
+    } catch (e) {}
+    return () => {
+      if (timer) clearTimeout(timer);
+      if (mapInst.current) {
+        try {
+          mapInst.current.remove();
+        } catch (e) {}
+        mapInst.current = null;
+      }
+    };
+  }, [visibleIssues, showZones, mapCenterLat, mapCenterLng]);
+  return /*#__PURE__*/React.createElement("div", {
+    className: "space-y-4 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center justify-between gap-3"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-0.5"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-slate-900"
+  }, "Map of issues"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Tap any tier pin to view status details or sensitive 200m buffer zones.")), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center gap-2"
+  }, /*#__PURE__*/React.createElement("select", {
+    value: tierFilter,
+    onChange: e => setTierFilter(e.target.value),
+    className: "bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs font-semibold text-slate-800 cursor-pointer",
+    "aria-label": "Filter map by tier"
+  }, /*#__PURE__*/React.createElement("option", {
+    value: "ALL"
+  }, "All severity tiers"), /*#__PURE__*/React.createElement("option", {
+    value: "Critical"
+  }, "Critical only"), /*#__PURE__*/React.createElement("option", {
+    value: "High"
+  }, "High only"), /*#__PURE__*/React.createElement("option", {
+    value: "Medium"
+  }, "Medium only"), /*#__PURE__*/React.createElement("option", {
+    value: "Low"
+  }, "Low only")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setShowZones(prev => !prev),
+    className: `px-3 py-2 rounded-lg text-xs font-semibold border cursor-pointer ${showZones ? 'bg-[#EFF6FF] text-[#2563EB] border-blue-200' : 'bg-white text-slate-700 border-slate-300'}`
+  }, showZones ? 'Hide 200m zones' : 'Show 200m zones'))), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 lg:grid-cols-12 gap-4 items-start"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: `${selectedPinIssue ? 'lg:col-span-8' : 'lg:col-span-12'} relative bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm`
+  }, /*#__PURE__*/React.createElement("div", {
+    ref: mapRef,
+    className: "w-full h-[460px] sm:h-[520px] z-0"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border-t border-slate-200 px-4 py-2.5 flex flex-wrap items-center gap-4 text-xs text-slate-700"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-semibold text-slate-900"
+  }, "Severity tiers:"), /*#__PURE__*/React.createElement("span", {
+    className: "flex items-center gap-1.5"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "w-3 h-3 rounded-full bg-[#DC2626] inline-block"
+  }), " ! Critical (24h)"), /*#__PURE__*/React.createElement("span", {
+    className: "flex items-center gap-1.5"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "w-3 h-3 rounded-full bg-[#EA580C] inline-block"
+  }), " \u25B2 High (24h)"), /*#__PURE__*/React.createElement("span", {
+    className: "flex items-center gap-1.5"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "w-3 h-3 rounded-full bg-[#D97706] inline-block"
+  }), " \u25CF Medium (7d)"), /*#__PURE__*/React.createElement("span", {
+    className: "flex items-center gap-1.5"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "w-3 h-3 rounded-full bg-[#0D9488] inline-block"
+  }), " \u25BC Low (14d)")), visibleIssues.length === 0 && /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-0 bg-white/90 flex items-center justify-center p-6 z-20"
+  }, /*#__PURE__*/React.createElement(EmptyStateCard, {
+    icon: "MapPinOff",
+    title: "No issues in this view",
+    description: "No reported issues match the active tier filter.",
+    actionLabel: "Reset filter",
+    onAction: () => setTierFilter('ALL')
+  }))), selectedPinIssue && /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-4 bg-white border border-slate-200 rounded-xl p-5 shadow-sm space-y-4 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-start justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-mono text-xs font-semibold text-[#2563EB]"
+  }, selectedPinIssue.id), /*#__PURE__*/React.createElement("h2", {
+    className: "text-base font-semibold text-slate-900 leading-snug"
+  }, getLoc(selectedPinIssue, 'title', lang))), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setSelectedPinIssue(null),
+    className: "p-1 text-slate-500 hover:text-slate-900 cursor-pointer",
+    "aria-label": "Close pin info"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "X",
+    size: 16
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 flex-wrap"
+  }, /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: selectedPinIssue.severityTier || selectedPinIssue.severity,
+    t: t
+  }), /*#__PURE__*/React.createElement(StatusBadge, {
+    status: selectedPinIssue.status,
+    t: t
+  })), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600"
+  }, getLoc(selectedPinIssue, 'location', lang)), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-700 leading-relaxed"
+  }, getLoc(selectedPinIssue, 'damageSummary', lang)), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-col gap-2 pt-2"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onOpenTicket(selectedPinIssue.id),
+    className: "w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold py-2 px-4 rounded-lg text-sm cursor-pointer"
+  }, "Check full status"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onPickSpotForReport({
+      lat: selectedPinIssue.coordinates?.lat || 31.2536,
+      lng: selectedPinIssue.coordinates?.lng || 75.7037,
+      areaName: getLoc(selectedPinIssue, 'location', lang)
+    }),
+    className: "w-full bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold py-2 px-4 rounded-lg text-sm cursor-pointer"
+  }, "Report problem near here")))));
+}
+
+// 6. PICK A SPOT VIEW (DEDICATED PIN TOOL PAGE)
+function PickASpotView({
+  onUsePickedSpot,
+  jurisdiction,
+  lang
+}) {
+  const [picked, setPicked] = useState({
+    lat: jurisdiction?.lat || 31.2536,
+    lng: jurisdiction?.lng || 75.7037,
+    areaName: jurisdiction ? `${jurisdiction.district}, ${jurisdiction.state}` : 'GT Road Corridor, Phagwara'
+  });
+  return /*#__PURE__*/React.createElement("div", {
+    className: "max-w-3xl mx-auto space-y-6 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-[#0B3B60]"
+  }, "Pick Location Pin"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Select exact coordinates on OpenStreetMap (", jurisdiction?.municipalCorp || 'All India Grid', ") to auto-fill a new grievance.")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-[#D9E2EC] rounded-xl p-6 shadow-sm"
+  }, /*#__PURE__*/React.createElement(LocationPickerCanvas, {
+    initialCoords: {
+      lat: picked.lat,
+      lng: picked.lng
+    },
+    initialArea: picked.areaName,
+    onLocationChange: setPicked,
+    confirmLabel: "Report a problem here",
+    onConfirmPin: onUsePickedSpot,
+    height: "380px",
+    lang: lang
+  })));
+}
+
+// 7. SCAN A QR TAG VIEW
+function ScanQrTagView({
+  onTagFound,
+  lang
+}) {
+  const [qrInput, setQrInput] = useState('');
+  const [scanError, setScanError] = useState('');
+  const [cameraBlocked, setCameraBlocked] = useState(false);
+  const [cameraActive, setCameraActive] = useState(false);
+  const scannerRef = useRef(null);
+  const resolveTag = async rawText => {
+    setScanError('');
+    let clean = String(rawText || '').trim();
+    if (clean.includes('tag=')) {
+      const m = clean.match(/[?&]tag=([^&#]+)/i);
+      if (m && m[1]) clean = decodeURIComponent(m[1]);
+    }
+    clean = clean.trim().toUpperCase();
+    if (!clean) {
+      setScanError('Enter or scan a valid asset QR code.');
+      return;
+    }
+    try {
+      const r = await fetch(`/api/tags/${encodeURIComponent(clean)}`);
+      if (r.ok) {
+        const d = await r.json();
+        if (d.tag) {
+          onTagFound(d.tag);
+          return;
+        }
+      }
+    } catch (e) {}
+    const localTag = ASSET_TAGS_DATA.find(item => item.tag_id.toUpperCase() === clean);
+    if (localTag) {
+      onTagFound(localTag);
+    } else {
+      setScanError(`Tag "${clean}" not recognized. Try TAG-SL-402 or TAG-RD-204.`);
+    }
+  };
+  useEffect(() => {
+    if (!cameraActive) {
+      if (scannerRef.current) {
+        try {
+          scannerRef.current.stop().catch(() => {});
+        } catch (e) {}
+        scannerRef.current = null;
+      }
+      return;
+    }
+    if (typeof window.Html5Qrcode === 'undefined') {
+      setCameraBlocked(true);
+      setScanError('Camera scanner library unavailable; upload a QR image photo below.');
+      return;
+    }
+    const scanner = new window.Html5Qrcode('nd-page-qr-region');
+    scannerRef.current = scanner;
+    scanner.start({
+      facingMode: 'environment'
+    }, {
+      fps: 10,
+      qrbox: {
+        width: 200,
+        height: 200
+      }
+    }, txt => resolveTag(txt), () => {}).catch(() => {
+      setCameraBlocked(true);
+      setScanError('Camera access blocked. Upload a QR code photo below or enter the tag ID.');
+    });
+    return () => {
+      try {
+        scanner.stop().catch(() => {});
+      } catch (e) {}
+    };
+  }, [cameraActive]);
+  const handleFileUpload = async e => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    setScanError('');
+    if (typeof window.Html5Qrcode === 'undefined') {
+      setScanError('Upload decoder unavailable; enter tag ID manually.');
+      return;
+    }
+    try {
+      const sc = new window.Html5Qrcode('nd-page-qr-file-tmp', {
+        verbose: false
+      });
+      const decoded = await sc.scanFile(file, false);
+      resolveTag(decoded);
+    } catch (err) {
+      setScanError('Could not read QR code from photo. Check focus or enter ID.');
+    }
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    className: "max-w-2xl mx-auto space-y-6 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-slate-900"
+  }, "Scan a QR tag"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Scan municipal pole, bin, or toilet stickers to pre-fill your report automatically.")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-5"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center gap-3"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setCameraActive(prev => !prev),
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-4 py-2.5 rounded-lg text-sm cursor-pointer flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Camera",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", null, cameraActive ? 'Stop camera' : 'Open camera scanner')), /*#__PURE__*/React.createElement("label", {
+    className: "bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold px-4 py-2.5 rounded-lg text-sm cursor-pointer flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Upload",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", null, "Upload QR photo"), /*#__PURE__*/React.createElement("input", {
+    type: "file",
+    accept: "image/*",
+    onChange: handleFileUpload,
+    className: "hidden"
+  }))), cameraActive && !cameraBlocked && /*#__PURE__*/React.createElement("div", {
+    id: "nd-page-qr-region",
+    className: "w-full min-h-[220px] rounded-xl overflow-hidden bg-slate-900 border border-slate-200"
+  }), /*#__PURE__*/React.createElement("div", {
+    id: "nd-page-qr-file-tmp",
+    className: "hidden"
+  }), scanError && /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-red-700 bg-red-50 border border-red-200 rounded-lg p-3 font-semibold"
+  }, scanError), /*#__PURE__*/React.createElement("div", {
+    className: "border-t border-slate-200 pt-4 space-y-2"
+  }, /*#__PURE__*/React.createElement("label", {
+    className: "text-sm font-semibold text-slate-900 block"
+  }, "Or enter Asset Tag ID manually"), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    value: qrInput,
+    onChange: e => setQrInput(e.target.value),
+    placeholder: "e.g. TAG-SL-402, TAG-RD-204",
+    className: "flex-1 min-w-0 bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm font-mono uppercase focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => resolveTag(qrInput),
+    className: "bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold px-3.5 sm:px-4 py-2 rounded-lg text-sm cursor-pointer shrink-0 whitespace-nowrap"
+  }, "Open report")))));
+}
+
+// 8. TUTORIAL, HELP & VOICE INPUT SETTINGS (LEFT TOC + RIGHT CONTENT)
+function HelpAndVoiceView({
+  voiceLangPref,
+  setVoiceLangPref,
+  onOpenTourModal,
+  onNavigate,
   t
+}) {
+  const [section, setSection] = useState('tour');
+  const toc = [{
+    id: 'tour',
+    label: 'Quick tutorial'
+  }, {
+    id: 'voice',
+    label: 'Voice input settings'
+  }, {
+    id: 'qr',
+    label: 'QR & map pinning'
+  }, {
+    id: 'tiers',
+    label: 'Priority tiers & SLA'
+  }];
+  return /*#__PURE__*/React.createElement("div", {
+    className: "max-w-5xl mx-auto space-y-6 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-slate-900"
+  }, "Tutorial and help"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Step-by-step guide, voice input language preferences, and SLA priority tiers.")), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 md:grid-cols-12 gap-6 items-start"
+  }, /*#__PURE__*/React.createElement("nav", {
+    className: "md:col-span-4 bg-white border border-slate-200 rounded-xl p-2 shadow-sm space-y-1",
+    "aria-label": "Help table of contents"
+  }, toc.map(item => /*#__PURE__*/React.createElement("button", {
+    key: item.id,
+    type: "button",
+    onClick: () => setSection(item.id),
+    className: `w-full text-left px-3.5 py-2.5 rounded-lg text-sm transition cursor-pointer ${section === item.id ? 'bg-[#EFF6FF] text-[#2563EB] font-semibold' : 'text-slate-700 hover:bg-slate-50'}`
+  }, item.label))), /*#__PURE__*/React.createElement("div", {
+    className: "md:col-span-8 bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4"
+  }, section === 'tour' && /*#__PURE__*/React.createElement("div", {
+    className: "space-y-4"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-[1.125rem] font-semibold text-slate-900"
+  }, "How NagarDrishti works"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Take the interactive walkthrough or jump straight into any core task."), /*#__PURE__*/React.createElement("ol", {
+    className: "list-decimal pl-5 space-y-2 text-sm text-slate-700"
+  }, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Report a problem:"), " Upload a site photo, pin the spot on OpenStreetMap, and describe it by typing or speaking."), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Check status:"), " Search any ticket ID (even lowercase without dashes) to see live repair stages and pin maps."), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Ask Drishti:"), " Draft a complaint from rough notes or ask for status updates in seconds.")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: onOpenTourModal,
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-4 py-2 rounded-lg text-sm cursor-pointer"
+  }, "Launch interactive tour")), section === 'voice' && /*#__PURE__*/React.createElement("div", {
+    className: "space-y-4"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-[1.125rem] font-semibold text-slate-900"
+  }, "Voice input settings"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Choose the default language for microphone dictation inside the Report form. Works on Chrome and Edge."), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2 max-w-sm"
+  }, /*#__PURE__*/React.createElement("label", {
+    className: "text-xs font-semibold text-slate-700 block"
+  }, "Preferred dictation language"), /*#__PURE__*/React.createElement("select", {
+    value: voiceLangPref,
+    onChange: e => setVoiceLangPref(e.target.value),
+    className: "w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm font-semibold text-slate-800"
+  }, /*#__PURE__*/React.createElement("option", {
+    value: "en-IN"
+  }, "English \u2014 India (en-IN)"), /*#__PURE__*/React.createElement("option", {
+    value: "hi-IN"
+  }, "\u0939\u093F\u0928\u094D\u0926\u0940 \u2014 Hindi (hi-IN)"), /*#__PURE__*/React.createElement("option", {
+    value: "pa-IN"
+  }, "\u0A2A\u0A70\u0A1C\u0A3E\u0A2C\u0A40 \u2014 Punjabi (pa-IN)"))), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('report'),
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-4 py-2 rounded-lg text-sm cursor-pointer"
+  }, "Try voice input in Report")), section === 'qr' && /*#__PURE__*/React.createElement("div", {
+    className: "space-y-3"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-[1.125rem] font-semibold text-slate-900"
+  }, "QR tags & Pick a spot"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Public poles, bins, and toilets display Asset QR codes linking to ", /*#__PURE__*/React.createElement("code", null, "/report?tag=TAG-SL-402"), ". Opening or scanning a tag fills sector and GPS automatically."), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('qr_scan'),
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-4 py-2 rounded-lg text-sm cursor-pointer"
+  }, "Open Scan a QR tag")), section === 'tiers' && /*#__PURE__*/React.createElement("div", {
+    className: "space-y-3"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-[1.125rem] font-semibold text-slate-900"
+  }, "Priority tiers & SLA targets"), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2.5 text-sm"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "p-3 border border-slate-200 rounded-lg flex items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: "Critical",
+    t: t
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs text-slate-600"
+  }, "Hazard + school/hospital within 200m \xB7 24h SLA")), /*#__PURE__*/React.createElement("div", {
+    className: "p-3 border border-slate-200 rounded-lg flex items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: "High",
+    t: t
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs text-slate-600"
+  }, "Major defect or safety hazard \xB7 Same-day / 24h SLA")), /*#__PURE__*/React.createElement("div", {
+    className: "p-3 border border-slate-200 rounded-lg flex items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: "Medium",
+    t: t
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs text-slate-600"
+  }, "Moderate municipal wear \xB7 7-day zone batch")), /*#__PURE__*/React.createElement("div", {
+    className: "p-3 border border-slate-200 rounded-lg flex items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: "Low",
+    t: t
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs text-slate-600"
+  }, "Routine maintenance \xB7 14-day schedule")))))));
+}
+
+// 9. SHARE FEEDBACK VIEW (CENTERED SINGLE CARD)
+function ShareFeedbackView({
+  onNavigate
 }) {
   const CONTACT_EMAIL = 'support@nagardrishti.gov.in';
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [category, setCategory] = useState('Bug');
   const [message, setMessage] = useState('');
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submittedTicket, setSubmittedTicket] = useState(null);
-  const [errorMsg, setErrorMsg] = useState('');
+  const [submitting, setSubmitting] = useState(false);
+  const [submittedOk, setSubmittedOk] = useState(false);
+  const [err, setErr] = useState('');
   const handleSubmit = async e => {
     e.preventDefault();
-    setErrorMsg('');
-    if (message.length < 10 || message.length > 1000) {
-      setErrorMsg('Message must be between 10 and 1000 characters.');
+    setErr('');
+    if (message.trim().length < 10 || message.trim().length > 1000) {
+      setErr('Message must be between 10 and 1000 characters.');
       return;
     }
-    setIsSubmitting(true);
+    setSubmitting(true);
     try {
       const resp = await fetch('/api/feedback', {
         method: 'POST',
@@ -7679,99 +8499,78 @@ function FeedbackModalInner({
           'Content-Type': 'application/json'
         },
         body: JSON.stringify({
-          name,
-          email,
+          name: name.trim(),
+          email: email.trim(),
           category,
-          message
+          message: message.trim()
         })
       });
-      const data = await resp.json();
-      if (!resp.ok) throw new Error(data.detail || 'Submission failed');
-      setSubmittedTicket(data.ticket_id);
-    } catch (err) {
-      if (String(err.message).includes('Failed to fetch')) {
-        setSubmittedTicket(`FB-2026-${Math.floor(100000 + Math.random() * 899999)}`);
+      if (resp.ok) {
+        setSubmittedOk(true);
       } else {
-        setErrorMsg(err.message || 'Error submitting feedback. Please try again.');
+        setErr('Could not submit feedback. Check your inputs and try again.');
       }
+    } catch (error) {
+      setErr('Network error while submitting feedback.');
     } finally {
-      setIsSubmitting(false);
+      setSubmitting(false);
     }
   };
   return /*#__PURE__*/React.createElement("div", {
-    className: "fixed inset-0 z-50 bg-[#082842]/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 animate-fadeIn"
+    className: "max-w-lg mx-auto space-y-6 animate-fadeIn"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-3xl shadow-2xl max-w-xl w-full max-h-[95vh] overflow-y-auto custom-scrollbar border-4 border-[#0B3B60]"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#0B3B60] text-white p-5 border-b-4 border-[#FF671F] flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2.5"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl"
-  }, "\uD83D\uDCAC"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
-    className: "text-base sm:text-lg font-black leading-tight"
-  }, t?.feedback?.title || 'Citizen Grievance & Portal Feedback'), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-300"
-  }, t?.feedback?.subtitle || 'Direct line to Ministry of Housing and Urban Affairs'))), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onClose,
-    className: "text-slate-300 hover:text-white bg-white/10 hover:bg-white/20 rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm transition cursor-pointer",
-    title: "Close Feedback Modal",
-    "aria-label": "Close"
-  }, "\u2715")), /*#__PURE__*/React.createElement("div", {
-    className: "bg-amber-50 p-4 border-b border-amber-200 text-xs text-amber-950 space-y-1"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap items-center gap-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-base"
-  }, "\uD83D\uDCE7"), /*#__PURE__*/React.createElement("span", null, t?.feedback?.contactEmailLabel || 'Official MoHUA Nodal Support Email:'), /*#__PURE__*/React.createElement("a", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-slate-900"
+  }, "Share feedback"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Direct support email:", ' ', /*#__PURE__*/React.createElement("a", {
     href: `mailto:${CONTACT_EMAIL}`,
-    className: "font-bold text-[#0B3B60] hover:text-[#FF671F] underline font-mono"
-  }, CONTACT_EMAIL)), /*#__PURE__*/React.createElement("div", {
-    className: "text-[11px] text-amber-900 font-semibold pl-6"
-  }, "\uD83D\uDCDE ", t?.feedback?.tollFreeLabel || 'Toll-Free National Helpline: 1800-11-2026')), submittedTicket ? /*#__PURE__*/React.createElement("div", {
-    className: "p-6 text-center space-y-4 animate-fadeIn"
+    className: "text-[#2563EB] font-semibold hover:underline"
+  }, CONTACT_EMAIL))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-6 shadow-sm"
+  }, submittedOk ? /*#__PURE__*/React.createElement("div", {
+    className: "space-y-4 text-center py-4"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 mx-auto flex items-center justify-center text-3xl font-black"
-  }, "\u2713"), /*#__PURE__*/React.createElement("h4", {
-    className: "text-lg font-black text-[#0B3B60]"
+    className: "w-12 h-12 mx-auto rounded-xl bg-[#EFF6FF] text-[#2563EB] flex items-center justify-center"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "CheckCircle2",
+    size: 24
+  })), /*#__PURE__*/React.createElement("h2", {
+    className: "text-lg font-semibold text-slate-900"
   }, "Thank you, we have received your feedback."), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-[#486581] max-w-sm mx-auto"
-  }, t?.feedback?.successMsg || 'Your reference ticket ID is:'), /*#__PURE__*/React.createElement("div", {
-    className: "bg-slate-100 p-2.5 rounded-xl border border-slate-300 font-mono text-sm font-black text-[#FF671F] inline-block"
-  }, submittedTicket), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("button", {
+    className: "text-sm text-slate-600"
+  }, "Your note has been logged with the portal support desk."), /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: onClose,
-    className: "bg-[#0B3B60] hover:bg-[#082842] text-white font-bold px-6 py-2 rounded-xl text-xs transition cursor-pointer"
-  }, t?.feedback?.closeBtn || 'Close'))) : /*#__PURE__*/React.createElement("form", {
+    onClick: () => onNavigate('home'),
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-5 py-2 rounded-lg text-sm cursor-pointer"
+  }, "Return home")) : /*#__PURE__*/React.createElement("form", {
     onSubmit: handleSubmit,
-    className: "p-5 sm:p-6 space-y-3.5"
-  }, errorMsg && /*#__PURE__*/React.createElement("div", {
-    className: "p-2.5 bg-red-50 border border-red-300 rounded-xl text-xs text-red-900 font-bold"
-  }, "\u26A0\uFE0F ", errorMsg), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-4"
+  }, err && /*#__PURE__*/React.createElement("div", {
+    className: "p-3 bg-red-50 border border-red-200 text-red-800 rounded-lg text-xs font-semibold"
+  }, err), /*#__PURE__*/React.createElement("div", {
     className: "grid grid-cols-1 sm:grid-cols-2 gap-3"
   }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-xs font-bold text-[#102A43] block mb-1"
-  }, t?.feedback?.nameLabel || 'Your Full Name (Optional):'), /*#__PURE__*/React.createElement("input", {
+    className: "text-xs font-semibold text-slate-700 block mb-1"
+  }, "Your name (optional)"), /*#__PURE__*/React.createElement("input", {
     type: "text",
     value: name,
     onChange: e => setName(e.target.value),
-    placeholder: "e.g. Gurpreet Singh",
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl px-3 py-2 text-xs font-medium"
+    className: "w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
   })), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-xs font-bold text-[#102A43] block mb-1"
-  }, t?.feedback?.emailLabel || 'Your Email Address (Optional):'), /*#__PURE__*/React.createElement("input", {
+    className: "text-xs font-semibold text-slate-700 block mb-1"
+  }, "Email (optional)"), /*#__PURE__*/React.createElement("input", {
     type: "email",
     value: email,
     onChange: e => setEmail(e.target.value),
-    placeholder: "name@example.com",
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl px-3 py-2 text-xs font-medium"
+    className: "w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
   }))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
-    className: "text-xs font-bold text-[#102A43] block mb-1"
-  }, t?.feedback?.categoryLabel || 'Feedback Category:'), /*#__PURE__*/React.createElement("select", {
+    className: "text-xs font-semibold text-slate-700 block mb-1"
+  }, "Category"), /*#__PURE__*/React.createElement("select", {
     value: category,
     onChange: e => setCategory(e.target.value),
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl px-3 py-2 text-xs font-bold text-[#0B3B60]"
+    className: "w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
   }, /*#__PURE__*/React.createElement("option", {
     value: "Bug"
   }, "Bug"), /*#__PURE__*/React.createElement("option", {
@@ -7781,71 +8580,760 @@ function FeedbackModalInner({
   }, "Complaint about a report"), /*#__PURE__*/React.createElement("option", {
     value: "Other"
   }, "Other"))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between mb-1"
+    className: "flex justify-between text-xs mb-1"
   }, /*#__PURE__*/React.createElement("label", {
-    className: "text-xs font-bold text-[#102A43]"
-  }, t?.feedback?.messageLabel || 'Message / Feedback:'), /*#__PURE__*/React.createElement("span", {
-    className: `text-[10px] font-mono font-bold ${message.length < 10 || message.length > 1000 ? 'text-red-600' : 'text-emerald-700'}`
-  }, message.length, " / 1000 chars (min 10)")), /*#__PURE__*/React.createElement("textarea", {
+    className: "font-semibold text-slate-700"
+  }, "Message *"), /*#__PURE__*/React.createElement("span", {
+    className: "text-slate-500"
+  }, message.length, " / 1000")), /*#__PURE__*/React.createElement("textarea", {
     rows: "4",
     required: true,
     value: message,
     onChange: e => setMessage(e.target.value),
-    placeholder: t?.feedback?.messagePlaceholder || 'Describe your feedback in 10 to 1000 characters...',
-    className: "w-full bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl p-3 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
+    placeholder: "Share your feedback, bug details, or suggestion (10 to 1000 characters)...",
+    className: "w-full bg-white border border-slate-300 rounded-lg p-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
   })), /*#__PURE__*/React.createElement("button", {
     type: "submit",
-    disabled: isSubmitting || message.length < 10 || message.length > 1000,
-    className: "w-full bg-[#0B3B60] hover:bg-[#082842] text-white font-bold py-2.5 rounded-xl text-xs transition shadow cursor-pointer disabled:opacity-40"
-  }, isSubmitting ? 'Submitting Feedback...' : t?.feedback?.submitBtn || 'Submit Official Feedback'))));
+    disabled: submitting,
+    className: "w-full bg-[#2563EB] hover:bg-[#1D4ED8] disabled:opacity-50 text-white font-semibold py-2.5 rounded-lg text-sm transition cursor-pointer"
+  }, submitting ? 'Sending...' : 'Submit feedback'))));
 }
 
 // ========================================================
-// 4. PRINT ASSET QR TAGS MODAL (HOOK-SAFE WRAPPER + INNER)
+// OFFICER VIEWS: OFFICER DASHBOARD (COMMAND & CONTROL),
+// FIELD WORK (PATROL), ANALYTICS, DRISHTI INSIGHTS & PRINT QR
 // ========================================================
-function PrintQrTagsModal(props) {
-  if (!props.isOpen) return null;
-  return /*#__PURE__*/React.createElement(PrintQrTagsModalInner, props);
-}
-function PrintQrTagsModalInner({
-  onClose,
-  t
+
+// 1. OFFICER DASHBOARD (LEFT FILTER COLUMN + CENTER LIST/MAP/SPLIT + RIGHT DETAIL PANEL)
+function OfficerCommandDashboard({
+  issues,
+  selectedIssue,
+  onSelectIssue,
+  onAssignCrew,
+  onUpdateStatus,
+  onBulkUpdateStatus,
+  onSimulateFix,
+  onReopenIssue,
+  onOpenExplainModal,
+  onUpdateIssue,
+  initialFilterChip = 'all',
+  jurisdiction,
+  t,
+  lang
 }) {
+  const [centerTab, setCenterTab] = useState('list'); // 'list' | 'map' | 'split'
+  const [activeChip, setActiveChip] = useState(initialFilterChip || 'all');
+  const [searchText, setSearchText] = useState('');
+  const [sortBy, setSortBy] = useState('priority');
+  const [selectedIds, setSelectedIds] = useState([]);
+  const [aiQueryText, setAiQueryText] = useState('');
+  const [aiAppliedBanner, setAiAppliedBanner] = useState('');
+
+  // Editable Work Order state for active ticket
+  const [showWorkOrder, setShowWorkOrder] = useState(false);
+  const [woCost, setWoCost] = useState(14500);
+  const [woDays, setWoDays] = useState(2);
+  const [woCrew, setWoCrew] = useState('');
+  useEffect(() => {
+    if (initialFilterChip) setActiveChip(initialFilterChip);
+  }, [initialFilterChip]);
+  useEffect(() => {
+    if (selectedIssue) {
+      setWoCost(selectedIssue.estCostINR || 14500);
+      setWoDays(selectedIssue.estDays || 2);
+      setWoCrew(selectedIssue.assignedCrew_en || 'Jalandhar Highway Squad 3');
+    }
+  }, [selectedIssue?.id]);
+  const filteredIssues = useMemo(() => {
+    let base = issues || [];
+    if (aiQueryText.trim()) {
+      const res = executeOfficerAiQuery(aiQueryText, base, lang);
+      base = res.filteredIssues;
+    }
+    const filtered = base.filter(issue => {
+      if (activeChip === 'critical' && (issue.severityTier || issue.severity) !== 'Critical') return false;
+      if (activeChip === 'sla' && ((issue.slaHoursRemaining ?? 24) > 12 || issue.status === 'Resolved')) return false;
+      if (activeChip === 'zone' && !issue.nearSensitiveZone) return false;
+      if (activeChip === 'misuse' && !issue.isMisuseFlagged && (issue.authenticityScore || 99) >= 95) return false;
+      if (searchText.trim()) {
+        const q = searchText.toLowerCase();
+        const txt = `${issue.id} ${getLoc(issue, 'title', lang)} ${getLoc(issue, 'ward', lang)} ${getLoc(issue, 'location', lang)}`.toLowerCase();
+        if (!txt.includes(q)) return false;
+      }
+      return true;
+    });
+    return [...filtered].sort((a, b) => {
+      if (sortBy === 'sla') return (a.slaHoursRemaining ?? 99) - (b.slaHoursRemaining ?? 99);
+      if (sortBy === 'crowd') return (b.affectedCount || 0) - (a.affectedCount || 0);
+      if (sortBy === 'newest') return String(b.id).localeCompare(String(a.id));
+      return (b.aiPriorityScore || 0) - (a.aiPriorityScore || 0);
+    });
+  }, [issues, aiQueryText, activeChip, searchText, sortBy, lang]);
+  const currentIssue = selectedIssue || filteredIssues[0] || null;
+  const handleRunCopilotFilter = e => {
+    if (e) e.preventDefault();
+    if (!aiQueryText.trim()) {
+      setAiAppliedBanner('');
+      return;
+    }
+    const res = executeOfficerAiQuery(aiQueryText, issues, lang);
+    setAiAppliedBanner(res.aiSummary);
+  };
+  const toggleSelectId = id => {
+    setSelectedIds(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]);
+  };
+  const resetAllFilters = () => {
+    setActiveChip('all');
+    setSearchText('');
+    setAiQueryText('');
+    setAiAppliedBanner('');
+  };
+  const renderIssueList = (compact = false) => {
+    if (filteredIssues.length === 0) {
+      return /*#__PURE__*/React.createElement(EmptyStateCard, {
+        icon: "FilterX",
+        title: "No matching issues",
+        description: "Try clearing the active filter chip or search term.",
+        actionLabel: "Reset filters",
+        onAction: resetAllFilters
+      });
+    }
+    return /*#__PURE__*/React.createElement("div", {
+      className: `space-y-2.5 overflow-y-auto custom-scrollbar ${compact ? 'max-h-[300px]' : 'max-h-[680px]'} pr-1`
+    }, filteredIssues.map(issue => {
+      const isSel = currentIssue && currentIssue.id === issue.id;
+      const tier = issue.severityTier || issue.severity || 'Medium';
+      return /*#__PURE__*/React.createElement("div", {
+        key: issue.id,
+        className: `bg-white rounded-xl border p-3.5 transition shadow-sm flex items-start gap-2.5 ${isSel ? 'border-[#2563EB] ring-1 ring-[#2563EB]' : 'border-slate-200 hover:border-slate-300'}`
+      }, /*#__PURE__*/React.createElement("input", {
+        type: "checkbox",
+        checked: selectedIds.includes(issue.id),
+        onChange: () => toggleSelectId(issue.id),
+        className: "mt-1 rounded text-[#2563EB] cursor-pointer",
+        "aria-label": `Select ${issue.id}`
+      }), /*#__PURE__*/React.createElement("button", {
+        type: "button",
+        onClick: () => onSelectIssue(issue),
+        className: "flex-1 text-left min-w-0 space-y-1.5 cursor-pointer"
+      }, /*#__PURE__*/React.createElement("div", {
+        className: "flex items-center justify-between gap-2 flex-wrap"
+      }, /*#__PURE__*/React.createElement("span", {
+        className: "font-mono text-xs font-semibold text-[#2563EB]"
+      }, issue.id), /*#__PURE__*/React.createElement("span", {
+        className: "font-mono text-xs font-semibold text-slate-700 bg-slate-100 px-2 py-0.5 rounded"
+      }, "Score ", issue.aiPriorityScore || 88)), /*#__PURE__*/React.createElement("p", {
+        className: "text-sm font-semibold text-slate-900 leading-snug line-clamp-2"
+      }, getLoc(issue, 'title', lang)), /*#__PURE__*/React.createElement("p", {
+        className: "text-xs text-slate-600 truncate"
+      }, getLoc(issue, 'ward', lang), " \xB7 SLA ", issue.slaHoursRemaining ?? 24, "h left"), /*#__PURE__*/React.createElement("div", {
+        className: "flex items-center justify-between gap-2 pt-0.5 flex-wrap"
+      }, /*#__PURE__*/React.createElement(SeverityTierBadge, {
+        tier: tier,
+        t: t
+      }), /*#__PURE__*/React.createElement(StatusBadge, {
+        status: issue.status,
+        t: t
+      }))));
+    }));
+  };
   return /*#__PURE__*/React.createElement("div", {
-    className: "fixed inset-0 z-50 bg-[#082842]/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 animate-fadeIn"
+    className: "space-y-5 animate-fadeIn"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-3xl shadow-2xl max-w-4xl w-full max-h-[95vh] overflow-y-auto custom-scrollbar border-4 border-[#0B3B60]"
+    className: "flex flex-wrap items-center justify-between gap-3 bg-white border border-[#D9E2EC] rounded-xl p-4 sm:p-5 shadow-sm"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#0B3B60] text-white p-5 border-b-4 border-[#FF671F] flex items-center justify-between no-print"
+    className: "space-y-1"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2.5"
+    className: "flex flex-wrap items-center gap-2"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-xl sm:text-2xl font-semibold text-[#0B3B60]"
+  }, "Municipal Command & Triage"), /*#__PURE__*/React.createElement("span", {
+    className: "text-[11px] font-semibold bg-[#EFF6FF] text-[#0B3B60] border border-blue-200 px-2.5 py-0.5 rounded-full"
+  }, jurisdiction?.municipalCorp || 'Municipal Corporation Phagwara (MCP)')), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm text-slate-600"
+  }, "Command & Control \u2014 Prioritized triage queue, live issue map, and Before/After verification audit")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => exportIssuesToCsv(filteredIssues),
+    className: "bg-[#0B3B60] hover:bg-[#082842] text-white font-semibold px-4 py-2 rounded-lg text-xs flex items-center gap-2 cursor-pointer",
+    title: "Download current filtered list as CSV"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Download",
+    size: 14
+  }), /*#__PURE__*/React.createElement("span", null, "Export CSV"))), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 lg:grid-cols-12 gap-5 items-start"
+  }, /*#__PURE__*/React.createElement("aside", {
+    className: "lg:col-span-3 bg-white border border-slate-200 rounded-xl p-4 shadow-sm space-y-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2"
+  }, /*#__PURE__*/React.createElement("label", {
+    className: "text-xs font-semibold text-slate-700 block"
+  }, "Filter list"), /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    value: searchText,
+    onChange: e => setSearchText(e.target.value),
+    placeholder: "Search ID, ward, title...",
+    className: "w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+  })), /*#__PURE__*/React.createElement("form", {
+    onSubmit: handleRunCopilotFilter,
+    className: "space-y-2"
+  }, /*#__PURE__*/React.createElement("label", {
+    className: "text-xs font-semibold text-slate-700 block"
+  }, "AI search filter"), /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-1.5"
+  }, /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    value: aiQueryText,
+    onChange: e => setAiQueryText(e.target.value),
+    placeholder: "e.g. Ward 4 streetlights",
+    className: "flex-1 min-w-0 bg-white border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("button", {
+    type: "submit",
+    className: "bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 px-2.5 py-1.5 rounded-lg text-xs font-semibold cursor-pointer shrink-0",
+    title: "Apply semantic filter"
+  }, "Go")), aiAppliedBanner && /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-700 bg-[#EFF6FF] border border-blue-200 rounded-lg p-2"
+  }, aiAppliedBanner)), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1.5"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl"
-  }, "\uD83D\uDDA8\uFE0F"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
-    className: "text-base sm:text-lg font-black leading-tight"
-  }, t?.qrTags?.printTitle || 'MoHUA Infrastructure Asset QR Tags (A4 Sheet)'), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-300"
-  }, t?.qrTags?.printInstructions || 'Mount these tags onto streetlight poles, compactor bins, and sewer manholes.'))), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
+    className: "text-xs font-semibold text-slate-700 block"
+  }, "Quick filters"), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-col gap-1"
+  }, [{
+    key: 'all',
+    label: `All active (${issues.length})`
+  }, {
+    key: 'critical',
+    label: 'Critical tier'
+  }, {
+    key: 'sla',
+    label: 'SLA under 12 hours'
+  }, {
+    key: 'zone',
+    label: 'Near school / hospital (200m)'
+  }, {
+    key: 'misuse',
+    label: 'Misuse audit review'
+  }].map(chip => /*#__PURE__*/React.createElement("button", {
+    key: chip.key,
+    type: "button",
+    onClick: () => setActiveChip(chip.key),
+    className: `w-full text-left px-3 py-2 rounded-lg text-xs transition cursor-pointer ${activeChip === chip.key ? 'bg-[#EFF6FF] text-[#2563EB] font-semibold border border-blue-200' : 'text-slate-700 hover:bg-slate-50 border border-transparent'}`
+  }, chip.label)))), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1.5 pt-2 border-t border-slate-200"
+  }, /*#__PURE__*/React.createElement("label", {
+    className: "text-xs font-semibold text-slate-700 block"
+  }, "Sort order"), /*#__PURE__*/React.createElement("select", {
+    value: sortBy,
+    onChange: e => setSortBy(e.target.value),
+    className: "w-full bg-white border border-slate-300 rounded-lg px-2.5 py-2 text-xs font-semibold text-slate-800"
+  }, /*#__PURE__*/React.createElement("option", {
+    value: "priority"
+  }, "Highest priority score"), /*#__PURE__*/React.createElement("option", {
+    value: "sla"
+  }, "Shortest SLA remaining"), /*#__PURE__*/React.createElement("option", {
+    value: "crowd"
+  }, "Most citizen support"), /*#__PURE__*/React.createElement("option", {
+    value: "newest"
+  }, "Newest ticket ID"))), selectedIds.length > 0 && /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-lg p-3 space-y-2"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-semibold text-slate-900"
+  }, selectedIds.length, " selected"), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-col gap-1.5"
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => window.print(),
-    className: "bg-[#FF671F] hover:bg-[#E05514] text-white px-4 py-2 rounded-xl text-xs font-bold transition shadow cursor-pointer"
-  }, "\uD83D\uDDA8\uFE0F ", t?.qrTags?.printNow || 'Print A4 Sheet'), /*#__PURE__*/React.createElement("button", {
+    onClick: () => {
+      onBulkUpdateStatus(selectedIds, 'In Progress');
+      setSelectedIds([]);
+    },
+    className: "bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 py-1.5 rounded text-xs font-semibold cursor-pointer"
+  }, "Mark In Progress"), /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: onClose,
-    className: "text-slate-300 hover:text-white bg-white/10 hover:bg-white/20 rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm transition cursor-pointer",
-    "aria-label": "Close"
-  }, "\u2715"))), /*#__PURE__*/React.createElement("div", {
-    className: "p-6 space-y-4"
+    onClick: () => {
+      onBulkUpdateStatus(selectedIds, 'Resolved');
+      setSelectedIds([]);
+    },
+    className: "bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 py-1.5 rounded text-xs font-semibold cursor-pointer"
+  }, "Mark Resolved")))), /*#__PURE__*/React.createElement("section", {
+    className: "lg:col-span-5 space-y-3"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "text-center border-b pb-3 mb-3"
-  }, /*#__PURE__*/React.createElement("h2", {
-    className: "text-xl font-black text-[#0B3B60]"
-  }, "NagarDrishti \u2014 Official Asset QR Tags"), /*#__PURE__*/React.createElement("p", {
+    className: "bg-white border border-slate-200 rounded-xl p-1.5 shadow-sm flex items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-1",
+    role: "tablist",
+    "aria-label": "Dashboard view mode"
+  }, [{
+    id: 'list',
+    icon: 'List',
+    label: 'List'
+  }, {
+    id: 'map',
+    icon: 'Map',
+    label: 'Map'
+  }, {
+    id: 'split',
+    icon: 'Columns2',
+    label: 'Split'
+  }].map(tab => /*#__PURE__*/React.createElement("button", {
+    key: tab.id,
+    type: "button",
+    onClick: () => setCenterTab(tab.id),
+    className: `px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer ${centerTab === tab.id ? 'bg-[#2563EB] text-white' : 'text-slate-600 hover:bg-slate-100'}`
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: tab.icon,
+    size: 14
+  }), /*#__PURE__*/React.createElement("span", null, tab.label)))), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs text-slate-500 px-2"
+  }, filteredIssues.length, " issues")), centerTab === 'list' && renderIssueList(false), centerTab === 'map' && /*#__PURE__*/React.createElement(LeafletGovMap, {
+    issues: filteredIssues,
+    selectedIssue: currentIssue,
+    onSelectIssue: onSelectIssue,
+    center: jurisdiction?.lat ? [jurisdiction.lat, jurisdiction.lng] : undefined,
+    t: t,
+    lang: lang
+  }), centerTab === 'split' && /*#__PURE__*/React.createElement("div", {
+    className: "space-y-4"
+  }, /*#__PURE__*/React.createElement(LeafletGovMap, {
+    issues: filteredIssues,
+    selectedIssue: currentIssue,
+    onSelectIssue: onSelectIssue,
+    center: jurisdiction?.lat ? [jurisdiction.lat, jurisdiction.lng] : undefined,
+    t: t,
+    lang: lang,
+    mapHeight: "280px"
+  }), renderIssueList(true))), /*#__PURE__*/React.createElement("aside", {
+    className: "lg:col-span-4 space-y-4"
+  }, !currentIssue ? /*#__PURE__*/React.createElement(EmptyStateCard, {
+    icon: "FileSearch",
+    title: "No issue selected",
+    description: "Select an issue from the list or map to view full inspection telemetry."
+  }) : /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-5 shadow-sm space-y-5"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2 border-b border-slate-200 pb-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between gap-2 flex-wrap"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-mono text-xs font-semibold text-[#2563EB]"
+  }, currentIssue.id), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: currentIssue.severityTier || currentIssue.severity,
+    t: t
+  }), /*#__PURE__*/React.createElement(StatusBadge, {
+    status: currentIssue.status,
+    t: t
+  }))), /*#__PURE__*/React.createElement("h2", {
+    className: "text-base font-semibold text-slate-900 leading-snug"
+  }, getLoc(currentIssue, 'title', lang)), /*#__PURE__*/React.createElement("p", {
     className: "text-xs text-slate-600"
-  }, "Ministry of Housing and Urban Affairs \u2022 Municipal Asset Georeferencing Sheet")), /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"
+  }, getLoc(currentIssue, 'location', lang), " \xB7 ", getLoc(currentIssue, 'ward', lang), " \xB7 SLA ", currentIssue.slaHoursRemaining ?? 24, "h left")), /*#__PURE__*/React.createElement(ContextScoringCard, {
+    issue: currentIssue,
+    onOpenExplainModal: onOpenExplainModal,
+    t: t,
+    lang: lang
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-semibold text-slate-700 block"
+  }, "Before & After Inspection"), /*#__PURE__*/React.createElement(BeforeAfterSlider, {
+    beforeUrl: currentIssue.beforeUrl || currentIssue.imageUrl,
+    afterUrl: currentIssue.afterUrl || currentIssue.imageUrl
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-2 text-xs"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "font-semibold text-slate-900 flex items-center gap-1.5"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "GitBranch",
+    size: 14,
+    className: "text-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("span", null, "Cluster root-cause telemetry")), /*#__PURE__*/React.createElement("p", {
+    className: "text-slate-600 leading-relaxed"
+  }, currentIssue.clusterRootCause_en || `${currentIssue.affectedCount || 1} citizen reports within this sector. Preventive ward inspection recommended.`), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between gap-2 pt-2 border-t border-slate-200"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-slate-700 font-semibold"
+  }, currentIssue.isMisuseFlagged ? 'Flagged for misuse review' : 'Verification check: Passed'), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onUpdateIssue(currentIssue.id, {
+      isMisuseFlagged: !currentIssue.isMisuseFlagged
+    }),
+    className: "text-[#2563EB] font-semibold hover:underline cursor-pointer"
+  }, currentIssue.isMisuseFlagged ? 'Clear flag' : 'Flag for audit'))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-3 text-xs"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-semibold text-slate-900"
+  }, "Work Order (MoHUA WO-4)"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setShowWorkOrder(prev => !prev),
+    className: "text-[#2563EB] font-semibold hover:underline cursor-pointer"
+  }, showWorkOrder ? 'Hide' : 'Edit work order')), showWorkOrder && /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2.5 pt-1"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-2 gap-2"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
+    className: "text-[11px] text-slate-600 block mb-0.5"
+  }, "Budget (INR)"), /*#__PURE__*/React.createElement("input", {
+    type: "number",
+    value: woCost,
+    onChange: e => setWoCost(Number(e.target.value)),
+    className: "w-full bg-white border border-slate-300 rounded px-2 py-1 text-xs"
+  })), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
+    className: "text-[11px] text-slate-600 block mb-0.5"
+  }, "Est. days"), /*#__PURE__*/React.createElement("input", {
+    type: "number",
+    value: woDays,
+    onChange: e => setWoDays(Number(e.target.value)),
+    className: "w-full bg-white border border-slate-300 rounded px-2 py-1 text-xs"
+  }))), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => {
+      onUpdateIssue(currentIssue.id, {
+        estCostINR: woCost,
+        estDays: woDays,
+        assignedCrew_en: woCrew,
+        workOrderIssued: true
+      });
+      setShowWorkOrder(false);
+    },
+    className: "w-full bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 py-1.5 rounded-lg font-semibold cursor-pointer"
+  }, "Save work order"))), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-2 gap-2 text-xs"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
+    className: "text-[11px] font-semibold text-slate-600 block mb-1"
+  }, "Assigned crew"), /*#__PURE__*/React.createElement("select", {
+    value: currentIssue.assignedCrew_en || 'Jalandhar Highway Squad 3',
+    onChange: e => onAssignCrew(currentIssue.id, e.target.value),
+    className: "w-full bg-white border border-slate-300 rounded-lg px-2 py-1.5 text-xs"
+  }, /*#__PURE__*/React.createElement("option", {
+    value: "Jalandhar Highway Squad 3"
+  }, "Jalandhar Highway Squad 3"), /*#__PURE__*/React.createElement("option", {
+    value: "Hydraulic Emergency Crew B"
+  }, "Hydraulic Emergency Crew B"), /*#__PURE__*/React.createElement("option", {
+    value: "Grid Line Maintenance Unit 1"
+  }, "Grid Line Maintenance Unit 1"), /*#__PURE__*/React.createElement("option", {
+    value: "Super-Sucker Vac Unit 4"
+  }, "Super-Sucker Vac Unit 4"), /*#__PURE__*/React.createElement("option", {
+    value: "Sanitation Maintenance Group C"
+  }, "Sanitation Maintenance Group C"))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
+    className: "text-[11px] font-semibold text-slate-600 block mb-1"
+  }, "Status"), /*#__PURE__*/React.createElement("select", {
+    value: currentIssue.status,
+    onChange: e => onUpdateStatus(currentIssue.id, e.target.value),
+    className: "w-full bg-white border border-slate-300 rounded-lg px-2 py-1.5 text-xs"
+  }, /*#__PURE__*/React.createElement("option", {
+    value: "Submitted"
+  }, "Submitted"), /*#__PURE__*/React.createElement("option", {
+    value: "Verified"
+  }, "Verified"), /*#__PURE__*/React.createElement("option", {
+    value: "Assigned"
+  }, "Assigned"), /*#__PURE__*/React.createElement("option", {
+    value: "In Progress"
+  }, "In Progress"), /*#__PURE__*/React.createElement("option", {
+    value: "Resolved"
+  }, "Resolved")))), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-col gap-2 pt-2 border-t border-slate-200"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onSimulateFix(currentIssue.id),
+    className: "w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold py-2.5 rounded-lg text-sm cursor-pointer"
+  }, "Verify & close fix"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onReopenIssue(currentIssue.id),
+    className: "w-full bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold py-2 rounded-lg text-xs cursor-pointer"
+  }, "Reopen / escalate"))))));
+}
+
+// 2. ANALYTICS VIEW (KPI ROW + CLEAN CHARTS + WORKLOAD)
+function AnalyticsView({
+  issues = [],
+  t
+}) {
+  const openCount = issues.filter(i => i.status !== 'Resolved').length;
+  const critCount = issues.filter(i => (i.severityTier || i.severity) === 'Critical').length;
+  const slaRisk = issues.filter(i => (i.slaHoursRemaining ?? 24) <= 12 && i.status !== 'Resolved').length;
+  const resolvedCount = issues.filter(i => i.status === 'Resolved').length;
+  const byCategory = useMemo(() => {
+    const counts = {};
+    CIVIC_CATEGORIES.forEach(c => {
+      counts[c.id] = 0;
+    });
+    issues.forEach(i => {
+      counts[i.category] = (counts[i.category] || 0) + 1;
+    });
+    const maxVal = Math.max(1, ...Object.values(counts));
+    return CIVIC_CATEGORIES.map(c => ({
+      id: c.id,
+      label: t?.categories?.[c.id] || c.id,
+      count: counts[c.id] || 0,
+      pct: Math.round((counts[c.id] || 0) / maxVal * 100)
+    }));
+  }, [issues, t]);
+  const teamStats = useMemo(() => calculateTeamWorkload(issues), [issues]);
+  return /*#__PURE__*/React.createElement("div", {
+    className: "max-w-6xl mx-auto space-y-6 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-slate-900"
+  }, "Analytics"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Ward performance metrics, category volume, and squad workloads.")), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-2 md:grid-cols-4 gap-4"
+  }, [{
+    label: 'Open issues',
+    val: openCount,
+    sub: 'Active across wards'
+  }, {
+    label: 'Critical tier',
+    val: critCount,
+    sub: '24h immediate dispatch'
+  }, {
+    label: 'SLA under 12h',
+    val: slaRisk,
+    sub: 'Approaching deadline'
+  }, {
+    label: 'Resolved',
+    val: resolvedCount,
+    sub: 'Avg turnaround 18.4h'
+  }].map((kpi, idx) => /*#__PURE__*/React.createElement("div", {
+    key: idx,
+    className: "bg-white border border-slate-200 rounded-xl p-5 shadow-sm space-y-1"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-semibold text-slate-500 block"
+  }, kpi.label), /*#__PURE__*/React.createElement("span", {
+    className: "text-[1.75rem] font-semibold text-slate-900 block font-mono"
+  }, kpi.val), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs text-slate-500 block"
+  }, kpi.sub)))), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 lg:grid-cols-12 gap-6"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-6 bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-base font-semibold text-slate-900"
+  }, "Issues by category"), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-3"
+  }, byCategory.map(row => /*#__PURE__*/React.createElement("div", {
+    key: row.id,
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex justify-between text-xs text-slate-700"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-semibold"
+  }, row.label), /*#__PURE__*/React.createElement("span", {
+    className: "font-mono"
+  }, row.count)), /*#__PURE__*/React.createElement("div", {
+    className: "w-full bg-slate-100 h-2 rounded-full overflow-hidden"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-[#2563EB] h-full rounded-full transition-all",
+    style: {
+      width: `${row.pct}%`
+    }
+  })))))), /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-6 bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-base font-semibold text-slate-900"
+  }, "Crew workload summary"), teamStats.length === 0 ? /*#__PURE__*/React.createElement(EmptyStateCard, {
+    icon: "Users",
+    title: "No crews assigned yet",
+    description: "Assign squads from the Officer dashboard to track workload."
+  }) : /*#__PURE__*/React.createElement("div", {
+    className: "overflow-x-auto"
+  }, /*#__PURE__*/React.createElement("table", {
+    className: "w-full text-left text-xs border-collapse"
+  }, /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", {
+    className: "border-b border-slate-200 text-slate-500"
+  }, /*#__PURE__*/React.createElement("th", {
+    className: "py-2 font-semibold"
+  }, "Crew unit"), /*#__PURE__*/React.createElement("th", {
+    className: "py-2 font-semibold text-right"
+  }, "Active"), /*#__PURE__*/React.createElement("th", {
+    className: "py-2 font-semibold text-right"
+  }, "Critical"), /*#__PURE__*/React.createElement("th", {
+    className: "py-2 font-semibold text-right"
+  }, "Resolved"))), /*#__PURE__*/React.createElement("tbody", {
+    className: "divide-y divide-slate-200"
+  }, teamStats.map((row, idx) => /*#__PURE__*/React.createElement("tr", {
+    key: idx
+  }, /*#__PURE__*/React.createElement("td", {
+    className: "py-2.5 font-semibold text-slate-800"
+  }, row.crew), /*#__PURE__*/React.createElement("td", {
+    className: "py-2.5 text-right font-mono"
+  }, row.active), /*#__PURE__*/React.createElement("td", {
+    className: "py-2.5 text-right font-mono text-red-700"
+  }, row.critical), /*#__PURE__*/React.createElement("td", {
+    className: "py-2.5 text-right font-mono text-slate-600"
+  }, row.resolved)))))))));
+}
+
+// 3. DRISHTI INSIGHTS VIEW (OFFICER AI INSIGHTS + LIVE NLP QUERY)
+function DrishtiInsightsView({
+  issues,
+  onJumpWithFilter,
+  lang,
+  t
+}) {
+  const [query, setQuery] = useState('');
+  const [answer, setAnswer] = useState(null);
+  const [loading, setLoading] = useState(false);
+  const insightsList = [{
+    title: 'GT Road monsoon runoff cluster',
+    desc: '4 open pothole and drainage defects within 350m corridor. Batch repair recommended before next rainfall.',
+    chip: 'critical'
+  }, {
+    title: 'Sensitive 200m school & hospital perimeter alerts',
+    desc: `${issues.filter(i => i.nearSensitiveZone).length} active reports sit inside 200m buffer zones requiring 24h turnaround.`,
+    chip: 'zone'
+  }, {
+    title: 'Audit & authenticity review queue',
+    desc: `${issues.filter(i => i.isMisuseFlagged || (i.authenticityScore || 99) < 95).length} tickets flagged for secondary photo and GPS verification.`,
+    chip: 'misuse'
+  }];
+  const handleAsk = async preset => {
+    const q = preset || query;
+    if (!q.trim()) return;
+    setLoading(true);
+    try {
+      const resp = await fetch('/api/drishti/ask', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          prompt: q,
+          role: 'officer',
+          task: 'query',
+          lang
+        })
+      });
+      if (resp.ok) {
+        const d = await resp.json();
+        setAnswer(d);
+        setLoading(false);
+        return;
+      }
+    } catch (e) {}
+    const res = executeOfficerAiQuery(q, issues, lang);
+    setAnswer({
+      answer: res.aiSummary,
+      data_points: res.filteredIssues.slice(0, 4).map(i => ({
+        id: i.id,
+        title: getLoc(i, 'title', lang),
+        severity: i.severity
+      }))
+    });
+    setLoading(false);
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    className: "max-w-5xl mx-auto space-y-6 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-slate-900"
+  }, "Drishti insights"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Pattern synthesis across corridors, sensitive zones, and live officer queries.")), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 md:grid-cols-3 gap-4"
+  }, insightsList.map((card, i) => /*#__PURE__*/React.createElement("div", {
+    key: i,
+    className: "bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between gap-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 text-[#2563EB]"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Sparkles",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-semibold"
+  }, "Insight ", i + 1)), /*#__PURE__*/React.createElement("h2", {
+    className: "text-base font-semibold text-slate-900"
+  }, card.title), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-600 leading-relaxed"
+  }, card.desc)), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onJumpWithFilter(card.chip),
+    className: "text-left text-xs font-semibold text-[#2563EB] hover:underline cursor-pointer flex items-center gap-1"
+  }, /*#__PURE__*/React.createElement("span", null, "Inspect in Officer dashboard"), /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "ArrowRight",
+    size: 13
+  }))))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-base font-semibold text-slate-900"
+  }, "Ask Drishti over live grievances"), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap gap-2"
+  }, ['Which critical issues are in the triage queue?', 'Show streetlight defect reports', 'Summarize Ward 4 complaints and sensitive zones'].map((preset, idx) => /*#__PURE__*/React.createElement("button", {
+    key: idx,
+    type: "button",
+    onClick: () => {
+      setQuery(preset);
+      handleAsk(preset);
+    },
+    className: "bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-700 px-3 py-1.5 rounded-lg cursor-pointer"
+  }, preset))), /*#__PURE__*/React.createElement("form", {
+    onSubmit: e => {
+      e.preventDefault();
+      handleAsk();
+    },
+    className: "flex gap-2"
+  }, /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    value: query,
+    onChange: e => setQuery(e.target.value),
+    placeholder: "Ask a question about wards, SLAs, or categories...",
+    className: "flex-1 bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("button", {
+    type: "submit",
+    disabled: loading || !query.trim(),
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-5 py-2 rounded-lg text-sm cursor-pointer shrink-0"
+  }, loading ? 'Analyzing...' : 'Ask')), loading && /*#__PURE__*/React.createElement(SkeletonCardList, {
+    count: 2
+  }), !loading && answer && /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-sm font-semibold text-slate-900"
+  }, answer.answer), answer.data_points && answer.data_points.length > 0 && /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1.5"
+  }, answer.data_points.map((dp, idx) => /*#__PURE__*/React.createElement("div", {
+    key: idx,
+    className: "bg-white border border-slate-200 rounded-lg px-3 py-2 flex items-center justify-between gap-2 text-xs"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-mono font-semibold text-[#2563EB]"
+  }, dp.id || dp.metric), /*#__PURE__*/React.createElement("span", {
+    className: "truncate text-slate-700"
+  }, dp.title || dp.value), dp.severity && /*#__PURE__*/React.createElement(SeverityTierBadge, {
+    tier: dp.severity,
+    t: t
+  })))))));
+}
+
+// 4. PRINT QR TAGS PAGE (OFFICER PRINTABLE A4 SHEET)
+function PrintQrTagsView() {
+  return /*#__PURE__*/React.createElement("div", {
+    className: "max-w-5xl mx-auto space-y-6 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center justify-between gap-3 no-print"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-slate-900"
+  }, "Print QR tags"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Mount printed QR tags on poles, bins, and public toilets for 1-scan citizen reporting.")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => window.print(),
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-5 py-2.5 rounded-lg text-sm cursor-pointer flex items-center gap-2",
+    "aria-label": "Print QR Tags A4"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Printer",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", null, "Print A4 sheet"))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-6 shadow-sm"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
   }, ASSET_TAGS_DATA.map(tag => {
     let qrImgSrc = null;
     try {
@@ -7858,189 +9346,613 @@ function PrintQrTagsModalInner({
     } catch (e) {}
     return /*#__PURE__*/React.createElement("div", {
       key: tag.tag_id,
-      className: "border-2 border-dashed border-[#0B3B60] rounded-2xl p-4 text-center space-y-2 bg-slate-50"
+      className: "border border-slate-300 rounded-xl p-4 text-center space-y-2.5 bg-slate-50"
     }, /*#__PURE__*/React.createElement("div", {
-      className: "flex items-center justify-between border-b pb-1 text-[10px] font-black text-[#0B3B60]"
-    }, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDDEE\uD83C\uDDF3 MoHUA"), /*#__PURE__*/React.createElement("span", {
-      className: "font-mono bg-orange-100 text-orange-900 px-1 rounded"
+      className: "flex items-center justify-between border-b border-slate-200 pb-1.5 text-xs font-semibold text-slate-800"
+    }, /*#__PURE__*/React.createElement("span", null, "NagarDrishti Asset"), /*#__PURE__*/React.createElement("span", {
+      className: "font-mono text-[#2563EB]"
     }, tag.tag_id)), /*#__PURE__*/React.createElement("div", {
-      className: "w-28 h-28 mx-auto border-2 border-slate-900 bg-white p-1.5 rounded-xl shadow-sm flex items-center justify-center"
+      className: "w-28 h-28 mx-auto border border-slate-300 bg-white p-1.5 rounded-lg flex items-center justify-center"
     }, qrImgSrc ? /*#__PURE__*/React.createElement("img", {
       src: qrImgSrc,
       alt: `QR code for ${tag.tag_id}`,
       className: "w-full h-full object-contain"
-    }) : /*#__PURE__*/React.createElement("svg", {
-      viewBox: "0 0 100 100",
-      className: "w-full h-full"
-    }, /*#__PURE__*/React.createElement("rect", {
-      x: "5",
-      y: "5",
-      width: "28",
-      height: "28",
-      rx: "3",
-      fill: "none",
-      stroke: "black",
-      strokeWidth: "6"
-    }), /*#__PURE__*/React.createElement("rect", {
-      x: "13",
-      y: "13",
-      width: "12",
-      height: "12",
-      fill: "black"
-    }), /*#__PURE__*/React.createElement("rect", {
-      x: "67",
-      y: "5",
-      width: "28",
-      height: "28",
-      rx: "3",
-      fill: "none",
-      stroke: "black",
-      strokeWidth: "6"
-    }), /*#__PURE__*/React.createElement("rect", {
-      x: "75",
-      y: "13",
-      width: "12",
-      height: "12",
-      fill: "black"
-    }), /*#__PURE__*/React.createElement("rect", {
-      x: "5",
-      y: "67",
-      width: "28",
-      height: "28",
-      rx: "3",
-      fill: "none",
-      stroke: "black",
-      strokeWidth: "6"
-    }), /*#__PURE__*/React.createElement("rect", {
-      x: "13",
-      y: "75",
-      width: "12",
-      height: "12",
-      fill: "black"
-    }), /*#__PURE__*/React.createElement("rect", {
-      x: "40",
-      y: "40",
-      width: "20",
-      height: "20",
-      fill: "black",
-      rx: "2"
-    }))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h5", {
-      className: "font-bold text-xs text-[#102A43]"
+    }) : /*#__PURE__*/React.createElement(LucideIcon, {
+      name: "QrCode",
+      size: 48,
+      className: "text-slate-700"
+    })), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
+      className: "text-sm font-semibold text-slate-900"
     }, tag.asset_name), /*#__PURE__*/React.createElement("p", {
-      className: "text-[10px] text-slate-600"
-    }, tag.category, " \u2022 ", tag.ward), /*#__PURE__*/React.createElement("p", {
-      className: "text-[9px] text-slate-500 font-mono"
-    }, "\uD83D\uDCCD ", tag.lat, ", ", tag.lng)), /*#__PURE__*/React.createElement("div", {
-      className: "text-[9px] text-slate-400 font-semibold border-t pt-1"
-    }, "Scan or visit /report?tag=", tag.tag_id));
-  })))));
+      className: "text-xs text-slate-600"
+    }, tag.category, " \xB7 ", tag.ward), /*#__PURE__*/React.createElement("p", {
+      className: "text-xs font-mono text-slate-500 mt-0.5"
+    }, tag.lat, ", ", tag.lng)));
+  }))));
 }
 
 // ========================================================
-// 5. INTERACTIVE TOUR & USER GUIDE MODAL (HOOK-SAFE WRAPPER + INNER)
+// NATIONWIDE LOCATION LINKER, UNIFIED LOGIN, PATROL, FOOTER & APP SHELL
 // ========================================================
+
+// Shared Nationwide India Location Permission + State / District / Pincode -> Auto-Linked ULB Component
+function NationwideLocationPickerPanel({
+  draftLoc,
+  onChangeDraftLoc,
+  compact = false
+}) {
+  const [gpsStatus, setGpsStatus] = useState('');
+  const [showMapStep, setShowMapStep] = useState(false);
+  const statesList = Object.keys(INDIA_JURISDICTION_CATALOG);
+  const stateDistricts = INDIA_JURISDICTION_CATALOG[draftLoc.state] || [];
+  const applyAndLink = async patch => {
+    const merged = {
+      ...draftLoc,
+      ...patch
+    };
+    const localResolved = resolvePanIndiaJurisdiction(merged);
+    onChangeDraftLoc(localResolved);
+    try {
+      const resp = await fetch('/api/jurisdiction/resolve', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(merged)
+      });
+      if (resp.ok) {
+        const d = await resp.json();
+        if (d && d.municipalCorp) {
+          onChangeDraftLoc({
+            state: d.state,
+            district: d.district,
+            pincode: d.pincode,
+            lat: d.lat,
+            lng: d.lng,
+            municipalCorp: d.municipalCorp,
+            department: d.department,
+            autoLinked: true
+          });
+        }
+      }
+    } catch (e) {}
+  };
+  const handleRequestGps = () => {
+    setGpsStatus('Requesting location permission...');
+    if (typeof navigator === 'undefined' || !navigator.geolocation) {
+      setGpsStatus('Browser GPS unavailable; select State, District & Pincode below.');
+      return;
+    }
+    navigator.geolocation.getCurrentPosition(async pos => {
+      const lat = Number(pos.coords.latitude.toFixed(5));
+      const lng = Number(pos.coords.longitude.toFixed(5));
+      setGpsStatus(`Location granted (${lat}°N, ${lng}°E)`);
+      const localResolved = resolvePanIndiaJurisdiction({
+        lat,
+        lng
+      });
+      onChangeDraftLoc(localResolved);
+      try {
+        const resp = await fetch('/api/jurisdiction/resolve', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({
+            lat,
+            lng
+          })
+        });
+        if (resp.ok) {
+          const d = await resp.json();
+          if (d && d.municipalCorp) {
+            onChangeDraftLoc(d);
+          }
+        }
+      } catch (e) {}
+    }, () => {
+      setGpsStatus('Location permission denied — set State, District & Pincode manually below.');
+    }, {
+      timeout: 6000
+    });
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    className: "bg-[#F4F7FA] border border-[#D9E2EC] rounded-xl p-4 space-y-3"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-0.5"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-semibold text-[#0B3B60] flex items-center gap-1.5"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Globe2",
+    size: 14,
+    className: "text-[#FF671F]"
+  }), /*#__PURE__*/React.createElement("span", null, "Nationwide India Jurisdiction & Auto-Link")), /*#__PURE__*/React.createElement("p", {
+    className: "text-[11px] text-slate-600"
+  }, "Set GPS or State, District & Pincode anywhere in India.")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: handleRequestGps,
+    className: "bg-white hover:bg-blue-50 text-[#0B3B60] border border-[#0B3B60]/30 px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 cursor-pointer transition shrink-0"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "LocateFixed",
+    size: 13,
+    className: "text-[#FF671F]"
+  }), /*#__PURE__*/React.createElement("span", null, "Allow GPS Location"))), gpsStatus && /*#__PURE__*/React.createElement("p", {
+    className: "text-[11px] font-semibold text-[#0B3B60] bg-blue-50 border border-blue-200 rounded-lg px-3 py-1.5"
+  }, gpsStatus), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 sm:grid-cols-3 gap-2.5"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
+    className: "text-[11px] font-semibold text-slate-700 block mb-1"
+  }, "State / UT"), /*#__PURE__*/React.createElement("select", {
+    value: draftLoc.state || 'Punjab',
+    onChange: e => {
+      const st = e.target.value;
+      const firstDist = (INDIA_JURISDICTION_CATALOG[st] || [])[0];
+      applyAndLink({
+        state: st,
+        district: firstDist ? firstDist.district : '',
+        pincode: firstDist ? firstDist.pincode : '',
+        lat: firstDist?.lat,
+        lng: firstDist?.lng
+      });
+    },
+    "aria-label": "Select Indian State",
+    className: "w-full bg-white border border-slate-300 rounded-lg px-2.5 py-2 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
+  }, statesList.map(st => /*#__PURE__*/React.createElement("option", {
+    key: st,
+    value: st
+  }, st)))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
+    className: "text-[11px] font-semibold text-slate-700 block mb-1"
+  }, "District / City"), /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    list: "nd-district-options",
+    value: draftLoc.district || '',
+    onChange: e => {
+      const val = e.target.value;
+      const match = stateDistricts.find(d => d.district.toLowerCase() === val.toLowerCase());
+      applyAndLink({
+        state: draftLoc.state,
+        district: val,
+        pincode: match ? match.pincode : draftLoc.pincode,
+        lat: match ? match.lat : undefined,
+        lng: match ? match.lng : undefined
+      });
+    },
+    placeholder: "District or City name",
+    "aria-label": "Enter Indian District or City",
+    className: "w-full bg-white border border-slate-300 rounded-lg px-2.5 py-2 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
+  }), /*#__PURE__*/React.createElement("datalist", {
+    id: "nd-district-options"
+  }, stateDistricts.map(d => /*#__PURE__*/React.createElement("option", {
+    key: d.district,
+    value: d.district
+  })))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
+    className: "text-[11px] font-semibold text-slate-700 block mb-1"
+  }, "Pincode (6 digits)"), /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    maxLength: 6,
+    value: draftLoc.pincode || '',
+    onChange: e => {
+      const pin = e.target.value.replace(/\D/g, '').slice(0, 6);
+      if (pin.length === 6) {
+        applyAndLink({
+          state: draftLoc.state,
+          district: draftLoc.district,
+          pincode: pin,
+          lat: undefined,
+          lng: undefined
+        });
+      } else {
+        onChangeDraftLoc({
+          ...draftLoc,
+          pincode: pin
+        });
+      }
+    },
+    placeholder: "e.g. 400001",
+    "aria-label": "Enter 6-digit Pincode",
+    className: "w-full bg-white border border-slate-300 rounded-lg px-2.5 py-2 text-xs font-mono font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0B3B60]"
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-emerald-200 rounded-xl p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "space-y-0.5 min-w-0"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-[10px] font-semibold uppercase tracking-wider text-[#138808] block"
+  }, "Automatically Linked Municipal Corporation"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-semibold text-[#0B3B60] truncate"
+  }, draftLoc.municipalCorp || 'Municipal Corporation Phagwara (MCP)'), /*#__PURE__*/React.createElement("p", {
+    className: "text-[11px] text-slate-600 truncate"
+  }, draftLoc.department || 'Department of Local Government')), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setShowMapStep(m => !m),
+    className: "px-3 py-1.5 rounded-lg bg-[#EFF6FF] hover:bg-blue-100 text-[#0B3B60] text-xs font-semibold border border-blue-200 cursor-pointer shrink-0"
+  }, showMapStep ? 'Hide map pin' : 'Adjust on Map')), showMapStep && /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-slate-200 rounded-xl p-3"
+  }, /*#__PURE__*/React.createElement(LocationPickerCanvas, {
+    initialCoords: {
+      lat: draftLoc.lat || 31.2536,
+      lng: draftLoc.lng || 75.7037
+    },
+    initialArea: `${draftLoc.district || 'Phagwara'}, ${draftLoc.state || 'Punjab'}`,
+    onLocationChange: loc => {
+      onChangeDraftLoc({
+        ...draftLoc,
+        lat: loc.lat,
+        lng: loc.lng
+      });
+    },
+    confirmLabel: "Confirm Map Spot",
+    onConfirmPin: loc => {
+      onChangeDraftLoc({
+        ...draftLoc,
+        lat: loc.lat,
+        lng: loc.lng
+      });
+      setShowMapStep(false);
+    },
+    height: compact ? '180px' : '220px'
+  })));
+}
+
+// Standalone Jurisdiction Picker Modal (accessible anytime from Header, Home, Sidebar, Search)
+function JurisdictionModal({
+  isOpen,
+  onClose,
+  jurisdiction,
+  onSaveJurisdiction
+}) {
+  const [draftLoc, setDraftLoc] = useState(jurisdiction);
+  useEffect(() => {
+    if (isOpen && jurisdiction) setDraftLoc(jurisdiction);
+  }, [isOpen, jurisdiction]);
+  if (!isOpen) return null;
+  return /*#__PURE__*/React.createElement("div", {
+    className: "fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-white rounded-2xl shadow-xl max-w-xl w-full border border-[#D9E2EC] overflow-hidden max-h-[90vh] flex flex-col"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-[#082842] text-white p-5 border-b-2 border-[#FF671F] flex items-center justify-between shrink-0"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h2", {
+    className: "text-base font-semibold"
+  }, "Select City, District & Municipal Corporation"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-300"
+  }, "Pan-India Automatic Municipal Department Routing")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: onClose,
+    className: "text-slate-300 hover:text-white p-1.5 rounded-lg hover:bg-white/10 cursor-pointer",
+    "aria-label": "Close"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "X",
+    size: 18
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "p-5 space-y-4 overflow-y-auto"
+  }, /*#__PURE__*/React.createElement(NationwideLocationPickerPanel, {
+    draftLoc: draftLoc,
+    onChangeDraftLoc: setDraftLoc
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "flex justify-end gap-3 pt-2"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: onClose,
+    className: "px-4 py-2 rounded-lg border border-slate-300 text-slate-700 text-xs font-semibold hover:bg-slate-50 cursor-pointer"
+  }, "Cancel"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => {
+      onSaveJurisdiction(draftLoc);
+      onClose();
+    },
+    className: "px-5 py-2 rounded-lg bg-[#0B3B60] hover:bg-[#082842] text-white text-xs font-semibold cursor-pointer"
+  }, "Link Municipal Department & Center Map")))));
+}
+
+// 1. UNIFIED LOGIN + OFFICER INTEGRATED LOGIN + NATIONWIDE LOCATION PERMISSION MODAL
+function IntroLoginModal(props) {
+  if (!props.isOpen) return null;
+  return /*#__PURE__*/React.createElement(IntroLoginModalInner, props);
+}
+function IntroLoginModalInner({
+  onClose,
+  onLogin,
+  initialTab = 'citizen',
+  jurisdiction,
+  lang,
+  t
+}) {
+  const [loginTab, setLoginTab] = useState(initialTab);
+  const [step, setStep] = useState(1);
+  const [mobileInput, setMobileInput] = useState('');
+  const [formattedPhone, setFormattedPhone] = useState('');
+  const [otpInput, setOtpInput] = useState('');
+  const [devOtp, setDevOtp] = useState('');
+  const [errorMsg, setErrorMsg] = useState('');
+  const [loading, setLoading] = useState(false);
+  const [countdown, setCountdown] = useState(0);
+  const [resendCount, setResendCount] = useState(0);
+  const [officerIdInput, setOfficerIdInput] = useState('NIC-MOHUA-84920');
+  const [draftLoc, setDraftLoc] = useState(jurisdiction || resolvePanIndiaJurisdiction({}));
+  useEffect(() => {
+    setLoginTab(initialTab || 'citizen');
+  }, [initialTab]);
+  useEffect(() => {
+    if (countdown <= 0) return;
+    const timer = setInterval(() => setCountdown(c => c > 0 ? c - 1 : 0), 1000);
+    return () => clearInterval(timer);
+  }, [countdown]);
+  const handleSendOtp = async (e, overridePhone = null) => {
+    if (e) e.preventDefault();
+    setErrorMsg('');
+    const digits = (overridePhone || mobileInput).replace(/\D/g, '').slice(-10);
+    if (digits.length !== 10) {
+      setErrorMsg('Enter a valid 10-digit Indian mobile number.');
+      return;
+    }
+    const e164 = `+91${digits}`;
+    setFormattedPhone(e164);
+    setLoading(true);
+    try {
+      const resp = await fetch('/api/otp/send', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          phone: e164
+        })
+      });
+      const data = await resp.json().catch(() => ({}));
+      if (!resp.ok) {
+        setErrorMsg(data.detail || 'Could not dispatch OTP. Please try again.');
+        setLoading(false);
+        return;
+      }
+      setDevOtp(data.dev_otp || '');
+      setResendCount(data.resends_used || 1);
+      setCountdown(30);
+      setStep(2);
+    } catch (err) {
+      setErrorMsg('Network error reaching authentication service.');
+    } finally {
+      setLoading(false);
+    }
+  };
+  const handleVerifyOtp = async e => {
+    e.preventDefault();
+    setErrorMsg('');
+    if (!otpInput || otpInput.length < 4) {
+      setErrorMsg('Enter the verification code sent to your phone.');
+      return;
+    }
+    setLoading(true);
+    try {
+      const resp = await fetch('/api/otp/verify', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          phone: formattedPhone,
+          otp: otpInput.trim()
+        })
+      });
+      const data = await resp.json().catch(() => ({}));
+      if (!resp.ok) {
+        setErrorMsg(data.detail || 'Incorrect verification code.');
+        setLoading(false);
+        return;
+      }
+      onLogin({
+        name: `Citizen (${formattedPhone.slice(-4)})`,
+        phone: formattedPhone,
+        role: 'citizen'
+      }, draftLoc);
+      onClose();
+    } catch (err) {
+      setErrorMsg('Network error during verification.');
+    } finally {
+      setLoading(false);
+    }
+  };
+  const handleOfficerSignIn = e => {
+    e.preventDefault();
+    const idClean = officerIdInput.trim() || 'NIC-MOHUA-84920';
+    onLogin({
+      name: `Officer (${idClean})`,
+      employeeId: idClean,
+      role: 'officer'
+    }, draftLoc);
+    onClose();
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    className: "fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 animate-fadeIn"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-white rounded-2xl shadow-xl max-w-xl w-full border border-[#D9E2EC] overflow-hidden max-h-[92vh] flex flex-col"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-[#082842] text-white p-5 border-b-2 border-[#FF671F] flex items-center justify-between shrink-0"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h2", {
+    className: "text-base font-semibold"
+  }, "Sign in to NagarDrishti"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-300"
+  }, "Unified Citizen OTP & Municipal Officer Login \xB7 Pan-India Location Link")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: onClose,
+    className: "text-slate-300 hover:text-white p-1.5 rounded-lg hover:bg-white/10 cursor-pointer",
+    "aria-label": "Close"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "X",
+    size: 18
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "p-5 space-y-4 overflow-y-auto"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex bg-slate-100 p-1 rounded-xl border border-slate-200"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => {
+      setLoginTab('citizen');
+      setErrorMsg('');
+    },
+    className: `flex-1 py-2 text-xs font-semibold rounded-lg cursor-pointer transition ${loginTab === 'citizen' ? 'bg-[#0B3B60] text-white shadow-sm' : 'text-slate-700'}`
+  }, "Citizen OTP Login"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => {
+      setLoginTab('officer');
+      setErrorMsg('');
+    },
+    className: `flex-1 py-2 text-xs font-semibold rounded-lg cursor-pointer transition ${loginTab === 'officer' ? 'bg-[#FF671F] text-white shadow-sm' : 'text-slate-700'}`
+  }, "Officer / Engineer Login")), /*#__PURE__*/React.createElement(NationwideLocationPickerPanel, {
+    draftLoc: draftLoc,
+    onChangeDraftLoc: setDraftLoc,
+    compact: true
+  }), errorMsg && /*#__PURE__*/React.createElement("div", {
+    className: "p-3 bg-red-50 border border-red-200 text-red-800 rounded-lg text-xs font-semibold"
+  }, errorMsg), devOtp && step === 2 && /*#__PURE__*/React.createElement("div", {
+    className: "p-3 bg-[#EFF6FF] border border-blue-200 rounded-lg text-xs text-slate-800 flex items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("span", null, "DEV MODE OTP: ", /*#__PURE__*/React.createElement("strong", {
+    className: "font-mono text-[#2563EB]"
+  }, devOtp)), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setOtpInput(devOtp),
+    className: "bg-white border border-blue-300 text-[#2563EB] px-2.5 py-1 rounded text-xs font-semibold cursor-pointer"
+  }, "Auto-fill")), loginTab === 'citizen' ? step === 1 ? /*#__PURE__*/React.createElement("form", {
+    onSubmit: handleSendOtp,
+    className: "space-y-3"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
+    className: "text-xs font-semibold text-slate-700 block mb-1"
+  }, "Indian mobile number (+91)"), /*#__PURE__*/React.createElement("div", {
+    className: "flex"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "bg-slate-100 border border-r-0 border-slate-300 rounded-l-lg px-3 py-2 text-xs font-mono font-semibold text-slate-700"
+  }, "+91"), /*#__PURE__*/React.createElement("input", {
+    type: "tel",
+    value: mobileInput,
+    onChange: e => setMobileInput(e.target.value),
+    placeholder: "9876543210",
+    maxLength: 10,
+    className: "flex-1 bg-white border border-slate-300 rounded-r-lg px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+  }))), /*#__PURE__*/React.createElement("button", {
+    type: "submit",
+    disabled: loading,
+    className: "w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold py-2.5 rounded-lg text-sm cursor-pointer disabled:opacity-50"
+  }, loading ? 'Sending OTP...' : 'Send OTP')) : /*#__PURE__*/React.createElement("form", {
+    onSubmit: handleVerifyOtp,
+    className: "space-y-3"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between text-xs text-slate-600"
+  }, /*#__PURE__*/React.createElement("span", null, "Sent to ", /*#__PURE__*/React.createElement("strong", {
+    className: "font-mono"
+  }, formattedPhone)), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setStep(1),
+    className: "text-[#2563EB] font-semibold hover:underline cursor-pointer"
+  }, "Change number")), /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    value: otpInput,
+    onChange: e => setOtpInput(e.target.value),
+    placeholder: "Enter 6-digit OTP",
+    maxLength: 6,
+    className: "w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-center text-sm font-mono tracking-widest focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+  }), /*#__PURE__*/React.createElement("button", {
+    type: "submit",
+    disabled: loading,
+    className: "w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold py-2.5 rounded-lg text-sm cursor-pointer"
+  }, loading ? 'Verifying...' : 'Verify OTP'), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between text-xs text-slate-500"
+  }, /*#__PURE__*/React.createElement("span", null, "Resend ", resendCount, "/3 (10m)"), countdown > 0 ? /*#__PURE__*/React.createElement("span", null, "Wait ", countdown, "s") : /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    disabled: resendCount >= 3,
+    onClick: () => handleSendOtp(null, formattedPhone),
+    className: "text-[#2563EB] font-semibold hover:underline cursor-pointer disabled:opacity-40"
+  }, "Resend OTP"))) : /*#__PURE__*/React.createElement("form", {
+    onSubmit: handleOfficerSignIn,
+    className: "space-y-3"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
+    className: "text-xs font-semibold text-slate-700 block mb-1"
+  }, "Officer Employee ID / Parichay SSO"), /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    value: officerIdInput,
+    onChange: e => setOfficerIdInput(e.target.value),
+    placeholder: "NIC-MOHUA-84920",
+    className: "w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+  })), /*#__PURE__*/React.createElement("button", {
+    type: "submit",
+    className: "w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold py-2.5 rounded-lg text-sm cursor-pointer"
+  }, "Sign in to Officer workspace")))));
+}
+
+// 2. INTERACTIVE TOUR MODAL (HOOK-SAFE WRAPPER)
 function TourGuideModal(props) {
   if (!props.isOpen) return null;
   return /*#__PURE__*/React.createElement(TourGuideModalInner, props);
 }
 function TourGuideModalInner({
-  onClose,
-  role = 'citizen',
-  t
+  onClose
 }) {
   const [stepIdx, setStepIdx] = useState(0);
-  const steps = role === 'officer' ? t?.tourGuide?.officerSteps || [{
-    title: '1. Command Desk KPI Bar',
-    desc: 'Real-time overview of open grievances, critical emergencies, and SLA breaches.'
+  const steps = [{
+    title: '1. Clean navigation',
+    desc: 'Use the left sidebar or the 4 tiles on Home to pick one task at a time without crowding.'
   }, {
-    title: '2. 4-Bar Context Scoring',
-    desc: 'Transparent breakdown of AI damage, real-world hazards, duplicate reports, and SLA age.'
+    title: '2. Report a problem in 3 steps',
+    desc: 'Step 1 adds photos or QR tags, Step 2 picks an exact map spot, Step 3 lets you type or speak details.'
   }, {
-    title: '3. GIS Map & Sensitive Zones',
-    desc: 'Interactive Leaflet map showing 200m buffer zones around schools and hospitals.'
+    title: '3. Check status & Ask Drishti',
+    desc: 'Search any ticket ID for its live progress stepper and pin map, or ask Drishti for writing or status help.'
   }, {
-    title: '4. Field Patrol Routing',
-    desc: 'Organizes open issues into ~300m clusters for on-ground repair crews with turn-by-turn navigation.'
-  }, {
-    title: '5. Repair Verification & Audit',
-    desc: 'Inspect before vs. after repair photos with interactive drag sliders.'
-  }] : t?.tourGuide?.citizenSteps || [{
-    title: '1. Welcome to NagarDrishti',
-    desc: 'National portal for reporting public infrastructure problems across Indian cities.'
-  }, {
-    title: '2. 1-Click AI Issue Reporting',
-    desc: 'Upload photos, pick any of 7 sectors, and let Edge AI classify severity automatically.'
-  }, {
-    title: '3. Interactive Map Pin & Sensitive Zones',
-    desc: 'Move the pin on OpenStreetMap; geofencing escalates issues within 200m of schools and hospitals.'
-  }, {
-    title: '4. Live 6-Stage Tracking',
-    desc: 'Follow progress from submission to closure, share on WhatsApp, and rate completed repairs.'
-  }, {
-    title: '5. Accessibility & Multilingual',
-    desc: 'Scale text with A- | A | A+, toggle High Contrast, and switch between English, Hindi, or Punjabi.'
+    title: '4. Officer dashboard & Field work',
+    desc: 'Signed-in officers unlock Command & Control triage, Analytics, Insights, Print QR tags, and 300m Field work batches.'
   }];
-  const currentStep = steps[stepIdx] || steps[0];
-  const handleFinish = () => {
+  const current = steps[stepIdx] || steps[0];
+  const finish = () => {
     safeStorageSet('nagardrishti_tour_completed', 'true');
     onClose();
   };
   return /*#__PURE__*/React.createElement("div", {
-    className: "fixed inset-0 z-50 bg-[#082842]/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 animate-fadeIn"
+    className: "fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 animate-fadeIn"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-3xl shadow-2xl max-w-lg w-full p-6 border-4 border-[#0B3B60] space-y-5"
+    className: "bg-white rounded-xl shadow-lg max-w-md w-full border border-slate-200 p-6 space-y-5"
   }, /*#__PURE__*/React.createElement("div", {
     className: "flex items-center justify-between border-b border-slate-200 pb-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5"
-  }, steps.map((_, i) => /*#__PURE__*/React.createElement("span", {
-    key: i,
-    className: `h-2.5 rounded-full transition-all ${i === stepIdx ? 'bg-[#FF671F] w-6' : i < stepIdx ? 'bg-[#0B3B60] w-2.5' : 'bg-slate-300 w-2.5'}`
-  }))), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-3"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-mono font-bold text-[#486581]"
+    className: "text-xs font-mono font-semibold text-slate-500"
   }, "Step ", stepIdx + 1, " of ", steps.length), /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: handleFinish,
-    className: "text-slate-400 hover:text-[#0B3B60] font-bold text-sm cursor-pointer",
-    title: "Skip tour",
+    onClick: finish,
+    className: "text-slate-500 hover:text-slate-900 cursor-pointer",
     "aria-label": "Skip tour"
-  }, "\u2715"))), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-2 py-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-3xl block"
-  }, "\uD83E\uDDED"), /*#__PURE__*/React.createElement("h3", {
-    className: "text-lg font-black text-[#0B3B60]"
-  }, currentStep.title), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-slate-600 leading-relaxed font-medium"
-  }, currentStep.desc)), /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "X",
+    size: 18
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "text-base font-semibold text-slate-900"
+  }, current.title), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600 leading-relaxed"
+  }, current.desc)), /*#__PURE__*/React.createElement("div", {
     className: "flex items-center justify-between pt-2 border-t border-slate-200"
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => setStepIdx(prev => Math.max(0, prev - 1)),
     disabled: stepIdx === 0,
-    className: "px-3 py-1.5 text-xs font-bold text-[#0B3B60] disabled:opacity-30 cursor-pointer"
-  }, t?.tourGuide?.stepPrev || '← Previous'), stepIdx < steps.length - 1 ? /*#__PURE__*/React.createElement("button", {
+    onClick: () => setStepIdx(i => Math.max(0, i - 1)),
+    className: "text-sm font-semibold text-slate-600 disabled:opacity-30 cursor-pointer"
+  }, "Previous"), stepIdx < steps.length - 1 ? /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => setStepIdx(prev => Math.min(steps.length - 1, prev + 1)),
-    className: "bg-[#0B3B60] hover:bg-[#082842] text-white px-4 py-2 rounded-xl text-xs font-bold transition shadow cursor-pointer"
-  }, t?.tourGuide?.stepNext || 'Next Step →') : /*#__PURE__*/React.createElement("button", {
+    onClick: () => setStepIdx(i => i + 1),
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-4 py-2 rounded-lg text-sm cursor-pointer"
+  }, "Next") : /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: handleFinish,
-    className: "bg-[#138808] hover:bg-[#0E6606] text-white px-5 py-2 rounded-xl text-xs font-bold transition shadow cursor-pointer"
-  }, t?.tourGuide?.stepFinish || 'Finish Tour!'))));
+    onClick: finish,
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-4 py-2 rounded-lg text-sm cursor-pointer"
+  }, "Done"))));
 }
 
-// ========================================================
-// 6. FIELD PATROL VIEW COMPONENT (~300M ZONES & ROUTING)
-// ========================================================
+// 3. FIELD WORK VIEW (ZONE GRID + STOP LIST + INTERACTIVE ZONE MAP)
 function FieldPatrolView({
   onSimulateFix,
   t,
   lang
 }) {
-  const [patrolZones, setPatrolZones] = useState([]);
+  const [zones, setZones] = useState([]);
   const [selectedZone, setSelectedZone] = useState(null);
   const [loading, setLoading] = useState(true);
   const [completedStops, setCompletedStops] = useState(() => {
@@ -8051,44 +9963,105 @@ function FieldPatrolView({
       return [];
     }
   });
+  const zoneMapRef = useRef(null);
+  const zoneMapInst = useRef(null);
   useEffect(() => {
     fetch('/api/patrol/zones').then(r => r.json()).then(d => {
       if (d.zones && d.zones.length) {
-        setPatrolZones(d.zones);
+        setZones(d.zones);
         setSelectedZone(d.zones[0]);
       }
     }).catch(() => {
-      const fallback = [{
+      const fb = [{
         zone_id: 'PZ-WARD-04-A',
-        name: 'Ward 4 - GT Road & Hospital Corridor',
-        issues_count: 2,
+        name: 'Ward 4 — GT Road & Hospital Corridor',
         highest_tier: 'Critical',
-        recommended_crew: '2 Senior Electrical Linemen + 1 Jetting Tanker',
+        issues_count: 2,
+        recommended_crew: '2 Electrical Linemen + 1 Jetting Tanker',
         stops: [{
           stop_number: 1,
-          issue_id: 'ND-2026-84920',
-          title: 'Deep Drainage Pit near Civil Hospital',
+          issue_id: 'INF-2026-00101',
+          title: 'Uncovered Deep Drainage Pit',
           category: 'Drainage',
           severity_tier: 'Critical',
+          lat: 31.2528,
+          lng: 75.7032,
           address: 'Model Town Crossing',
           google_maps_url: 'https://maps.google.com/?q=31.2528,75.7032',
           osm_url: 'https://www.openstreetmap.org/?mlat=31.2528&mlon=75.7032'
         }, {
           stop_number: 2,
-          issue_id: 'ND-2026-84918',
+          issue_id: 'INF-2026-00102',
           title: 'Exposed High-Voltage Cable',
           category: 'Streetlights',
           severity_tier: 'Critical',
+          lat: 31.2548,
+          lng: 75.7042,
           address: 'Opp. Civil Hospital Gate 2',
           google_maps_url: 'https://maps.google.com/?q=31.2548,75.7042',
           osm_url: 'https://www.openstreetmap.org/?mlat=31.2548&mlon=75.7042'
         }]
       }];
-      setPatrolZones(fallback);
-      setSelectedZone(fallback[0]);
+      setZones(fb);
+      setSelectedZone(fb[0]);
     }).finally(() => setLoading(false));
   }, []);
-  const handleMarkStopDone = issueId => {
+  useEffect(() => {
+    if (!zoneMapRef.current || !selectedZone || typeof L === 'undefined') return;
+    if (zoneMapInst.current) {
+      try {
+        zoneMapInst.current.remove();
+      } catch (e) {}
+      zoneMapInst.current = null;
+    }
+    let timer = null;
+    try {
+      const center = selectedZone.stops?.[0] ? [selectedZone.stops[0].lat, selectedZone.stops[0].lng] : [31.2536, 75.7037];
+      const map = L.map(zoneMapRef.current, {
+        center,
+        zoom: 15
+      });
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: 'OpenStreetMap'
+      }).addTo(map);
+      const latlngs = [];
+      (selectedZone.stops || []).forEach(st => {
+        if (!st.lat || !st.lng) return;
+        latlngs.push([st.lat, st.lng]);
+        const icon = L.divIcon({
+          className: 'patrol-pin',
+          html: `<div style="background:#2563EB;color:#fff;border:2px solid #fff;width:26px;height:26px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;box-shadow:0 2px 6px rgba(0,0,0,0.35);">${st.stop_number}</div>`,
+          iconSize: [26, 26],
+          iconAnchor: [13, 13]
+        });
+        L.marker([st.lat, st.lng], {
+          icon
+        }).bindPopup(`${st.stop_number}. ${st.title}`).addTo(map);
+      });
+      if (latlngs.length > 1) {
+        L.polyline(latlngs, {
+          color: '#2563EB',
+          weight: 3,
+          dashArray: '6,6'
+        }).addTo(map);
+      }
+      zoneMapInst.current = map;
+      timer = setTimeout(() => {
+        if (zoneMapInst.current) zoneMapInst.current.invalidateSize();
+      }, 250);
+    } catch (e) {}
+    return () => {
+      if (timer) clearTimeout(timer);
+      if (zoneMapInst.current) {
+        try {
+          zoneMapInst.current.remove();
+        } catch (e) {}
+        zoneMapInst.current = null;
+      }
+    };
+  }, [selectedZone]);
+  const markStopDone = issueId => {
     setCompletedStops(prev => {
       const next = prev.includes(issueId) ? prev : [...prev, issueId];
       safeStorageSet('nagardrishti_patrol_offline_sync', JSON.stringify(next));
@@ -8097,308 +10070,263 @@ function FieldPatrolView({
     if (onSimulateFix) onSimulateFix(issueId);
   };
   return /*#__PURE__*/React.createElement("div", {
-    className: "space-y-6 pb-12 animate-fadeIn"
+    className: "max-w-6xl mx-auto space-y-6 animate-fadeIn"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-gradient-to-r from-[#0B3B60] via-[#082842] to-[#138808] text-white p-5 sm:p-6 rounded-2xl shadow-lg border-b-4 border-[#FF671F] space-y-2"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl"
-  }, "\uD83D\uDC77"), /*#__PURE__*/React.createElement("h2", {
-    className: "text-xl sm:text-2xl font-black"
-  }, t?.patrolMode?.title || 'Mobile Squad Field Patrol Routes (~300m Zones)')), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-slate-200"
-  }, t?.patrolMode?.subtitle || 'Optimized clusters for on-ground repair crews with turn-by-turn navigation via Google Maps & OpenStreetMap'), /*#__PURE__*/React.createElement("div", {
-    className: "pt-1 text-[11px] text-emerald-300 font-bold flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDCE1"), /*#__PURE__*/React.createElement("span", null, t?.patrolMode?.offlineNotice || 'Offline Synchronized: Saves stops locally in case of cellular drop.'))), loading ? /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-2xl p-8 text-center text-xs font-bold text-[#0B3B60] border border-[#D9E2EC]"
-  }, "\u23F3 Loading ~300m Field Patrol Clusters...") : /*#__PURE__*/React.createElement("div", {
-    className: "grid grid-cols-1 md:grid-cols-2 gap-4"
-  }, patrolZones.map(zone => {
-    const isSelected = selectedZone && selectedZone.zone_id === zone.zone_id;
-    return /*#__PURE__*/React.createElement("div", {
-      key: zone.zone_id,
-      onClick: () => setSelectedZone(zone),
-      className: `p-4 rounded-2xl border-2 transition cursor-pointer space-y-2.5 ${isSelected ? 'bg-blue-50/90 border-[#0B3B60] shadow-md ring-2 ring-[#0B3B60]/20' : 'bg-white border-[#D9E2EC] hover:border-slate-400'}`
-    }, /*#__PURE__*/React.createElement("div", {
-      className: "flex items-center justify-between"
-    }, /*#__PURE__*/React.createElement("span", {
-      className: "font-mono text-xs font-black bg-blue-100 text-[#0B3B60] px-2 py-0.5 rounded"
-    }, zone.zone_id), /*#__PURE__*/React.createElement(SeverityTierBadge, {
-      tier: zone.highest_tier,
-      t: t
-    })), /*#__PURE__*/React.createElement("h3", {
-      className: "text-sm font-black text-[#102A43]"
-    }, zone[`name_${lang}`] || zone.name), /*#__PURE__*/React.createElement("div", {
-      className: "text-xs text-slate-600 font-medium"
-    }, /*#__PURE__*/React.createElement("strong", null, t?.patrolMode?.crewRecommended || 'Recommended Crew:'), ' ', zone[`recommended_crew_${lang}`] || zone.recommended_crew), /*#__PURE__*/React.createElement("div", {
-      className: "flex items-center justify-between text-xs font-bold text-[#0B3B60] pt-1 border-t border-slate-200"
-    }, /*#__PURE__*/React.createElement("span", null, zone.stops ? zone.stops.length : 0, " ", t?.patrolMode?.stopsCount || 'Inspection Stops'), /*#__PURE__*/React.createElement("span", {
-      className: "text-[#FF671F]"
-    }, isSelected ? 'Active Route ➔' : 'Select Zone')));
-  })), selectedZone && /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-2xl border border-[#D9E2EC] shadow-sm p-5 space-y-4"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "border-b border-slate-200 pb-3"
-  }, /*#__PURE__*/React.createElement("h3", {
-    className: "text-base font-black text-[#0B3B60]"
-  }, selectedZone[`name_${lang}`] || selectedZone.name, " \u2014 Inspection Stop Sequence"), /*#__PURE__*/React.createElement("p", {
-    className: "text-xs text-[#486581]"
-  }, "Follow stops in order to minimize crew transit and clear emergency SLAs first.")), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-3"
-  }, (selectedZone.stops || []).map(stop => {
-    const isDone = completedStops.includes(stop.issue_id);
-    return /*#__PURE__*/React.createElement("div", {
-      key: stop.stop_number,
-      className: `p-4 rounded-xl border flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition ${isDone ? 'bg-emerald-50 border-emerald-300' : 'bg-slate-50 border-slate-300'}`
-    }, /*#__PURE__*/React.createElement("div", {
-      className: "flex items-start space-x-3"
-    }, /*#__PURE__*/React.createElement("span", {
-      className: `w-8 h-8 rounded-full flex items-center justify-center font-black text-xs shrink-0 ${isDone ? 'bg-emerald-600 text-white' : 'bg-[#0B3B60] text-white'}`
-    }, isDone ? '✓' : stop.stop_number), /*#__PURE__*/React.createElement("div", {
-      className: "space-y-0.5"
-    }, /*#__PURE__*/React.createElement("div", {
-      className: "flex items-center space-x-2"
-    }, /*#__PURE__*/React.createElement("span", {
-      className: "font-mono text-xs font-bold text-[#0B3B60]"
-    }, stop.issue_id), /*#__PURE__*/React.createElement(SeverityTierBadge, {
-      tier: stop.severity_tier,
-      t: t
-    })), /*#__PURE__*/React.createElement("h4", {
-      className: "text-xs font-bold text-[#102A43]"
-    }, stop.title), /*#__PURE__*/React.createElement("p", {
-      className: "text-[11px] text-[#486581]"
-    }, "\uD83D\uDCCD ", stop.address))), /*#__PURE__*/React.createElement("div", {
-      className: "flex flex-wrap items-center gap-2 shrink-0"
-    }, /*#__PURE__*/React.createElement("a", {
-      href: stop.google_maps_url || 'https://maps.google.com',
-      target: "_blank",
-      rel: "noopener noreferrer",
-      className: "px-2.5 py-1.5 bg-blue-50 text-[#0B3B60] hover:bg-[#0B3B60] hover:text-white rounded-lg text-xs font-bold border border-blue-200 transition"
-    }, t?.patrolMode?.navGoogle || 'Google Maps ↗'), /*#__PURE__*/React.createElement("a", {
-      href: stop.osm_url || 'https://www.openstreetmap.org',
-      target: "_blank",
-      rel: "noopener noreferrer",
-      className: "px-2.5 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-lg text-xs font-bold border border-slate-300 transition"
-    }, t?.patrolMode?.navOsm || 'OSM ↗'), !isDone ? /*#__PURE__*/React.createElement("button", {
+    className: "space-y-1"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-[1.75rem] font-semibold text-slate-900"
+  }, "Field work"), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-600"
+  }, "Group nearby issues into ~300m route batches for repair crews (saved offline automatically).")), loading ? /*#__PURE__*/React.createElement(SkeletonCardList, {
+    count: 2
+  }) : zones.length === 0 ? /*#__PURE__*/React.createElement(EmptyStateCard, {
+    icon: "Route",
+    title: "No active patrol batches",
+    description: "Nearby open reports will group into 300m crew routes automatically."
+  }) : /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+  }, zones.map(z => {
+    const active = selectedZone && selectedZone.zone_id === z.zone_id;
+    return /*#__PURE__*/React.createElement("button", {
+      key: z.zone_id,
       type: "button",
-      onClick: () => handleMarkStopDone(stop.issue_id),
-      className: "px-3 py-1.5 bg-[#138808] hover:bg-[#0E6606] text-white rounded-lg text-xs font-bold shadow transition cursor-pointer"
-    }, t?.patrolMode?.markComplete || 'Check-off & Fix') : /*#__PURE__*/React.createElement("span", {
-      className: "px-3 py-1.5 bg-emerald-100 text-emerald-800 rounded-lg text-xs font-black border border-emerald-300"
-    }, t?.patrolMode?.completedBadge || '✓ Completed')));
-  }))));
+      onClick: () => setSelectedZone(z),
+      className: `text-left bg-white rounded-xl border p-4 shadow-sm transition space-y-2 cursor-pointer ${active ? 'border-[#2563EB] ring-1 ring-[#2563EB]' : 'border-slate-200 hover:border-slate-300'}`
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "flex items-center justify-between gap-2"
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "font-mono text-xs font-semibold text-[#2563EB]"
+    }, z.zone_id), /*#__PURE__*/React.createElement(SeverityTierBadge, {
+      tier: z.highest_tier,
+      t: t
+    })), /*#__PURE__*/React.createElement("h2", {
+      className: "text-sm font-semibold text-slate-900"
+    }, z[`name_${lang}`] || z.name), /*#__PURE__*/React.createElement("p", {
+      className: "text-xs text-slate-600"
+    }, z.stops?.length || z.issues_count, " grouped stops \xB7 ", z[`recommended_crew_${lang}`] || z.recommended_crew));
+  })), selectedZone && /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 lg:grid-cols-12 gap-5 items-start"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-6 bg-white border border-slate-200 rounded-xl p-5 shadow-sm space-y-3"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "text-base font-semibold text-slate-900"
+  }, "Ordered stops \u2014 ", selectedZone.zone_id), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-3"
+  }, (selectedZone.stops || []).map(st => {
+    const done = completedStops.includes(st.issue_id);
+    return /*#__PURE__*/React.createElement("div", {
+      key: st.issue_id,
+      className: "p-3.5 border border-slate-200 rounded-xl space-y-2 bg-slate-50"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "flex items-center justify-between gap-2"
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "text-xs font-mono font-semibold text-slate-900"
+    }, "Stop #", st.stop_number, " \xB7 ", st.issue_id), /*#__PURE__*/React.createElement(SeverityTierBadge, {
+      tier: st.severity_tier,
+      t: t
+    })), /*#__PURE__*/React.createElement("p", {
+      className: "text-sm font-semibold text-slate-900"
+    }, st.title), /*#__PURE__*/React.createElement("p", {
+      className: "text-xs text-slate-600"
+    }, st.address), /*#__PURE__*/React.createElement("div", {
+      className: "flex flex-wrap items-center justify-between gap-2 pt-1"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "flex items-center gap-3 text-xs font-semibold text-[#2563EB]"
+    }, /*#__PURE__*/React.createElement("a", {
+      href: st.google_maps_url,
+      target: "_blank",
+      rel: "noreferrer",
+      className: "hover:underline"
+    }, "Navigate (Google)"), /*#__PURE__*/React.createElement("a", {
+      href: st.osm_url,
+      target: "_blank",
+      rel: "noreferrer",
+      className: "hover:underline"
+    }, "Navigate (OSM)")), /*#__PURE__*/React.createElement("button", {
+      type: "button",
+      onClick: () => markStopDone(st.issue_id),
+      className: `px-3 py-1 rounded-lg text-xs font-semibold cursor-pointer border ${done ? 'bg-slate-200 text-slate-700 border-slate-300' : 'bg-[#2563EB] text-white border-[#2563EB] hover:bg-[#1D4ED8]'}`
+    }, done ? 'Completed (synced)' : 'Mark complete')));
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-6 bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm"
+  }, /*#__PURE__*/React.createElement("div", {
+    ref: zoneMapRef,
+    className: "w-full h-[380px] z-0"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "p-3 border-t border-slate-200 text-xs text-slate-600"
+  }, "Route line connects grouped repairs within the ~300m sector corridor.")))));
 }
 
-// ========================================================
-// 7. LEAFLET GOV MAP (PINS vs HEATMAP + 200M ZONES + CORRIDOR JUMPS + LEGEND)
-// ========================================================
+// 4. INTERACTIVE LEAFLET GIS MAP FOR COMMAND & CONTROL
 function LeafletGovMap({
   issues,
   selectedIssue,
-  panTarget,
   onSelectIssue,
+  center: propCenter,
   t,
-  lang
+  lang,
+  mapHeight = '440px'
 }) {
-  const mapContainerRef = useRef(null);
-  const mapInstanceRef = useRef(null);
-  const markersLayerRef = useRef(null);
-  const zonesLayerRef = useRef(null);
-  const [showSensitiveZones, setShowSensitiveZones] = useState(true);
-  const [viewMode, setViewMode] = useState('pins'); // 'pins' | 'heatmap'
-
+  const mapRef = useRef(null);
+  const mapInst = useRef(null);
+  const [mapMode, setMapMode] = useState('pins'); // 'pins' | 'heatmap'
+  const [showZones, setShowZones] = useState(true);
+  const [dayRange, setDayRange] = useState(45);
+  const visibleIssues = useMemo(() => {
+    return (issues || []).filter(i => (i.reportedDaysAgo ?? 0) <= dayRange);
+  }, [issues, dayRange]);
   useEffect(() => {
-    const resizeTimer = setTimeout(() => {
-      if (mapInstanceRef.current) mapInstanceRef.current.invalidateSize();
-    }, 250);
-    return () => clearTimeout(resizeTimer);
-  }, [selectedIssue, viewMode, showSensitiveZones]);
-  useEffect(() => {
-    if (panTarget && mapInstanceRef.current && typeof L !== 'undefined') {
+    if (!mapRef.current || typeof L === 'undefined') return;
+    if (mapInst.current) {
       try {
-        mapInstanceRef.current.flyTo([panTarget.lat, panTarget.lng], panTarget.zoom || 14);
+        mapInst.current.remove();
       } catch (e) {}
+      mapInst.current = null;
     }
-  }, [panTarget]);
-  useEffect(() => {
-    if (!mapContainerRef.current || typeof L === 'undefined') return;
-    if (!mapInstanceRef.current) {
-      const map = L.map(mapContainerRef.current, {
-        center: [31.2536, 75.7037],
-        zoom: 13,
-        zoomControl: false
+    let timer = null;
+    try {
+      const center = propCenter ? propCenter : selectedIssue?.coordinates ? [selectedIssue.coordinates.lat, selectedIssue.coordinates.lng] : [31.2536, 75.7037];
+      const map = L.map(mapRef.current, {
+        center,
+        zoom: 13
       });
-      L.control.zoom({
-        position: 'bottomright'
-      }).addTo(map);
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 19,
-        attribution: '© OpenStreetMap | MoHUA'
+        attribution: 'OpenStreetMap'
       }).addTo(map);
-      zonesLayerRef.current = L.layerGroup().addTo(map);
-      markersLayerRef.current = L.layerGroup().addTo(map);
-      mapInstanceRef.current = map;
-    }
-    const markersLayer = markersLayerRef.current;
-    const zonesLayer = zonesLayerRef.current;
-    markersLayer.clearLayers();
-    zonesLayer.clearLayers();
-    if (showSensitiveZones && SENSITIVE_ZONES_LIST) {
-      SENSITIVE_ZONES_LIST.forEach(z => {
-        const circle = L.circle([z.lat, z.lng], {
-          color: '#DC2626',
-          fillColor: '#EF4444',
-          fillOpacity: 0.16,
-          weight: 2,
-          dashArray: '4, 4',
-          radius: 200
-        }).addTo(zonesLayer);
-        circle.bindTooltip(`<strong>${z.icon} ${z.name}</strong><br/>200m Civil Buffer`);
-        const iconMarker = L.divIcon({
-          html: `<div style="background:white; border:2px solid #DC2626; border-radius:50%; width:26px; height:26px; display:flex; align-items:center; justify-content:center; font-size:13px; box-shadow:0 2px 6px rgba(0,0,0,0.3);">${z.icon}</div>`,
-          className: 'zone-center-icon',
-          iconSize: [26, 26],
-          iconAnchor: [13, 13]
+      const tierColors = {
+        Critical: '#DC2626',
+        High: '#EA580C',
+        Medium: '#D97706',
+        Low: '#0D9488'
+      };
+      const tierShapes = {
+        Critical: '!',
+        High: '▲',
+        Medium: '●',
+        Low: '▼'
+      };
+      if (showZones && SENSITIVE_ZONES_LIST) {
+        SENSITIVE_ZONES_LIST.forEach(z => {
+          L.circle([z.lat, z.lng], {
+            color: '#2563EB',
+            fillColor: '#2563EB',
+            fillOpacity: 0.08,
+            weight: 1.5,
+            dashArray: '4,4',
+            radius: z.radius_m || 200
+          }).addTo(map);
         });
-        L.marker([z.lat, z.lng], {
-          icon: iconMarker
-        }).addTo(zonesLayer);
-      });
-    }
-    issues.forEach(issue => {
-      if (!issue.coordinates) return;
-      const {
-        lat,
-        lng
-      } = issue.coordinates;
-      const sev = issue.severityTier || issue.severity || 'Medium';
-      if (viewMode === 'heatmap') {
-        const radius = sev === 'Critical' ? 450 : sev === 'High' ? 320 : 200;
-        const fillColor = sev === 'Critical' ? '#DC2626' : sev === 'High' ? '#EA580C' : sev === 'Medium' ? '#D97706' : '#0D9488';
-        const circle = L.circle([lat, lng], {
-          color: fillColor,
-          fillColor,
-          fillOpacity: 0.42,
-          weight: 1.5,
-          radius
-        }).addTo(markersLayer);
-        circle.bindTooltip(`<strong>${issue.id}</strong>: ${getLoc(issue, 'title', lang)}`);
-        circle.on('click', () => onSelectIssue(issue));
-        return;
       }
-      let shapeHtml = '';
-      if (sev === 'Critical') {
-        shapeHtml = `<div style="position:relative; width:34px; height:34px; display:flex; align-items:center; justify-content:center;">
-          <div style="position:absolute; width:30px; height:30px; background:#DC2626; border-radius:6px; transform:rotate(45deg); border:2px solid white; box-shadow:0 0 10px rgba(220,38,38,0.7);"></div>
-          <span style="position:relative; z-index:2; color:white; font-weight:900; font-size:15px;">!</span>
-          <span style="position:absolute; top:-5px; right:-5px; z-index:3; background:#FF671F; color:white; border-radius:10px; font-size:9px; padding:1px 4px; font-weight:900; border:1px solid white;">${issue.affectedCount || 1}</span>
-        </div>`;
-      } else if (sev === 'High') {
-        shapeHtml = `<div style="position:relative; width:32px; height:32px; background:#EA580C; border-radius:4px; border:2px solid white; box-shadow:0 2px 8px rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; color:white; font-size:13px; font-weight:bold;">
-          <span>▲</span>
-          <span style="position:absolute; top:-5px; right:-5px; background:#FF671F; color:white; border-radius:10px; font-size:9px; padding:1px 4px; font-weight:900; border:1px solid white;">${issue.affectedCount || 1}</span>
-        </div>`;
-      } else if (sev === 'Medium') {
-        shapeHtml = `<div style="position:relative; width:30px; height:30px; background:#D97706; border-radius:50%; border:2px solid white; box-shadow:0 2px 8px rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; color:white; font-size:13px; font-weight:bold;">
-          <span>●</span>
-          <span style="position:absolute; top:-5px; right:-5px; background:#FF671F; color:white; border-radius:10px; font-size:9px; padding:1px 4px; font-weight:900; border:1px solid white;">${issue.affectedCount || 1}</span>
-        </div>`;
-      } else {
-        shapeHtml = `<div style="position:relative; width:28px; height:28px; background:#0D9488; border-radius:6px; border:2px solid white; box-shadow:0 2px 8px rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; color:white; font-size:12px; font-weight:bold;">
-          <span>▼</span>
-        </div>`;
-      }
-      const icon = L.divIcon({
-        html: shapeHtml,
-        className: 'custom-tier-marker',
-        iconSize: [34, 34],
-        iconAnchor: [17, 17]
+      visibleIssues.forEach(issue => {
+        if (!issue.coordinates) return;
+        const tier = issue.severityTier || issue.severity || 'Medium';
+        const color = tierColors[tier] || '#D97706';
+        if (mapMode === 'heatmap') {
+          L.circle([issue.coordinates.lat, issue.coordinates.lng], {
+            color,
+            fillColor: color,
+            fillOpacity: 0.3,
+            weight: 1,
+            radius: Math.max(70, (issue.affectedCount || 5) * 4)
+          }).addTo(map).on('click', () => onSelectIssue && onSelectIssue(issue));
+        } else {
+          const isSel = selectedIssue && selectedIssue.id === issue.id;
+          const icon = L.divIcon({
+            className: 'cmd-pin',
+            html: `<div style="background:${color}; color:#FFF; border:${isSel ? '3px solid #2563EB' : '2px solid #FFF'}; width:26px; height:26px; border-radius:999px; display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:600; box-shadow:0 2px 6px rgba(0,0,0,0.35); cursor:pointer;">${tierShapes[tier] || '●'}</div>`,
+            iconSize: [26, 26],
+            iconAnchor: [13, 13]
+          });
+          L.marker([issue.coordinates.lat, issue.coordinates.lng], {
+            icon
+          }).addTo(map).on('click', () => onSelectIssue && onSelectIssue(issue));
+        }
       });
-      const marker = L.marker([lat, lng], {
-        icon
-      }).addTo(markersLayer);
-      marker.bindTooltip(`<strong>${issue.id}</strong> (${sev})<br/>${getLoc(issue, 'title', lang)}`);
-      marker.on('click', () => onSelectIssue(issue));
-    });
-  }, [issues, selectedIssue, showSensitiveZones, viewMode, lang]);
-
-  // Quick Pan Handler
-  const panTo = (lat, lng, zoom = 13) => {
-    if (mapInstanceRef.current) {
-      mapInstanceRef.current.flyTo([lat, lng], zoom);
-    }
-  };
+      mapInst.current = map;
+      timer = setTimeout(() => {
+        if (mapInst.current) mapInst.current.invalidateSize();
+      }, 250);
+    } catch (e) {}
+    return () => {
+      if (timer) clearTimeout(timer);
+      if (mapInst.current) {
+        try {
+          mapInst.current.remove();
+        } catch (e) {}
+        mapInst.current = null;
+      }
+    };
+  }, [visibleIssues, selectedIssue?.id, mapMode, showZones, propCenter?.[0], propCenter?.[1]]);
   return /*#__PURE__*/React.createElement("div", {
-    className: "w-full h-full relative"
+    className: "bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm"
   }, /*#__PURE__*/React.createElement("div", {
-    ref: mapContainerRef,
-    className: "w-full h-full z-0"
-  }), /*#__PURE__*/React.createElement("div", {
-    className: "absolute top-3 left-3 z-[400] flex flex-col gap-1.5"
+    className: "p-3 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-1.5"
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => setShowSensitiveZones(prev => !prev),
-    className: `px-2.5 py-1.5 rounded-xl text-[11px] font-bold shadow-md transition flex items-center space-x-1 border cursor-pointer ${showSensitiveZones ? 'bg-[#0B3B60] text-white border-white/20' : 'bg-white text-slate-700 border-slate-300'}`,
-    title: "Toggle 200m school & hospital sensitive perimeter zones"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFEB"), /*#__PURE__*/React.createElement("span", null, showSensitiveZones ? 'Hide 200m Zones' : 'Show 200m Zones')), /*#__PURE__*/React.createElement("div", {
-    className: "flex flex-wrap gap-1 max-w-[190px]"
-  }, [{
-    label: '📍 LPU GT Rd',
-    lat: 31.2536,
-    lng: 75.7037,
-    z: 14
-  }, {
-    label: '🏢 Delhi',
-    lat: 28.6139,
-    lng: 77.209,
-    z: 12
-  }, {
-    label: '🏙️ Mumbai',
-    lat: 19.076,
-    lng: 72.8777,
-    z: 12
-  }].map(c => /*#__PURE__*/React.createElement("button", {
-    key: c.label,
+    onClick: () => setMapMode('pins'),
+    className: `px-2.5 py-1 rounded-md font-semibold cursor-pointer ${mapMode === 'pins' ? 'bg-[#2563EB] text-white' : 'bg-slate-100 text-slate-700'}`
+  }, "Pins"), /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => panTo(c.lat, c.lng, c.z),
-    className: "bg-white/95 hover:bg-orange-50 text-[#0B3B60] border border-slate-300 px-1.5 py-0.5 rounded text-[10px] font-bold shadow-sm cursor-pointer"
-  }, c.label)))), /*#__PURE__*/React.createElement("div", {
-    className: "absolute top-3 right-3 z-[400] bg-white/95 backdrop-blur-md rounded-xl shadow-lg border border-[#D9E2EC] p-1 flex items-center space-x-1"
-  }, /*#__PURE__*/React.createElement("button", {
+    onClick: () => setMapMode('heatmap'),
+    className: `px-2.5 py-1 rounded-md font-semibold cursor-pointer ${mapMode === 'heatmap' ? 'bg-[#2563EB] text-white' : 'bg-slate-100 text-slate-700'}`
+  }, "Density"), /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => setViewMode('pins'),
-    className: `px-2.5 py-1 rounded-lg text-[11px] font-bold transition cursor-pointer ${viewMode === 'pins' ? 'bg-[#0B3B60] text-white shadow' : 'text-[#486581] hover:text-[#0B3B60]'}`
-  }, "\uD83D\uDCCD ", t?.map?.pinsMode || 'Pins'), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setViewMode('heatmap'),
-    className: `px-2.5 py-1 rounded-lg text-[11px] font-bold transition cursor-pointer ${viewMode === 'heatmap' ? 'bg-[#FF671F] text-white shadow' : 'text-[#486581] hover:text-[#FF671F]'}`
-  }, "\uD83D\uDD25 Heatmap")), /*#__PURE__*/React.createElement("div", {
-    className: "hidden sm:block absolute bottom-3 left-3 z-[400] bg-white/95 backdrop-blur-md p-2.5 rounded-2xl border border-slate-300 shadow-xl max-w-[230px] text-[10px] space-y-1 pointer-events-auto"
+    onClick: () => setShowZones(z => !z),
+    className: `px-2.5 py-1 rounded-md font-semibold cursor-pointer border ${showZones ? 'bg-[#EFF6FF] text-[#2563EB] border-blue-200' : 'bg-white text-slate-700 border-slate-200'}`
+  }, "200m Zones")), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "font-black text-[#0B3B60] uppercase tracking-wider block border-b pb-0.5"
-  }, t?.severityTiers?.legendTitle || 'Severity Tiers & SLAs'), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5"
+    className: "text-slate-600"
+  }, "Last ", dayRange, "d"), /*#__PURE__*/React.createElement("input", {
+    type: "range",
+    min: "1",
+    max: "45",
+    value: dayRange,
+    onChange: e => setDayRange(Number(e.target.value)),
+    className: "w-20",
+    "aria-label": "45-day heatmap timeline"
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "relative"
+  }, /*#__PURE__*/React.createElement("div", {
+    ref: mapRef,
+    style: {
+      width: '100%',
+      height: mapHeight
+    },
+    className: "z-0"
+  }), visibleIssues.length === 0 && /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-0 bg-white/90 flex items-center justify-center p-4 z-10"
+  }, /*#__PURE__*/React.createElement(EmptyStateCard, {
+    icon: "MapPinOff",
+    title: "No map pins in timeline",
+    description: "Widen the day slider or clear queue filters."
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 border-t border-slate-200 px-3 py-2 flex flex-wrap items-center gap-3 text-[11px] text-slate-700"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "w-3.5 h-3.5 rounded bg-red-600 text-white flex items-center justify-center font-bold"
-  }, "!"), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, "Critical:"), " SLA 24h")), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5"
+    className: "font-semibold text-slate-900"
+  }, "Tiers:"), /*#__PURE__*/React.createElement("span", {
+    className: "flex items-center gap-1"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "w-3.5 h-3.5 rounded bg-orange-500 text-white flex items-center justify-center font-bold"
-  }, "\u25B2"), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, "High:"), " Same-day (Auto 6h)")), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5"
+    className: "w-2.5 h-2.5 rounded-full bg-[#DC2626] inline-block"
+  }), " ! Critical (24h)"), /*#__PURE__*/React.createElement("span", {
+    className: "flex items-center gap-1"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "w-3.5 h-3.5 rounded-full bg-amber-500 text-white flex items-center justify-center font-bold"
-  }, "\u25CF"), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, "Medium:"), " Zone Crew 7d")), /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-1.5"
+    className: "w-2.5 h-2.5 rounded-full bg-[#EA580C] inline-block"
+  }), " \u25B2 High (24h)"), /*#__PURE__*/React.createElement("span", {
+    className: "flex items-center gap-1"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "w-3.5 h-3.5 rounded bg-teal-600 text-white flex items-center justify-center font-bold"
-  }, "\u25BC"), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, "Low:"), " Routine 14d"))));
+    className: "w-2.5 h-2.5 rounded-full bg-[#D97706] inline-block"
+  }), " \u25CF Medium (7d)"), /*#__PURE__*/React.createElement("span", {
+    className: "flex items-center gap-1"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "w-2.5 h-2.5 rounded-full bg-[#0D9488] inline-block"
+  }), " \u25BC Low (14d)")));
 }
 
-// ========================================================
-// 8. 5-FACTOR AI EXPLAINABILITY MODAL
-// ========================================================
+// 5. AI EXPLAINABILITY MATRIX MODAL (5-FACTOR SCORE / 100)
 function AiExplainabilityModal({
   issue,
   onClose,
@@ -8408,266 +10336,158 @@ function AiExplainabilityModal({
   if (!issue) return null;
   const breakdown = calculateScoreBreakdown(issue);
   return /*#__PURE__*/React.createElement("div", {
-    className: "fixed inset-0 z-50 bg-[#082842]/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 animate-fadeIn"
+    className: "fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 animate-fadeIn"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-3xl shadow-2xl max-w-xl w-full max-h-[92vh] overflow-y-auto custom-scrollbar border-4 border-[#0B3B60]"
+    className: "bg-white rounded-xl shadow-lg max-w-lg w-full border border-slate-200 overflow-hidden"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#0B3B60] text-white p-4 sticky top-0 z-10 flex items-center justify-between border-b-2 border-[#FF671F]"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xl"
-  }, "\u2696\uFE0F"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
-    className: "text-sm font-bold"
-  }, t?.explainability?.title || 'AI Priority Score Attribution Matrix'), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-slate-300"
-  }, issue.id, " \u2022 ", t?.explainability?.subtitle))), /*#__PURE__*/React.createElement("button", {
+    className: "bg-[#14213D] text-white p-4 flex items-center justify-between"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
+    className: "text-base font-semibold"
+  }, "Priority score calculation"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-slate-300"
+  }, issue.id, " \xB7 Score ", issue.aiPriorityScore || breakdown.totalScore, "/100")), /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: onClose,
-    className: "text-slate-300 hover:text-white bg-white/10 hover:bg-white/20 rounded-full w-7 h-7 flex items-center justify-center text-xs font-bold cursor-pointer",
+    className: "text-slate-300 hover:text-white p-1 cursor-pointer",
     "aria-label": "Close"
-  }, "\u2715")), /*#__PURE__*/React.createElement("div", {
-    className: "p-5 space-y-4"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#F4F7FA] p-3 rounded-xl border border-slate-200 flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs text-[#486581] font-bold block"
-  }, t?.explainability?.totalScoreLabel || 'AI Priority Score'), /*#__PURE__*/React.createElement("span", {
-    className: "text-3xl font-black text-[#D32F2F] font-mono"
-  }, issue.aiPriorityScore || breakdown.totalScore, "/100")), /*#__PURE__*/React.createElement("div", {
-    className: "text-right space-y-1"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-[#486581] font-semibold block"
-  }, t?.explainability?.formulaSub), /*#__PURE__*/React.createElement(SeverityBadge, {
-    severity: issue.severity,
-    t: t
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "X",
+    size: 18
   }))), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-2 text-xs"
+    className: "p-5 space-y-3 text-xs"
+  }, [{
+    name: '1. Visual & structural hazard',
+    score: breakdown.hazardScore,
+    max: 40,
+    detail: getLoc(issue, 'damageSummary', lang)
+  }, {
+    name: '2. Safety & 200m sensitive zone risk',
+    score: breakdown.safetyScore,
+    max: 25,
+    detail: getLoc(issue, 'location', lang)
+  }, {
+    name: '3. Community Me Too endorsements',
+    score: breakdown.crowdScore,
+    max: 15,
+    detail: `${issue.affectedCount || 1} citizen supports`
+  }, {
+    name: '4. SLA age escalation',
+    score: breakdown.slaScore,
+    max: 10,
+    detail: `${issue.slaHoursRemaining ?? 24}h left`
+  }, {
+    name: '5. Critical asset importance',
+    score: breakdown.assetScore,
+    max: 10,
+    detail: getLoc(issue, 'assignedDept', lang)
+  }].map((row, i) => /*#__PURE__*/React.createElement("div", {
+    key: i,
+    className: "bg-slate-50 border border-slate-200 rounded-lg p-3 space-y-1"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-slate-50 p-2.5 rounded-lg border border-slate-200"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex justify-between font-bold text-[#102A43]"
-  }, /*#__PURE__*/React.createElement("span", null, t?.explainability?.f1Title), /*#__PURE__*/React.createElement("span", {
-    className: "text-red-600 font-mono"
-  }, breakdown.hazardScore, "/40")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-[#486581] mt-0.5"
-  }, getLoc(issue, 'damageSummary', lang))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-slate-50 p-2.5 rounded-lg border border-slate-200"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex justify-between font-bold text-[#102A43]"
-  }, /*#__PURE__*/React.createElement("span", null, t?.explainability?.f2Title), /*#__PURE__*/React.createElement("span", {
-    className: "text-orange-600 font-mono"
-  }, breakdown.safetyScore, "/25")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-[#486581] mt-0.5"
-  }, "\uD83D\uDCCD ", getLoc(issue, 'location', lang))), /*#__PURE__*/React.createElement("div", {
-    className: "bg-slate-50 p-2.5 rounded-lg border border-slate-200"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex justify-between font-bold text-[#102A43]"
-  }, /*#__PURE__*/React.createElement("span", null, t?.explainability?.f3Title), /*#__PURE__*/React.createElement("span", {
-    className: "text-amber-600 font-mono"
-  }, breakdown.crowdScore, "/15")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-[#486581] mt-0.5"
-  }, "\uD83D\uDC65 ", issue.affectedCount || 1, " verified citizen endorsements")), /*#__PURE__*/React.createElement("div", {
-    className: "bg-slate-50 p-2.5 rounded-lg border border-slate-200"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex justify-between font-bold text-[#102A43]"
-  }, /*#__PURE__*/React.createElement("span", null, t?.explainability?.f4Title), /*#__PURE__*/React.createElement("span", {
-    className: "text-purple-600 font-mono"
-  }, breakdown.slaScore, "/10")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-[#486581] mt-0.5"
-  }, "\u23F3 ", issue.slaHoursRemaining, " hours remaining before SLA breach")), /*#__PURE__*/React.createElement("div", {
-    className: "bg-slate-50 p-2.5 rounded-lg border border-slate-200"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex justify-between font-bold text-[#102A43]"
-  }, /*#__PURE__*/React.createElement("span", null, t?.explainability?.f5Title), /*#__PURE__*/React.createElement("span", {
-    className: "text-blue-600 font-mono"
-  }, breakdown.assetScore, "/10")), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-[#486581] mt-0.5"
-  }, "\uD83C\uDFE2 ", getLoc(issue, 'assignedDept', lang)))), /*#__PURE__*/React.createElement("div", {
+    className: "flex justify-between font-semibold text-slate-900"
+  }, /*#__PURE__*/React.createElement("span", null, row.name), /*#__PURE__*/React.createElement("span", {
+    className: "font-mono text-[#2563EB]"
+  }, row.score, "/", row.max)), /*#__PURE__*/React.createElement("p", {
+    className: "text-slate-600"
+  }, row.detail))), /*#__PURE__*/React.createElement("div", {
     className: "pt-2 text-right"
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: onClose,
-    className: "bg-[#0B3B60] text-white text-xs font-bold px-4 py-2 rounded-xl cursor-pointer"
-  }, t?.common?.close || 'Close')))));
+    className: "bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold px-4 py-2 rounded-lg text-xs cursor-pointer"
+  }, "Close")))));
 }
 
-// ========================================================
-// 9. FOOTER COMPONENT
-// ========================================================
-function Footer({
-  t,
-  onOpenFeedback
+// 5B. OFFICIAL INDIAN GOVERNMENT MULTI-COLUMN PORTAL FOOTER
+function PortalFooter({
+  onNavigate,
+  onSelectCategoryReport,
+  jurisdiction,
+  t
 }) {
   return /*#__PURE__*/React.createElement("footer", {
-    className: "bg-[#082842] text-white pt-10 pb-6 border-t-4 border-[#FF671F]"
+    className: "bg-[#082842] text-white pt-10 pb-8 border-t-4 border-[#FF671F] mt-12 text-xs no-print"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 mb-8"
+    className: "max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "space-y-2"
+    className: "space-y-2.5"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-2.5"
+    className: "flex items-center gap-2.5"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white p-0.5 rounded shadow"
+    className: "bg-white p-1 rounded-lg shadow-sm shrink-0"
   }, /*#__PURE__*/React.createElement(NationalEmblemLogo, {
     className: "w-7 h-9",
     showMotto: false
   })), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
-    className: "font-black text-base tracking-tight block"
+    className: "font-semibold text-sm tracking-tight block"
   }, "Nagar Drishti (\u0928\u0917\u0930 \u0926\u0943\u0937\u094D\u091F\u093F)"), /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] text-slate-300 block"
-  }, "MoHUA \u2022 Digital India"))), /*#__PURE__*/React.createElement("p", {
+    className: "text-[11px] text-slate-300 block"
+  }, "MoHUA \xB7 Digital India \xB7 All India ULB Grid"))), /*#__PURE__*/React.createElement("p", {
     className: "text-slate-300 text-[11px] leading-relaxed"
-  }, t?.footer?.portalDesc || 'Smart Public Infrastructure Monitoring & Triage Portal for Indian Municipalities.'), /*#__PURE__*/React.createElement("div", {
-    className: "pt-1 flex items-center space-x-2 text-[10px] text-slate-400"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDEE1\uFE0F ", t?.common?.govOfIndia || 'Government of India'), /*#__PURE__*/React.createElement("span", null, "\u2022"), /*#__PURE__*/React.createElement("span", {
-    className: "text-[#FF671F] font-bold"
-  }, "MoHUA"))), /*#__PURE__*/React.createElement("div", {
+  }, t?.footer?.portalDesc || 'National Smart Public Infrastructure Monitoring Portal built with Context-Aware Priority Scoring & AI Proof Verification.'), /*#__PURE__*/React.createElement("div", {
+    className: "text-[11px] text-emerald-300 font-semibold"
+  }, "Active ULB: ", jurisdiction?.municipalCorp || 'Municipal Corporation Phagwara (MCP)')), /*#__PURE__*/React.createElement("div", {
     className: "space-y-2"
   }, /*#__PURE__*/React.createElement("span", {
-    className: "font-bold text-sm text-[#FF671F] block"
-  }, t?.footer?.categoriesHeading || 'Infrastructure Sectors'), /*#__PURE__*/React.createElement("ul", {
-    className: "space-y-1 text-slate-300 text-[11px]"
-  }, /*#__PURE__*/React.createElement("li", null, t?.categories?.Roads || 'Roads & Potholes'), /*#__PURE__*/React.createElement("li", null, t?.categories?.Streetlights || 'Streetlights & Wires'), /*#__PURE__*/React.createElement("li", null, t?.categories?.Drainage || 'Drainage & Sewers'), /*#__PURE__*/React.createElement("li", null, t?.categories?.['Public Toilets'] || 'Public Toilets'), /*#__PURE__*/React.createElement("li", null, t?.categories?.['Water Facilities'] || 'Water Facilities'), /*#__PURE__*/React.createElement("li", null, t?.categories?.['Waste Management'] || 'Waste Management'), /*#__PURE__*/React.createElement("li", null, t?.categories?.['Public Hazards'] || 'Detected Public Hazards'))), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "font-bold text-sm text-[#FF671F] block"
-  }, t?.footer?.quickLinksHeading || 'Quick Links'), /*#__PURE__*/React.createElement("ul", {
-    className: "space-y-1 text-slate-300 text-[11px]"
-  }, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
-    href: "#tracker-section",
-    className: "hover:text-white transition"
-  }, t?.footer?.linkTrack || 'Grievance Tracker')), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
-    href: "#hero",
-    className: "hover:text-white transition"
-  }, t?.footer?.linkGuidelines || 'MoHUA Guidelines')), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
-    href: "#hero",
-    className: "hover:text-white transition"
-  }, t?.footer?.linkCharter || 'Citizen Charter')), onOpenFeedback && /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onOpenFeedback,
-    className: "hover:text-white transition underline cursor-pointer"
-  }, "\uD83D\uDCAC ", t?.feedback?.navTab || 'Submit Feedback')))), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-2"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "font-bold text-sm text-[#FF671F] block"
-  }, t?.footer?.helplineHeading || 'National Helpline'), /*#__PURE__*/React.createElement("p", {
-    className: "text-lg font-black text-emerald-400 font-mono"
-  }, "1800-11-2026"), /*#__PURE__*/React.createElement("p", {
-    className: "text-slate-400 text-[10px]"
-  }, t?.footer?.helplineSub || 'Toll-free 24x7 Civic Infrastructure Nodal Desk'), /*#__PURE__*/React.createElement("p", {
-    className: "text-slate-300 text-[11px] pt-1"
-  }, "Official Nodal Email:", ' ', /*#__PURE__*/React.createElement("a", {
-    href: "mailto:support@nagardrishti.gov.in",
-    className: "underline text-amber-300 font-mono"
-  }, "support@nagardrishti.gov.in")))), /*#__PURE__*/React.createElement("div", {
-    className: "max-w-7xl mx-auto px-4 pt-4 border-t border-white/10 text-center text-slate-400 text-[11px]"
-  }, t?.footer?.attribution || '© 2026 Ministry of Housing and Urban Affairs (MoHUA), Government of India. NagarDrishti Platform.'));
-}
-
-// ========================================================
-// 10. PERSISTENT SUBMISSION SUCCESS MODAL WITH MINI MAP PIN
-// ========================================================
-function SubmissionSuccessModal({
-  issue,
-  onClose,
-  onTrackIssue,
-  lang
-}) {
-  if (!issue) return null;
-  return /*#__PURE__*/React.createElement("div", {
-    className: "fixed inset-0 z-50 bg-[#082842]/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-white rounded-3xl shadow-2xl max-w-lg w-full border-4 border-[#138808] overflow-hidden"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "h-2 w-full flex"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "h-full flex-1 bg-[#FF671F]"
-  }), /*#__PURE__*/React.createElement("div", {
-    className: "h-full flex-1 bg-white"
-  }), /*#__PURE__*/React.createElement("div", {
-    className: "h-full flex-1 bg-[#138808]"
-  })), /*#__PURE__*/React.createElement("div", {
-    className: "bg-[#138808] text-white p-5 flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center space-x-3"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-2xl shadow"
-  }, "\u2713"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
-    className: "text-base sm:text-lg font-black leading-tight"
-  }, lang === 'hi' ? 'शिकायत सफलतापूर्वक पंजीकृत हुई!' : lang === 'pa' ? 'ਸ਼ਿਕਾਇਤ ਸਫਲਤਾਪੂਰਵਕ ਦਰਜ ਕੀਤੀ ਗਈ!' : 'Grievance Registered Successfully!'), /*#__PURE__*/React.createElement("p", {
-    className: "text-[11px] text-emerald-100"
-  }, "MoHUA National Grievance Redressal Dispatch \u2022 Digital India"))), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onClose,
-    className: "text-white hover:text-emerald-200 text-lg font-bold w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition cursor-pointer",
-    title: "Close Dialog",
-    "aria-label": "Close"
-  }, "\u2715")), /*#__PURE__*/React.createElement("div", {
-    className: "p-5 sm:p-6 space-y-4"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "bg-emerald-50/60 border-2 border-dashed border-[#138808] p-4 rounded-2xl flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
-    className: "text-[10px] font-bold text-slate-500 uppercase tracking-wider block"
-  }, "Official Tracking Ticket ID"), /*#__PURE__*/React.createElement("span", {
-    className: "text-2xl font-mono font-black text-[#0B3B60]"
-  }, issue.id)), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(issue.id).catch(() => {});
-      }
-    },
-    className: "bg-[#0B3B60] hover:bg-[#082842] text-white px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer shadow-sm",
-    title: "Copy Ticket ID to Clipboard",
-    "aria-label": "Copy Ticket ID"
-  }, "\uD83D\uDCCB Copy ID")), /*#__PURE__*/React.createElement("div", {
-    className: "space-y-1.5"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-xs font-bold text-[#0B3B60] flex items-center space-x-1.5"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDDFA\uFE0F"), /*#__PURE__*/React.createElement("span", null, lang === 'hi' ? 'पुष्टीकृत स्थल मानचित्र पिन' : lang === 'pa' ? 'ਪ੍ਰਮਾਣਿਤ ਸਥਾਨ ਨਕਸ਼ਾ ਪਿੰਨ' : 'Confirmed Location Map Pin')), /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] font-mono text-slate-500 font-bold"
-  }, Number(issue.coordinates.lat).toFixed(4), "\xB0 N, ", Number(issue.coordinates.lng).toFixed(4), "\xB0 E")), /*#__PURE__*/React.createElement(MiniReportPinMap, {
-    lat: issue.coordinates.lat,
-    lng: issue.coordinates.lng,
-    tier: issue.severity,
-    areaName: issue.location_en,
-    height: "185px"
-  })), /*#__PURE__*/React.createElement("div", {
-    className: "bg-orange-50 border border-orange-200 p-3 rounded-xl text-xs text-[#0B3B60] flex items-center justify-between"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", {
-    className: "font-bold block"
-  }, "\u26A1 SLA Priority: ", issue.severity), /*#__PURE__*/React.createElement("span", {
-    className: "text-[11px] text-slate-600"
-  }, "Expected resolution dispatch within ", issue.slaHoursRemaining || 24, " hours")), /*#__PURE__*/React.createElement("span", {
-    className: "text-xl"
-  }, "\u23F1\uFE0F")), /*#__PURE__*/React.createElement("div", {
-    className: "flex gap-2.5 pt-2"
+    className: "font-semibold text-sm text-[#FF671F] block"
+  }, t?.footer?.categoriesHeading || 'DG-03 Civic Sectors'), /*#__PURE__*/React.createElement("ul", {
+    className: "space-y-1.5 text-slate-300 text-[11px]"
+  }, ['Roads', 'Streetlights', 'Drainage', 'Public Toilets', 'Water Facilities', 'Waste Management'].map(cat => /*#__PURE__*/React.createElement("li", {
+    key: cat
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => {
-      if (onTrackIssue) onTrackIssue(issue);
-      onClose();
-    },
-    className: "flex-1 bg-[#0B3B60] hover:bg-[#082842] text-white font-bold py-2.5 rounded-xl text-xs uppercase tracking-wider transition text-center cursor-pointer shadow",
-    title: "Track this grievance live in the tracking timeline",
-    "aria-label": "Track this grievance"
-  }, "\uD83D\uDD0D ", lang === 'hi' ? 'शिकायत ट्रैक करें' : lang === 'pa' ? 'ਸ਼ਿਕਾਇਤ ਟ੍ਰੈਕ ਕਰੋ' : 'Track This Grievance'), /*#__PURE__*/React.createElement("button", {
+    onClick: () => onSelectCategoryReport(cat),
+    className: "hover:text-white hover:underline cursor-pointer text-left"
+  }, t?.categories?.[cat] || cat))))), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-semibold text-sm text-[#FF671F] block"
+  }, t?.footer?.quickLinksHeading || 'Quick Navigation Desks'), /*#__PURE__*/React.createElement("ul", {
+    className: "space-y-1.5 text-slate-300 text-[11px]"
+  }, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: onClose,
-    className: "bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold px-5 py-2.5 rounded-xl text-xs transition cursor-pointer",
-    title: "Close success dialog",
-    "aria-label": "Done"
-  }, lang === 'hi' ? 'पूर्ण' : lang === 'pa' ? 'ਪੂਰਾ' : 'Done')))));
+    onClick: () => onNavigate('report'),
+    className: "hover:text-white hover:underline cursor-pointer"
+  }, "Citizen & Field Report Desk")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('officer'),
+    className: "hover:text-white hover:underline cursor-pointer"
+  }, "Municipal Command & Triage")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('patrol'),
+    className: "hover:text-white hover:underline cursor-pointer"
+  }, "Field Patrol Route Batches")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('qr_scan'),
+    className: "hover:text-white hover:underline cursor-pointer"
+  }, "Asset QR Scanner Hub")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => onNavigate('feedback'),
+    className: "hover:text-white hover:underline cursor-pointer"
+  }, "Citizen Feedback & Help")))), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-semibold text-sm text-[#FF671F] block"
+  }, t?.footer?.helplineHeading || 'National Municipal Helpline'), /*#__PURE__*/React.createElement("p", {
+    className: "text-lg font-semibold text-emerald-400 font-mono"
+  }, "1800-11-2026"), /*#__PURE__*/React.createElement("p", {
+    className: "text-slate-300 text-[11px]"
+  }, "24\xD77 Toll-Free Control Room \xB7", ' ', /*#__PURE__*/React.createElement("a", {
+    href: "mailto:support@nagardrishti.gov.in",
+    className: "text-blue-300 hover:text-white underline"
+  }, "support@nagardrishti.gov.in")), /*#__PURE__*/React.createElement("p", {
+    className: "text-slate-400 text-[10px] pt-1"
+  }, "Pan-India Registry Sync \xB7 ", /*#__PURE__*/React.createElement("span", {
+    className: "font-mono text-slate-300"
+  }, "2026 Live")))), /*#__PURE__*/React.createElement("div", {
+    className: "max-w-7xl mx-auto px-4 sm:px-6 pt-4 border-t border-white/10 text-center text-slate-400 text-[11px]"
+  }, t?.footer?.attribution || '© 2026 Ministry of Housing and Urban Affairs (MoHUA), Government of India · NagarDrishti Final Showcase'));
 }
 
-// ========================================================
-// 11. ROOT APPLICATION CONTAINER (APP)
-// ========================================================
+// 6. ROOT APP COORDINATOR WITH GOVERNMENT SIDEBAR SHELL
 function App() {
   const [lang, setLang] = useState(() => safeStorageGet('nagardrishti_lang', 'en'));
+  const [voiceLangPref, setVoiceLangPref] = useState(() => safeStorageGet('nagardrishti_voice_lang', 'en-IN'));
   const [fontSize, setFontSize] = useState(() => {
     const saved = safeStorageGet('nagardrishti_font_size');
     const parsed = saved ? parseInt(saved, 10) : 16;
@@ -8675,59 +10495,90 @@ function App() {
   });
   const [highContrast, setHighContrast] = useState(false);
   const [darkMode, setDarkMode] = useState(false);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeView, setActiveView] = useState(() => {
     try {
       const p = window.location.pathname;
+      if (p === '/report') return 'report';
+      if (p === '/tracker') return 'track';
+      if (p === '/feedback') return 'feedback';
       if (p === '/dashboard') return 'officer';
       if (p === '/patrol') return 'patrol';
     } catch (e) {}
-    return 'citizen';
+    return 'home';
   });
   const [issues, setIssues] = useState(INITIAL_ISSUES);
   const [selectedIssue, setSelectedIssue] = useState(INITIAL_ISSUES[0]);
+  const [recentlyChecked, setRecentlyChecked] = useState(() => {
+    try {
+      const s = safeStorageGet('nagardrishti_recent_tickets', '["ND-2026-84920"]');
+      const parsed = JSON.parse(s);
+      return Array.isArray(parsed) ? parsed : ['ND-2026-84920'];
+    } catch (e) {
+      return ['ND-2026-84920'];
+    }
+  });
   const [isOffline, setIsOffline] = useState(typeof navigator !== 'undefined' ? !navigator.onLine : false);
   const [offlineQueue, setOfflineQueue] = useState(() => {
     try {
-      const saved = safeStorageGet('nagardrishti_offline_queue');
-      return saved ? JSON.parse(saved) : [];
+      const saved = safeStorageGet('nagardrishti_offline_queue', '[]');
+      return JSON.parse(saved) || [];
     } catch (e) {
       return [];
     }
   });
-
-  // Modals
-  const [showIntroModal, setShowIntroModal] = useState(false);
-  const [showReportModal, setShowReportModal] = useState(false);
-  const [showFeedbackModal, setShowFeedbackModal] = useState(false);
-  const [showPrintQrModal, setShowPrintQrModal] = useState(false);
+  const [currentUser, setCurrentUser] = useState(null);
+  const [jurisdiction, setJurisdiction] = useState(() => {
+    try {
+      const saved = safeStorageGet('nagardrishti_jurisdiction');
+      if (saved) return JSON.parse(saved);
+    } catch (e) {}
+    return resolvePanIndiaJurisdiction({
+      state: 'Punjab',
+      district: 'Kapurthala (Phagwara)',
+      pincode: '144401'
+    });
+  });
+  const [showLoginModal, setShowLoginModal] = useState(() => {
+    try {
+      return window.location.pathname === '/login';
+    } catch (e) {
+      return false;
+    }
+  });
+  const [showJurisdictionModal, setShowJurisdictionModal] = useState(false);
+  const [loginInitialTab, setLoginInitialTab] = useState('citizen');
+  const [pendingOfficerView, setPendingOfficerView] = useState(null);
   const [showTourModal, setShowTourModal] = useState(false);
+  const [showDrishtiPanel, setShowDrishtiPanel] = useState(false);
   const [explainModalIssue, setExplainModalIssue] = useState(null);
   const [initialAssetTag, setInitialAssetTag] = useState(null);
-  const [showDrishtiAi, setShowDrishtiAi] = useState(false);
-  const [draftForReport, setDraftForReport] = useState(null);
-  const [submittedSuccessIssue, setSubmittedSuccessIssue] = useState(null);
+  const [initialReportCategory, setInitialReportCategory] = useState(null);
+  const [prepickedLocation, setPrepickedLocation] = useState(null);
+  const [draftFromDrishti, setDraftFromDrishti] = useState(null);
   const [trackedTicketId, setTrackedTicketId] = useState(null);
-
-  // User session
-  const [currentUser, setCurrentUser] = useState(null);
+  const [officerFilterChip, setOfficerFilterChip] = useState('all');
   const [toastMsg, setToastMsg] = useState('');
+  const handleSaveJurisdiction = nextLoc => {
+    const resolved = nextLoc?.municipalCorp ? nextLoc : resolvePanIndiaJurisdiction(nextLoc || {});
+    setJurisdiction(resolved);
+    try {
+      safeStorageSet('nagardrishti_jurisdiction', JSON.stringify(resolved));
+    } catch (e) {}
+    showToast(`Linked automatically to ${resolved.municipalCorp} (${resolved.pincode})`);
+  };
   const t = I18N[lang] || I18N.en;
+  const isOfficer = Boolean(currentUser && currentUser.role === 'officer');
   const showToast = msg => {
     setToastMsg(msg);
-    setTimeout(() => setToastMsg(''), 4000);
+    setTimeout(() => setToastMsg(''), 3500);
   };
-
-  // Root font size in px/rem
   useEffect(() => {
     document.documentElement.style.fontSize = `${fontSize}px`;
     document.documentElement.style.setProperty('--gov-font-size', `${fontSize}px`);
     safeStorageSet('nagardrishti_font_size', fontSize.toString());
   }, [fontSize]);
-  const handleIncreaseFontSize = () => setFontSize(prev => Math.min(22, prev + 2));
-  const handleDecreaseFontSize = () => setFontSize(prev => Math.max(14, prev - 2));
-  const handleResetFontSize = () => setFontSize(16);
-
-  // Contrast & Dark mode body classes
   useEffect(() => {
     if (highContrast) document.body.classList.add('high-contrast');else document.body.classList.remove('high-contrast');
     if (darkMode) document.body.classList.add('dark-mode');else document.body.classList.remove('dark-mode');
@@ -8736,18 +10587,21 @@ function App() {
     safeStorageSet('nagardrishti_lang', lang);
     document.documentElement.lang = lang;
   }, [lang]);
-
-  // Sync queued offline reports when online
   useEffect(() => {
-    const syncQueuedReports = async () => {
-      let currentQueue = [];
+    safeStorageSet('nagardrishti_voice_lang', voiceLangPref);
+  }, [voiceLangPref]);
+
+  // Offline auto-sync listener
+  useEffect(() => {
+    const syncQueue = async () => {
+      let currentQ = [];
       try {
-        currentQueue = JSON.parse(safeStorageGet('nagardrishti_offline_queue', '[]') || '[]');
+        currentQ = JSON.parse(safeStorageGet('nagardrishti_offline_queue', '[]') || '[]');
       } catch (e) {}
-      if (!currentQueue.length || !navigator.onLine) return;
+      if (!currentQ.length || !navigator.onLine) return;
       const remaining = [];
-      let syncedCount = 0;
-      for (const item of currentQueue) {
+      let synced = 0;
+      for (const item of currentQ) {
         try {
           const resp = await fetch('/api/issues', {
             method: 'POST',
@@ -8766,32 +10620,30 @@ function App() {
               imageUrl: item.imageUrl
             })
           });
-          if (resp.ok) syncedCount += 1;else remaining.push(item);
+          if (resp.ok) synced += 1;else remaining.push(item);
         } catch (err) {
           remaining.push(item);
         }
       }
       safeStorageSet('nagardrishti_offline_queue', JSON.stringify(remaining));
       setOfflineQueue(remaining);
-      if (syncedCount > 0) {
-        showToast(`Synced ${syncedCount} offline report(s) to municipal server!`);
-      }
+      if (synced > 0) showToast(`Synced ${synced} queued report(s).`);
     };
     const onOnline = () => {
       setIsOffline(false);
-      syncQueuedReports();
+      syncQueue();
     };
     const onOffline = () => setIsOffline(true);
     window.addEventListener('online', onOnline);
     window.addEventListener('offline', onOffline);
-    if (navigator.onLine) syncQueuedReports();
+    if (navigator.onLine) syncQueue();
     return () => {
       window.removeEventListener('online', onOnline);
       window.removeEventListener('offline', onOffline);
     };
   }, []);
 
-  // Load persisted issues from backend + Live Real-Time SSE Sync (/api/stream)
+  // Load initial backend data + Live Real-Time SSE Sync (/api/stream) + URL params
   useEffect(() => {
     const refreshFromServer = (showNotice = false) => {
       fetch('/api/issues').then(r => r.ok ? r.json() : null).then(d => {
@@ -8815,19 +10667,14 @@ function App() {
       es.onmessage = (ev) => {
         try {
           const msg = JSON.parse(ev.data);
-          if (msg && msg.type === 'refresh') {
-            refreshFromServer(true);
-          }
+          if (msg && msg.type === 'refresh') refreshFromServer(true);
         } catch (e) {}
       };
       es.onerror = () => { sseOk = false; };
     } catch (e) {}
 
-    // Lightweight 8-second fallback sync if SSE is blocked by a strict network
     const fallbackTimer = setInterval(() => {
-      if (!sseOk && document.visibilityState === 'visible') {
-        refreshFromServer(false);
-      }
+      if (!sseOk && document.visibilityState === 'visible') refreshFromServer(false);
     }, 8000);
     try {
       const params = new URLSearchParams(window.location.search);
@@ -8837,82 +10684,80 @@ function App() {
         fetch(`/api/tags/${encodeURIComponent(tagId)}`).then(r => r.json()).then(d => {
           if (d.tag) {
             setInitialAssetTag(d.tag);
-            setShowReportModal(true);
-            showToast(`Asset QR Tag Verified: ${d.tag.asset_name}`);
+            setActiveView('report');
+            showToast(`Asset tag loaded: ${d.tag.asset_name}`);
           }
         }).catch(() => {
-          const found = ASSET_TAGS_DATA.find(tItem => tItem.tag_id.toUpperCase() === tagId.toUpperCase());
+          const found = ASSET_TAGS_DATA.find(x => x.tag_id.toUpperCase() === tagId.toUpperCase());
           if (found) {
             setInitialAssetTag(found);
-            setShowReportModal(true);
-            showToast(`Asset QR Tag Verified: ${found.asset_name}`);
+            setActiveView('report');
           }
         });
       }
       if (trackId) {
         setTrackedTicketId(trackId);
-        setActiveView('citizen');
-        setTimeout(() => {
-          const el = document.getElementById('tracker-section');
-          if (el) el.scrollIntoView({
-            behavior: 'smooth'
-          });
-        }, 300);
+        setActiveView('track');
       }
-      const path = window.location.pathname;
-      if (path === '/report') setShowReportModal(true);
-      if (path === '/feedback') setShowFeedbackModal(true);
-      if (path === '/login') setShowIntroModal(true);
     } catch (e) {}
-
-    // Safe first-visit tour popup
-    const tourSeen = safeStorageGet('nagardrishti_tour_completed');
-    if (!tourSeen) {
-      setShowTourModal(true);
-    }
     return () => {
       if (es) es.close();
       clearInterval(fallbackTimer);
     };
   }, []);
-  const handleLogin = user => {
-    setCurrentUser(user);
-    showToast(`Welcome, ${user.name}!`);
-    if (user.role === 'officer') setActiveView('officer');
-  };
-  const handleLogout = () => {
-    setCurrentUser(null);
-    showToast('Logged out successfully.');
-  };
-  const handleToggleUpvote = issueId => {
-    setIssues(prev => prev.map(issue => {
-      if (issue.id === issueId) {
-        const isUpvoted = !issue.userUpvoted;
-        const delta = isUpvoted ? 1 : -1;
-        const newCount = Math.max(1, (issue.affectedCount || 1) + delta);
-        showToast(`Endorsement recorded for ${issue.id} (+1)!`);
-        fetch(`/api/issues/${encodeURIComponent(issueId)}/upvote?delta=${delta}`, {
-          method: 'POST'
-        }).catch(() => {});
-        return {
-          ...issue,
-          userUpvoted: isUpvoted,
-          affectedCount: newCount
-        };
+  const OFFICER_ONLY_VIEWS = ['officer', 'patrol', 'print_qr', 'analytics', 'insights'];
+  const handleNavigate = (viewId, extraParam = null) => {
+    if (OFFICER_ONLY_VIEWS.includes(viewId) && !isOfficer) {
+      setPendingOfficerView(viewId);
+      setLoginInitialTab('officer');
+      setShowLoginModal(true);
+      showToast('Sign in on Officer tab to access Municipal Command & Field Patrol.');
+      return;
+    }
+    if (viewId === 'track' && typeof extraParam === 'string') {
+      setTrackedTicketId(extraParam);
+    }
+    if (activeView === 'report' && viewId !== 'report') {
+      setPrepickedLocation(null);
+      setInitialAssetTag(null);
+      setInitialReportCategory(null);
+      setDraftFromDrishti(null);
+    }
+    setActiveView(viewId);
+    try {
+      const pathMap = {
+        home: '/',
+        report: '/report',
+        track: '/tracker',
+        feedback: '/feedback',
+        officer: '/dashboard',
+        patrol: '/patrol'
+      };
+      if (pathMap[viewId] && window.location.pathname !== pathMap[viewId]) {
+        window.history.pushState({}, '', pathMap[viewId]);
       }
-      return issue;
-    }));
+    } catch (e) {}
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+  const recordLookup = ticketId => {
+    setRecentlyChecked(prev => {
+      const next = [ticketId, ...prev.filter(x => x.toUpperCase() !== ticketId.toUpperCase())].slice(0, 6);
+      safeStorageSet('nagardrishti_recent_tickets', JSON.stringify(next));
+      return next;
+    });
   };
   const handleCreateReport = (newIssue, opts = {}) => {
     setIssues(prev => [newIssue, ...prev]);
     setSelectedIssue(newIssue);
-    setShowReportModal(false);
-    setSubmittedSuccessIssue(newIssue);
+    recordLookup(newIssue.id);
     if (opts.isOffline || !navigator.onLine) {
-      const nextQueue = [...offlineQueue, newIssue];
-      setOfflineQueue(nextQueue);
-      safeStorageSet('nagardrishti_offline_queue', JSON.stringify(nextQueue));
-      showToast(`Saved offline (${newIssue.id}). Will auto-sync when connected.`);
+      const nextQ = [...offlineQueue, newIssue];
+      setOfflineQueue(nextQ);
+      safeStorageSet('nagardrishti_offline_queue', JSON.stringify(nextQ));
+      showToast(`Saved offline (${newIssue.id}).`);
       return;
     }
     fetch('/api/issues', {
@@ -8930,228 +10775,358 @@ function App() {
         description: newIssue.damageSummary_en,
         ward_en: newIssue.ward_en,
         imageUrl: newIssue.imageUrl,
-        hazards_en: newIssue.hazards_en
+        state: newIssue.state || jurisdiction?.state,
+        district: newIssue.district || jurisdiction?.district,
+        pincode: newIssue.pincode || jurisdiction?.pincode,
+        municipalCorp: newIssue.municipalCorp || jurisdiction?.municipalCorp
       })
-    }).catch(() => {
-      const nextQueue = [...offlineQueue, newIssue];
-      setOfflineQueue(nextQueue);
-      safeStorageSet('nagardrishti_offline_queue', JSON.stringify(nextQueue));
-    });
-    showToast(`Grievance submitted successfully [${newIssue.id}]`);
+    }).catch(() => {});
+    showToast(`Report submitted: ${newIssue.id}`);
   };
-  const handleSimulateFix = issueId => {
-    const resolvedUrl = 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80';
-    handleUpdateIssue(issueId, {
-      status: 'Resolved',
-      resolvedImageUrl: resolvedUrl,
-      auditStatus: 'Citizen Verified Satisfied'
-    });
-    showToast('Fix verified and marked as Resolved!');
+  const handleToggleUpvote = issueId => {
+    setIssues(prev => prev.map(i => {
+      if (i.id !== issueId) return i;
+      const up = !i.userUpvoted;
+      const delta = up ? 1 : -1;
+      fetch(`/api/issues/${encodeURIComponent(issueId)}/upvote?delta=${delta}`, {
+        method: 'POST'
+      }).catch(() => {});
+      return {
+        ...i,
+        userUpvoted: up,
+        affectedCount: Math.max(1, (i.affectedCount || 1) + delta)
+      };
+    }));
+    showToast(`Recorded support for ${issueId}.`);
   };
-  const handleRateFix = (issueId, rating, comment) => {
-    handleUpdateIssue(issueId, {
-      status: 'Resolved',
-      citizenRating: rating,
-      citizenFeedback: comment,
-      auditStatus: 'Citizen Verified Satisfied'
-    });
+  const handleRateFix = (issueId, stars, comment) => {
+    setIssues(prev => prev.map(i => i.id === issueId ? {
+      ...i,
+      citizenRating: stars,
+      citizenRatingComment: comment
+    } : i));
     fetch(`/api/issues/${encodeURIComponent(issueId)}/rate`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
       },
       body: JSON.stringify({
-        rating,
+        stars,
         comment
       })
     }).catch(() => {});
-    showToast(t?.rateFix?.ratingSuccess || 'Thank you! Citizen rating recorded.');
+    showToast('Rating saved.');
   };
-  const handleUpdateIssue = (issueId, updates) => {
+  const handleUpdateIssue = (issueId, patch) => {
     setIssues(prev => prev.map(i => i.id === issueId ? {
       ...i,
-      ...updates
+      ...patch
     } : i));
     setSelectedIssue(prev => prev && prev.id === issueId ? {
       ...prev,
-      ...updates
+      ...patch
     } : prev);
     fetch(`/api/issues/${encodeURIComponent(issueId)}`, {
       method: 'PATCH',
       headers: {
         'Content-Type': 'application/json'
       },
-      body: JSON.stringify(updates)
+      body: JSON.stringify(patch)
     }).catch(() => {});
   };
+  const handleLoginSuccess = (user, nextJurisdiction = null) => {
+    setCurrentUser(user);
+    if (nextJurisdiction && nextJurisdiction.municipalCorp) {
+      handleSaveJurisdiction(nextJurisdiction);
+      showToast(`Signed in as ${user.name} · Linked: ${nextJurisdiction.municipalCorp}`);
+    } else {
+      showToast(`Signed in as ${user.name}`);
+    }
+    if (user.role === 'officer') {
+      setActiveView(pendingOfficerView || 'officer');
+      setPendingOfficerView(null);
+    }
+  };
+  const handleLogout = () => {
+    setCurrentUser(null);
+    setPendingOfficerView(null);
+    if (OFFICER_ONLY_VIEWS.includes(activeView)) setActiveView('home');
+    showToast('Logged out.');
+  };
+
+  // Fallback safely if activeView requires Officer
+  const resolvedView = OFFICER_ONLY_VIEWS.includes(activeView) && !isOfficer ? 'home' : activeView;
   return /*#__PURE__*/React.createElement("div", {
-    className: "min-h-screen flex flex-col font-sans transition-colors duration-200 overflow-x-hidden"
-  }, /*#__PURE__*/React.createElement(Header, {
+    className: "min-h-screen bg-[#F4F7FA] text-slate-900 flex flex-col"
+  }, /*#__PURE__*/React.createElement(TopBar, {
     lang: lang,
     setLang: setLang,
     fontSize: fontSize,
-    onIncreaseFontSize: handleIncreaseFontSize,
-    onDecreaseFontSize: handleDecreaseFontSize,
-    onResetFontSize: handleResetFontSize,
+    onIncreaseFontSize: () => setFontSize(f => Math.min(22, f + 2)),
+    onDecreaseFontSize: () => setFontSize(f => Math.max(14, f - 2)),
+    onResetFontSize: () => setFontSize(16),
     highContrast: highContrast,
     setHighContrast: setHighContrast,
     darkMode: darkMode,
     setDarkMode: setDarkMode,
-    activeView: activeView,
-    setActiveView: setActiveView,
     currentUser: currentUser,
-    onOpenLogin: () => setShowIntroModal(true),
+    jurisdiction: jurisdiction,
+    onOpenJurisdiction: preset => {
+      if (preset && preset.state) {
+        handleSaveJurisdiction(resolvePanIndiaJurisdiction(preset));
+      } else {
+        setShowJurisdictionModal(true);
+      }
+    },
+    onOpenLogin: (tab = 'citizen') => {
+      setPendingOfficerView(null);
+      setLoginInitialTab(tab);
+      setShowLoginModal(true);
+    },
+    onNavigate: handleNavigate,
+    onOpenDrishti: () => setShowDrishtiPanel(true),
+    onOpenMobileMenu: () => setMobileMenuOpen(o => !o),
+    mobileMenuOpen: mobileMenuOpen,
+    issues: issues,
+    t: t
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-1 pt-[92px]"
+  }, /*#__PURE__*/React.createElement(SidebarNav, {
+    activeView: resolvedView,
+    onNavigate: handleNavigate,
+    onOpenDrishti: () => setShowDrishtiPanel(true),
+    onOpenJurisdiction: () => setShowJurisdictionModal(true),
+    collapsed: sidebarCollapsed,
+    setCollapsed: setSidebarCollapsed,
+    mobileMenuOpen: mobileMenuOpen,
+    setMobileMenuOpen: setMobileMenuOpen,
+    currentUser: currentUser,
+    jurisdiction: jurisdiction,
     onLogout: handleLogout,
-    onOpenFeedback: () => setShowFeedbackModal(true),
-    onStartTour: () => setShowTourModal(true),
-    onOpenQrScan: () => setShowReportModal(true),
-    isOffline: isOffline,
-    offlineQueueCount: offlineQueue.length,
     t: t
   }), /*#__PURE__*/React.createElement("main", {
-    className: "flex-1 max-w-7xl w-full mx-auto px-4 pt-6"
-  }, activeView === 'citizen' ? /*#__PURE__*/React.createElement(CitizenHomeView, {
-    issues: issues,
-    onOpenReportModal: () => setShowReportModal(true),
-    onSelectIssue: issue => {
-      setSelectedIssue(issue);
-      setActiveView('officer');
+    className: `flex-1 min-w-0 flex flex-col justify-between pb-20 md:pb-0 transition-all duration-200 ${sidebarCollapsed ? 'md:pl-16' : 'md:pl-[268px]'}`
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 flex-1"
+  }, resolvedView === 'home' && /*#__PURE__*/React.createElement(CitizenHomeTileView, {
+    onNavigate: handleNavigate,
+    onSelectCategoryReport: cat => {
+      setPrepickedLocation(null);
+      setInitialAssetTag(null);
+      setDraftFromDrishti(null);
+      setInitialReportCategory(cat);
+      handleNavigate('report');
     },
+    onOpenDrishti: () => setShowDrishtiPanel(true),
+    onOpenJurisdiction: () => setShowJurisdictionModal(true),
+    jurisdiction: jurisdiction,
+    recentlyChecked: recentlyChecked,
+    issues: issues,
+    onSelectTrackedTicket: id => handleNavigate('track', id),
+    t: t,
+    lang: lang
+  }), resolvedView === 'report' && /*#__PURE__*/React.createElement(ReportProblemFlow, {
+    onSubmitIssue: handleCreateReport,
+    onToggleUpvote: handleToggleUpvote,
+    issues: issues,
+    initialTag: initialAssetTag,
+    initialCategory: initialReportCategory,
+    prepickedLocation: prepickedLocation,
+    draftFromDrishti: draftFromDrishti,
+    jurisdiction: jurisdiction,
+    voiceLangPref: voiceLangPref,
+    isOffline: isOffline,
+    onNavigate: handleNavigate,
+    t: t,
+    lang: lang
+  }), resolvedView === 'track' && /*#__PURE__*/React.createElement(CheckStatusView, {
+    issues: issues,
     trackedTicketId: trackedTicketId,
+    onRecordLookup: recordLookup,
     onToggleUpvote: handleToggleUpvote,
     onRateFix: handleRateFix,
     t: t,
     lang: lang
-  }) : activeView === 'patrol' ? /*#__PURE__*/React.createElement(FieldPatrolView, {
+  }), resolvedView === 'my_reports' && /*#__PURE__*/React.createElement(MyReportsView, {
     issues: issues,
-    onSimulateFix: handleSimulateFix,
+    currentUser: currentUser,
+    onOpenTicket: id => handleNavigate('track', id),
+    onNavigate: handleNavigate,
     t: t,
     lang: lang
-  }) : /*#__PURE__*/React.createElement(OfficerCommandDashboard, {
+  }), resolvedView === 'map' && /*#__PURE__*/React.createElement(MapOfIssuesView, {
+    issues: issues,
+    jurisdiction: jurisdiction,
+    onOpenTicket: id => handleNavigate('track', id),
+    onPickSpotForReport: spot => {
+      setInitialAssetTag(null);
+      setDraftFromDrishti(null);
+      setPrepickedLocation(spot);
+      handleNavigate('report');
+    },
+    t: t,
+    lang: lang
+  }), resolvedView === 'pick_spot' && /*#__PURE__*/React.createElement(PickASpotView, {
+    jurisdiction: jurisdiction,
+    onUsePickedSpot: spot => {
+      setInitialAssetTag(null);
+      setDraftFromDrishti(null);
+      setPrepickedLocation(spot);
+      handleNavigate('report');
+    },
+    lang: lang
+  }), resolvedView === 'qr_scan' && /*#__PURE__*/React.createElement(ScanQrTagView, {
+    onTagFound: tag => {
+      setPrepickedLocation(null);
+      setDraftFromDrishti(null);
+      setInitialAssetTag(tag);
+      handleNavigate('report');
+    },
+    lang: lang
+  }), resolvedView === 'help' && /*#__PURE__*/React.createElement(HelpAndVoiceView, {
+    voiceLangPref: voiceLangPref,
+    setVoiceLangPref: setVoiceLangPref,
+    onOpenTourModal: () => setShowTourModal(true),
+    onNavigate: handleNavigate,
+    t: t
+  }), resolvedView === 'feedback' && /*#__PURE__*/React.createElement(ShareFeedbackView, {
+    onNavigate: handleNavigate
+  }), resolvedView === 'officer' && /*#__PURE__*/React.createElement(OfficerCommandDashboard, {
     issues: issues,
     selectedIssue: selectedIssue,
     onSelectIssue: setSelectedIssue,
-    onAssignCrew: (id, name) => handleUpdateIssue(id, {
-      assignedCrew_en: name,
-      status: 'In Progress'
+    onAssignCrew: (id, crew) => handleUpdateIssue(id, {
+      assignedCrew_en: crew,
+      status: 'Assigned'
     }),
     onUpdateStatus: (id, status) => handleUpdateIssue(id, {
       status
     }),
-    onSimulateFix: handleSimulateFix,
-    onConfirmFix: handleSimulateFix,
-    onReopenIssue: id => handleUpdateIssue(id, {
-      status: 'In Progress',
-      auditStatus: 'Citizen Reopened'
-    }),
-    onToggleUpvote: handleToggleUpvote,
+    onBulkUpdateStatus: (ids, status) => {
+      ids.forEach(id => handleUpdateIssue(id, {
+        status
+      }));
+      showToast(`Updated ${ids.length} ticket(s).`);
+    },
+    onSimulateFix: id => {
+      handleUpdateIssue(id, {
+        status: 'Resolved',
+        slaHoursRemaining: 0
+      });
+      showToast(`Verified and closed ${id}.`);
+    },
+    onReopenIssue: id => {
+      handleUpdateIssue(id, {
+        status: 'In Progress',
+        auditStatus: 'Citizen Reopened'
+      });
+      showToast(`Reopened ${id}.`);
+    },
     onOpenExplainModal: setExplainModalIssue,
     onUpdateIssue: handleUpdateIssue,
-    onOpenPrintQr: () => setShowPrintQrModal(true),
-    onStartPatrol: () => setActiveView('patrol'),
+    initialFilterChip: officerFilterChip,
+    jurisdiction: jurisdiction,
     t: t,
     lang: lang
-  })), /*#__PURE__*/React.createElement(IntroLoginModal, {
-    isOpen: showIntroModal,
-    onClose: () => setShowIntroModal(false),
-    onLogin: handleLogin,
-    lang: lang,
-    setLang: setLang,
-    t: t
-  }), /*#__PURE__*/React.createElement(IssueSubmissionModal, {
-    isOpen: showReportModal,
-    onClose: () => {
-      setShowReportModal(false);
-      setInitialAssetTag(null);
-      setDraftForReport(null);
-    },
-    onSubmit: handleCreateReport,
+  }), resolvedView === 'patrol' && /*#__PURE__*/React.createElement(FieldPatrolView, {
+    onSimulateFix: id => handleUpdateIssue(id, {
+      status: 'Resolved'
+    }),
+    t: t,
+    lang: lang
+  }), resolvedView === 'analytics' && /*#__PURE__*/React.createElement(AnalyticsView, {
     issues: issues,
-    onToggleUpvote: handleToggleUpvote,
-    initialTag: initialAssetTag,
-    draftReport: draftForReport,
-    isOffline: isOffline,
-    t: t,
-    lang: lang
-  }), /*#__PURE__*/React.createElement(FeedbackModal, {
-    isOpen: showFeedbackModal,
-    onClose: () => setShowFeedbackModal(false),
-    t: t,
-    lang: lang
-  }), /*#__PURE__*/React.createElement(PrintQrTagsModal, {
-    isOpen: showPrintQrModal,
-    onClose: () => setShowPrintQrModal(false),
-    t: t,
-    lang: lang
+    t: t
+  }), resolvedView === 'insights' && /*#__PURE__*/React.createElement(DrishtiInsightsView, {
+    issues: issues,
+    onJumpWithFilter: chip => {
+      setOfficerFilterChip(chip || 'all');
+      handleNavigate('officer');
+    },
+    lang: lang,
+    t: t
+  }), resolvedView === 'print_qr' && /*#__PURE__*/React.createElement(PrintQrTagsView, null)), /*#__PURE__*/React.createElement(PortalFooter, {
+    onNavigate: handleNavigate,
+    onSelectCategoryReport: cat => {
+      setPrepickedLocation(null);
+      setInitialAssetTag(null);
+      setDraftFromDrishti(null);
+      setInitialReportCategory(cat);
+      handleNavigate('report');
+    },
+    jurisdiction: jurisdiction,
+    t: t
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "fixed bottom-20 md:bottom-6 right-4 md:right-6 z-40 flex flex-col items-end gap-2.5 no-print"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setShowDrishtiPanel(true),
+    className: "bg-[#082842] hover:bg-[#0B3B60] text-white px-3.5 sm:px-4 py-2.5 rounded-full shadow-xl border-2 border-[#FF671F] flex items-center gap-2 text-xs font-semibold transition transform hover:scale-105 cursor-pointer",
+    title: "Ask Drishti AI Assistant (Draft complaint, track or officer insights)",
+    "aria-label": "Floating Ask Drishti AI"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Sparkles",
+    size: 16,
+    className: "text-[#FF671F]"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "hidden sm:inline"
+  }, "Ask Drishti AI")), resolvedView !== 'report' && /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => handleNavigate('report'),
+    className: "bg-[#FF671F] hover:bg-[#E05514] text-white px-4 sm:px-5 py-3 rounded-full shadow-xl border-2 border-white flex items-center gap-2 text-xs font-semibold tracking-wide uppercase transition transform hover:scale-105 cursor-pointer",
+    title: "Open Citizen & Field Report Desk",
+    "aria-label": "Floating Report Grievance"
+  }, /*#__PURE__*/React.createElement(LucideIcon, {
+    name: "Camera",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "hidden sm:inline"
+  }, "Report Grievance"))), /*#__PURE__*/React.createElement(MobileBottomNav, {
+    activeView: resolvedView,
+    onNavigate: handleNavigate,
+    onOpenDrishti: () => setShowDrishtiPanel(true),
+    t: t
+  }), /*#__PURE__*/React.createElement(IntroLoginModal, {
+    isOpen: showLoginModal,
+    onClose: () => {
+      setShowLoginModal(false);
+      setPendingOfficerView(null);
+    },
+    onLogin: handleLoginSuccess,
+    initialTab: loginInitialTab,
+    jurisdiction: jurisdiction,
+    lang: lang,
+    t: t
+  }), /*#__PURE__*/React.createElement(JurisdictionModal, {
+    isOpen: showJurisdictionModal,
+    onClose: () => setShowJurisdictionModal(false),
+    jurisdiction: jurisdiction,
+    onSaveJurisdiction: handleSaveJurisdiction
   }), /*#__PURE__*/React.createElement(TourGuideModal, {
     isOpen: showTourModal,
-    onClose: () => setShowTourModal(false),
-    role: activeView === 'officer' ? 'officer' : 'citizen',
-    t: t,
-    lang: lang
-  }), /*#__PURE__*/React.createElement(AiExplainabilityModal, {
-    issue: explainModalIssue,
-    onClose: () => setExplainModalIssue(null),
-    t: t,
-    lang: lang
-  }), /*#__PURE__*/React.createElement(SubmissionSuccessModal, {
-    issue: submittedSuccessIssue,
-    onClose: () => setSubmittedSuccessIssue(null),
-    onTrackIssue: issue => {
-      setTrackedTicketId(issue.id);
-      setActiveView('citizen');
-      setTimeout(() => {
-        const el = document.getElementById('tracker-section');
-        if (el) el.scrollIntoView({
-          behavior: 'smooth'
-        });
-      }, 150);
-    },
-    lang: lang
+    onClose: () => setShowTourModal(false)
   }), /*#__PURE__*/React.createElement(DrishtiAiPanel, {
-    isOpen: showDrishtiAi,
-    onClose: () => setShowDrishtiAi(false),
+    isOpen: showDrishtiPanel,
+    onClose: () => setShowDrishtiPanel(false),
     onApplyPolishedDraft: draft => {
-      setDraftForReport(draft);
-      setShowReportModal(true);
+      setDraftFromDrishti(draft);
+      handleNavigate('report');
     },
     issues: issues,
     activeRole: currentUser?.role || 'citizen',
     lang: lang,
     t: t
-  }), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setShowDrishtiAi(true),
-    className: "fixed bottom-16 sm:bottom-24 right-3 sm:right-6 z-40 bg-gradient-to-r from-[#0B3B60] via-[#082842] to-[#0A3355] text-white py-2 px-3 sm:py-2.5 sm:px-5 rounded-full shadow-2xl flex items-center space-x-1.5 sm:space-x-2 border-2 border-amber-400 hover:border-amber-300 transition transform hover:scale-105 cursor-pointer group",
-    title: "Ask Drishti AI Assistant: draft formal complaints, explain tickets, query municipal records",
-    "aria-label": "Ask Drishti AI Assistant"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-base sm:text-xl animate-pulse"
-  }, "\u2728"), /*#__PURE__*/React.createElement("span", {
-    className: "font-black tracking-wide text-[11px] sm:text-xs text-amber-300 group-hover:text-amber-200 whitespace-nowrap"
-  }, lang === 'hi' ? 'दृष्टि AI पूछें' : lang === 'pa' ? 'ਦ੍ਰਿਸ਼ਟੀ AI ਪੁੱਛੋ' : 'Ask Drishti AI')), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: () => setShowReportModal(true),
-    className: "fixed bottom-4 sm:bottom-6 right-3 sm:right-6 z-40 bg-[#FF671F] hover:bg-[#E05514] text-white py-2 px-3.5 sm:px-5 sm:py-3 rounded-full shadow-2xl flex items-center space-x-1.5 sm:space-x-2 border-2 border-white pulse-glow transition transform hover:scale-105 cursor-pointer",
-    title: "Report Grievance: upload compressed photo, pin location on map, submit report",
-    "aria-label": "Report Grievance"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "text-base sm:text-xl"
-  }, "\uD83D\uDCF8"), /*#__PURE__*/React.createElement("span", {
-    className: "uppercase font-black tracking-wider text-[11px] sm:text-xs whitespace-nowrap"
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "md:hidden"
-  }, lang === 'hi' ? 'रिपोर्ट' : lang === 'pa' ? 'ਰਿਪੋਰਟ' : 'Report'), /*#__PURE__*/React.createElement("span", {
-    className: "hidden md:inline"
-  }, lang === 'hi' ? 'शिकायत दर्ज करें' : lang === 'pa' ? 'ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰੋ' : 'Report Grievance'))), toastMsg && /*#__PURE__*/React.createElement("div", {
-    className: "fixed bottom-20 left-1/2 transform -translate-x-1/2 z-50 bg-[#0B3B60] text-white px-5 py-2.5 rounded-full shadow-2xl text-xs font-bold border-2 border-[#FF671F] flex items-center space-x-2 animate-fadeIn"
-  }, /*#__PURE__*/React.createElement("span", null, "\uD83D\uDD14"), /*#__PURE__*/React.createElement("span", null, toastMsg)), /*#__PURE__*/React.createElement(Footer, {
+  }), /*#__PURE__*/React.createElement(AiExplainabilityModal, {
+    issue: explainModalIssue,
+    onClose: () => setExplainModalIssue(null),
     t: t,
-    onOpenFeedback: () => setShowFeedbackModal(true)
-  }));
+    lang: lang
+  }), toastMsg && /*#__PURE__*/React.createElement("div", {
+    className: "fixed top-[98px] right-4 left-4 sm:left-auto sm:max-w-md z-50 bg-[#082842] text-white px-4 py-2.5 rounded-xl shadow-2xl text-xs font-semibold border border-[#FF671F] animate-fadeIn"
+  }, toastMsg));
 }
 
-// Mount React Root wrapped in ErrorBoundary
+// Mount React Root
 const rootEl = document.getElementById('root');
 if (rootEl) {
   const root = ReactDOM.createRoot(rootEl);
